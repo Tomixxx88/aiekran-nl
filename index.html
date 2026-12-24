@@ -256,6 +256,18 @@ a.social{display:block;text-decoration:none;color:inherit}
 a.social:hover{border-color:var(--cyan)}
 a.social:hover b{color:var(--cyan)}
 body:has(dialog[open]) .cookiebar{display:none}
+/* Nowość tygodnia */
+.week{padding-top:48px}
+.week-grid{display:grid;grid-template-columns:1.35fr .85fr;gap:16px;margin-top:28px}
+.week-grid>*{min-width:0}
+.week-prompt{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;font-family:"IBM Plex Mono",monospace;line-height:1.55}
+.week-lbl{font-family:"IBM Plex Mono",monospace;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--cyan);margin:4px 0 -4px}
+.week-btns{display:flex;flex-wrap:wrap;gap:10px}
+.week-cta{justify-content:center;border-top-color:var(--orange)}
+.week-cta .btn{align-self:stretch;white-space:normal}
+.week a.src{color:var(--cyan)}
+@media(max-width:900px){.week-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.week{padding-top:32px}}
 </style>
 </head>
 <body>
@@ -294,6 +306,43 @@ body:has(dialog[open]) .cookiebar{display:none}
       <div class="hero-img"><img src="hero.webp" width="1600" height="1066" loading="eager" decoding="async" alt="Ilustracja biurka po pracy: laptop z checklistą, telefon z czatem AI, słuchawki i herbata"></div>
     </div>
   </div>
+
+  <section id="nowosc-tygodnia" class="alt week" aria-labelledby="nowosc-h">
+    <div class="wrap">
+      <span class="kicker">Nowość tygodnia</span>
+      <h2 id="nowosc-h">Znajdź zapomniane subskrypcje z Gemini w Gmailu</h2>
+      <p class="lead">Google opublikowało 21.12.2026 na swoim blogu listę „70 porad i promptów do Gemini z 2026 roku”. Wskazówka nr 36: poproś Gemini w Gmailu o listę subskrypcji, które odnawiają się automatycznie — z kosztem miesięcznym i datą odnowienia. Źródło: <a class="src" href="https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/" target="_blank" rel="noopener noreferrer">blog Google, tip #36</a>.</p>
+      <div class="week-grid">
+        <article class="card">
+          <span class="tag">Darmowy prompt z tego tygodnia</span>
+          <h3>Prompt do skopiowania (PL + EN)</h3>
+          <p class="week-lbl">Wersja PL — wklej w panel Gemini w Gmailu</p>
+          <pre class="prompt-text week-prompt" id="weekPromptPl">Znajdź w moim Gmailu wszystkie potwierdzenia cyklicznych subskrypcji i płatności z ostatnich 6 miesięcy.
+Zrób tabelę z kolumnami: usługa | miesięczny koszt | waluta | data następnego odnowienia | jak często płacę.
+Na końcu podaj sumę miesięcznych kosztów i zaznacz subskrypcje, które wyglądają na zdublowane.
+Nie anuluj niczego i nie klikaj w żadne linki – tylko wypisz listę. Decyzję podejmuję sam.
+Jeśli czegoś nie da się ustalić z maili, wpisz „brak danych”.</pre>
+          <div class="week-btns">
+            <button class="btn primary" type="button" id="copyWeekPl">Kopiuj prompt</button>
+          </div>
+          <p class="week-lbl">Oryginał Google (EN)</p>
+          <pre class="prompt-text week-prompt" id="weekPromptEn">Find all recurring subscription receipts in my Gmail from the last 6 months. List the service, the monthly cost and the next renewal date.</pre>
+          <div class="week-btns">
+            <button class="btn dark" type="button" id="copyWeekEn">Kopiuj prompt EN</button>
+          </div>
+          <p class="note">Nie wklejaj do AI haseł ani danych, których nie chcesz udostępniać. Gemini tylko wypisuje listę — co anulować, decydujesz sam.</p>
+        </article>
+        <article class="card week-cta">
+          <span class="status soon">Pełny pakiet · Gumroad</span>
+          <h3>50 gotowych promptów i 3 systemy AI</h3>
+          <p>Ten prompt to jeden przykład. W pakiecie dostajesz 50 gotowych promptów do skopiowania i 3 systemy pracy z AI na co dzień.</p>
+          <div class="price">9,99 €</div>
+          <a class="btn primary" id="weekGumroad" href="https://tomaszxxx.gumroad.com/l/dhhiqz" target="_blank" rel="noopener noreferrer">Pobierz pełny pakiet: 50 promptów i 3 systemy AI (9,99 €)</a>
+          <p class="note">Płatność i dostawa przez Gumroad.</p>
+        </article>
+      </div>
+    </div>
+  </section>
 
   <section class="dark" aria-labelledby="jak">
     <div class="wrap">
@@ -1064,6 +1113,12 @@ function markNav(){
   navLinks.forEach(function(a){a.classList.toggle("active",a.getAttribute("data-nav")===current)});
 }
 window.addEventListener("scroll",markNav,{passive:true});markNav();
+
+/* Nowość tygodnia – kopiowanie promptu */
+[["copyWeekPl","weekPromptPl","Skopiowano darmowy prompt (PL)."],["copyWeekEn","weekPromptEn","Skopiowano prompt EN."]].forEach(function(x){
+  var b=document.getElementById(x[0]),t=document.getElementById(x[1]);
+  if(b&&t)b.addEventListener("click",function(){copyText(t.textContent,x[2]);});
+});
 </script>
 </body>
 </html>
