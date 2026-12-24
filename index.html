@@ -1,0 +1,1069 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="AI po ludzku dla zapracowanych: krótkie testy narzędzi AI, darmowe prompty do skopiowania, poradniki o bezpieczeństwie kont i gotowy pakiet 50 promptów od CashFlow AI. Bez obietnic zarobku.">
+<meta name="keywords" content="AI po polsku, sztuczna inteligencja dla początkujących, darmowe prompty, testy narzędzi AI, poradniki AI, bezpieczeństwo kont, AI po pracy">
+<meta name="author" content="AI po ludzku">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#070a0f">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:site_name" content="AI po ludzku">
+<meta property="og:title" content="Aiekran.nl — AI po ludzku | CashFlow AI">
+<meta property="og:description" content="Krótkie testy narzędzi AI, darmowe prompty i poradniki, które oszczędzają czas po pracy. Ekran, głos i konkret — bez obietnic zarobku.">
+<meta property="og:image" content="https://aiekran.nl/og.jpg">
+<meta property="og:image:alt" content="Biurko po pracy: laptop z checklistą, telefon z czatem AI, słuchawki i herbata">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Aiekran.nl — AI po ludzku | CashFlow AI">
+<meta name="twitter:description" content="Krótkie testy narzędzi AI, 9 darmowych promptów i poradniki o bezpieczeństwie kont. Bez guru i bez obietnic zarobku.">
+<meta name="twitter:image" content="https://aiekran.nl/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070a0f'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='28' font-weight='900' fill='%232fd4e8' text-anchor='middle'%3EAI%3C/text%3E%3C/svg%3E">
+<title>Aiekran.nl — AI po ludzku | CashFlow AI</title>
+<link rel="canonical" href="https://aiekran.nl/">
+<meta property="og:url" content="https://aiekran.nl/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="800">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","name":"AI po ludzku","url":"https://aiekran.nl/","inLanguage":"pl-PL","description":"Krótkie testy narzędzi AI, darmowe prompty i poradniki dla zapracowanych. Bez obietnic zarobku."},
+{"@type":"FAQPage","inLanguage":"pl-PL","mainEntity":[
+{"@type":"Question","name":"Czy muszę się znać na technologii?","acceptedAnswer":{"@type":"Answer","text":"Nie. Każdy poradnik zaczyna się od zera i kończy zadaniem, które zrobisz na telefonie. Jeśli coś wymaga konta albo płatności, mówię o tym przed testem, nie po."}},
+{"@type":"Question","name":"Czy obiecujesz zarobek z AI?","acceptedAnswer":{"@type":"Answer","text":"Nie. Pokazuję drogę do dodatkowego dochodu krok po kroku, z liczbami i błędami, ale bez gwarancji."}},
+{"@type":"Question","name":"Jak działają linki afiliacyjne?","acceptedAnswer":{"@type":"Answer","text":"Jeśli polecane narzędzie ma program afiliacyjny, link będzie oznaczony wprost przy rekomendacji. Cena dla Ciebie jest taka sama, a prowizja dotyczy tylko narzędzi przetestowanych osobiście."}},
+{"@type":"Question","name":"Co z moimi danymi w promptach?","acceptedAnswer":{"@type":"Answer","text":"Nie wklejaj do AI haseł, numerów dokumentów ani cudzych danych. W promptach zostawiasz tylko to, co potrzebne do zadania."}}
+]}]}
+</script>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#070a0f; --bg2:#0a0f16; --panel:#0d141e; --panel2:#101a28; --panel3:#0b1119;
+  --ink:#e9f1f8; --muted:#9db2c6; --faint:#6f869c;
+  --cyan:#2fd4e8; --cyan-dim:#177e93; --orange:#ff8b3d; --amber:#ffb03a; --red:#ff5a4e;
+  --line:#1d2c3f; --line2:#2a415c;
+  --radius:8px; --shadow:0 18px 45px rgba(0,0,0,.55);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+img{max-width:100%}
+p,li,summary{overflow-wrap:break-word}
+h1,h2,h3{overflow-wrap:normal;hyphens:none}
+.hero-grid>*,.grid>*,.steps>*,.stats>*,.poll>*,.about>*,.newsletter>*,.contact-grid>*,.footer-grid>*,.timeline>*,.socials>*{min-width:0}
+body{margin:0;color:var(--ink);font-family:"Barlow",system-ui,sans-serif;line-height:1.55;font-size:1.02rem;
+  background:
+    linear-gradient(rgba(47,212,232,.035) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(47,212,232,.035) 1px,transparent 1px),
+    radial-gradient(1100px 520px at 85% -120px,rgba(23,126,147,.16),transparent 60%),
+    var(--bg);
+  background-size:44px 44px,44px 44px,auto,auto;
+  padding-bottom:calc(76px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+h1,h2,h3,.brand{font-family:"Barlow Condensed","Barlow",sans-serif;line-height:1.04;letter-spacing:.01em;text-transform:uppercase}
+a{color:inherit}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.wrap{width:min(1120px,calc(100% - 40px));margin:0 auto}
+.topbar{background:#0a0f16;color:var(--muted);text-align:center;font-weight:600;font-size:.92rem;padding:10px 16px;border-bottom:1px solid var(--line)}
+.topbar a{color:var(--orange);font-weight:700;text-decoration:none}
+.topbar a:hover{text-decoration:underline;text-underline-offset:3px}
+header.site{position:sticky;top:0;z-index:40;background:rgba(7,10,15,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line2)}
+.nav{display:flex;align-items:center;gap:28px;min-height:68px}
+.brand{font-weight:700;font-size:1.55rem;text-decoration:none;white-space:nowrap;color:var(--ink)}
+.brand span{color:var(--cyan)}
+.nav nav{display:flex;gap:2px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end;align-items:center}
+.nav nav a{text-decoration:none;font-weight:600;font-size:.95rem;padding:10px 11px;border-radius:6px;min-height:40px;display:inline-flex;align-items:center;color:var(--muted)}
+.nav nav a:hover{background:var(--panel2);color:var(--cyan)}
+.lang-toggle{border:1px solid var(--cyan-dim);background:transparent;border-radius:6px;font-weight:700;
+  padding:8px 12px;min-height:40px;color:var(--cyan);font-family:"IBM Plex Mono",monospace;font-size:.85rem}
+.lang-toggle:hover{background:rgba(47,212,232,.12)}
+.offer-ico{width:52px;height:52px;border-radius:8px;background:rgba(47,212,232,.08);border:1px solid var(--line2);display:grid;place-items:center}
+.offer-ico svg{width:26px;height:26px;stroke:var(--cyan)}
+.card .more{font-weight:700;color:var(--cyan);text-decoration:none}
+.card .more:hover{color:var(--orange);text-decoration:underline;text-underline-offset:3px}
+.btn{max-width:100%;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line2);border-radius:6px;
+  padding:13px 20px;font-weight:700;text-decoration:none;min-height:50px;background:var(--panel2);color:var(--ink);text-align:center}
+.btn.primary{background:var(--orange);border-color:var(--orange);color:#1a0e02}
+.btn.primary:hover{background:var(--amber);border-color:var(--amber)}
+.btn.dark{background:transparent;border-color:var(--cyan-dim);color:var(--cyan)}
+.btn.dark:hover{background:rgba(47,212,232,.12);border-color:var(--cyan)}
+.btn:hover{transform:translateY(-1px)}
+.btn small{display:block;font-weight:600;font-size:.8rem;opacity:.8}
+.hero{padding:64px 0 54px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.pill{display:inline-flex;gap:8px;align-items:center;background:rgba(47,212,232,.07);border:1px solid var(--cyan-dim);color:var(--cyan);
+  font-family:"IBM Plex Mono",monospace;font-weight:500;font-size:.8rem;letter-spacing:.04em;padding:7px 13px;border-radius:4px;text-transform:uppercase}
+.hero h1{font-size:clamp(2.05rem,8.6vw,4.15rem);letter-spacing:0;margin:20px 0 6px;font-weight:700}
+.hero h1 em{font-style:normal;color:var(--cyan)}
+.hero .sub{font-size:1.18rem;color:var(--muted);max-width:34rem;margin:14px 0 28px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap}
+.cta-row .btn{flex-direction:column;align-items:flex-start;gap:1px;padding:13px 20px}
+.hero-img{border-radius:8px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--cyan-dim);position:relative}
+.hero-img::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(47,212,232,.25);pointer-events:none}
+.hero-img img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:4/3.4}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px;padding-top:26px;border-top:1px solid var(--line)}
+.stat b{font-family:"Barlow Condensed";font-size:2rem;display:block;color:var(--cyan)}
+.stat span{color:var(--muted);font-size:.9rem}
+section{padding:64px 0}
+section.dark{background:linear-gradient(180deg,rgba(16,26,40,.55),rgba(10,15,22,.2));border-block:1px solid var(--line);color:var(--ink)}
+section.alt{background:var(--bg2);border-block:1px solid var(--line)}
+section.dark .muted{color:var(--muted)}
+.kicker{font-family:"IBM Plex Mono",monospace;font-weight:500;color:var(--orange);text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;
+  display:inline-flex;align-items:center;gap:10px}
+.kicker::before{content:"";width:26px;height:1px;background:var(--orange)}
+.dark .kicker{color:var(--orange)}
+h2{font-size:clamp(1.85rem,8vw,3rem);margin:10px 0 12px;font-weight:700}
+.lead{color:var(--muted);max-width:42rem;font-size:1.05rem}
+.dark .lead{color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px;position:relative}
+.step{background:var(--panel);border:1px solid var(--line2);border-top:2px solid var(--cyan-dim);border-radius:var(--radius);padding:22px}
+.step .no{width:38px;height:38px;border-radius:6px;background:transparent;border:1px solid var(--cyan);color:var(--cyan);
+  font-family:"IBM Plex Mono",monospace;font-weight:600;display:grid;place-items:center;margin-bottom:14px}
+.step h3{margin:0 0 8px;font-size:1.3rem}
+.step p{margin:0;color:var(--muted);font-size:.95rem}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:28px 0 20px;align-items:center}
+.chip{border:1px solid var(--line2);background:transparent;border-radius:4px;padding:9px 16px;font-weight:600;min-height:42px;color:var(--muted)}
+.chip:hover{border-color:var(--cyan-dim);color:var(--cyan)}
+.chip[aria-pressed="true"]{background:rgba(47,212,232,.14);border-color:var(--cyan);color:var(--cyan)}
+.search{margin-left:auto;position:relative;display:flex;align-items:center;gap:8px}
+.search input{border:1px solid var(--line2);background:var(--panel);border-radius:6px;padding:11px 14px;min-height:46px;width:250px;color:var(--ink)}
+.search input::placeholder{color:var(--faint)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-top:2px solid var(--line2);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;gap:10px}
+.card:hover{border-color:var(--cyan-dim);border-top-color:var(--cyan)}
+.tag{align-self:flex-start;background:rgba(255,139,61,.1);border:1px solid rgba(255,139,61,.45);color:var(--orange);font-family:"IBM Plex Mono",monospace;
+  font-weight:500;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:3px}
+.card h3{margin:0;font-size:1.45rem}
+.card p{margin:0;color:var(--muted);font-size:.96rem;flex:1}
+.meta{font-family:"IBM Plex Mono",monospace;font-size:.8rem;color:var(--faint);font-weight:500}
+.card .btn{align-self:flex-start;padding:10px 16px;min-height:44px}
+.prompt-text{background:var(--panel3);border:1px dashed var(--line2);border-radius:6px;padding:14px;font-size:.92rem;color:#c4d6e6}
+.empty{display:none;text-align:center;color:var(--muted);padding:34px;border:1px dashed var(--line2);border-radius:var(--radius)}
+.price{font-family:"Barlow Condensed";font-size:2.3rem;font-weight:700;color:var(--cyan)}
+.price small{font-size:.9rem;color:var(--muted);font-weight:600;font-family:"Barlow",sans-serif}
+.card ul{margin:0;padding-left:18px;color:var(--muted);font-size:.95rem}
+.status{align-self:flex-start;font-family:"IBM Plex Mono",monospace;font-weight:500;font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;
+  padding:4px 9px;border-radius:3px;background:rgba(255,176,58,.1);border:1px solid rgba(255,176,58,.5);color:var(--amber)}
+.status.soon{background:rgba(47,212,232,.1);border-color:var(--cyan-dim);color:var(--cyan)}
+.poll{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+.poll-options{display:grid;gap:10px;margin-top:22px}
+.poll-options button{text-align:left;background:var(--panel);border:1px solid var(--line2);border-radius:6px;padding:16px 18px;font-weight:600;min-height:56px;color:var(--ink)}
+.poll-options button:hover,.poll-options button[aria-pressed="true"]{border-color:var(--cyan);background:rgba(47,212,232,.08);color:var(--cyan)}
+.poll-result{background:var(--panel);border:1px solid var(--cyan-dim);border-top:2px solid var(--cyan);color:var(--ink);border-radius:var(--radius);padding:28px;min-height:220px}
+.poll-result h3{margin-top:0;font-size:1.5rem}
+.poll-result p{color:var(--muted)}
+.timeline{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:30px}
+.day{display:flex;gap:16px;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px 18px;align-items:flex-start}
+.day b{font-family:"IBM Plex Mono",monospace;background:transparent;border:1px solid var(--cyan-dim);color:var(--cyan);border-radius:6px;min-width:44px;height:44px;display:grid;place-items:center;font-weight:600}
+.day p{margin:2px 0 0;font-weight:600}
+.day span{color:var(--muted);font-size:.88rem;font-weight:500;display:block}
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center}
+.about .panel{background:var(--panel);border:1px solid var(--cyan-dim);border-left:3px solid var(--orange);color:var(--ink);border-radius:var(--radius);padding:34px}
+.about .panel .big{font-family:"Barlow Condensed";font-size:2.2rem;font-weight:700;line-height:1.12;text-transform:uppercase}
+.about .panel p{color:var(--muted)}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.tags span{background:rgba(47,212,232,.07);border:1px solid var(--line2);color:var(--muted);border-radius:4px;padding:7px 13px;font-weight:600;font-size:.88rem}
+.socials{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-top:30px}
+.social{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:24px;text-align:center}
+.social b{font-family:"Barlow Condensed";font-size:1.35rem;display:block;margin:8px 0 4px;text-transform:uppercase;letter-spacing:.02em}
+.social span{color:var(--muted);font-size:.9rem}
+.social .ico{width:48px;height:48px;margin:0 auto;border-radius:8px;background:transparent;border:1px solid var(--cyan-dim);color:var(--cyan);
+  display:grid;place-items:center;font-family:"Barlow Condensed";font-weight:700;font-size:1.2rem}
+.newsletter{background:var(--panel);border:1px solid var(--line2);border-top:2px solid var(--orange);color:var(--ink);border-radius:var(--radius);padding:40px;display:grid;grid-template-columns:1.1fr .9fr;gap:36px}
+.newsletter p{color:var(--muted)}
+.field{display:grid;gap:8px;margin-bottom:14px}
+.field label{font-weight:600;font-size:.92rem;color:var(--ink)}
+.field input,.field textarea,.field select{border:1px solid var(--line2);border-radius:6px;padding:12px 14px;min-height:50px;background:var(--panel3);color:var(--ink);width:100%}
+.field input::placeholder,.field textarea::placeholder{color:var(--faint)}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:.9rem;color:var(--muted);margin:6px 0 16px}
+.check input{width:22px;height:22px;flex:none;margin-top:1px;accent-color:var(--orange)}
+.note{font-size:.88rem;color:var(--faint)}
+.dark .note,.newsletter .note{color:var(--faint)}
+details{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:6px 20px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer;padding:14px 0;min-height:48px}
+details p{color:var(--muted);margin:0 0 16px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+footer.site{background:#05080c;color:var(--muted);padding:52px 0 34px;border-top:1px solid var(--line2)}
+.footer-grid{display:grid;grid-template-columns:1.5fr .8fr .8fr 1.1fr 1.1fr;gap:32px}
+footer h3{color:var(--ink);font-size:1.15rem;margin:0 0 14px}
+footer a,footer button.footlink{display:block;color:var(--muted);text-decoration:none;padding:7px 0;min-height:36px;background:none;border:none;text-align:left;cursor:pointer;font-size:1rem}
+footer a:hover,footer button.footlink:hover{color:var(--cyan)}
+footer .foot-note{font-size:.9rem;color:var(--faint)}
+.footer-legal{border-top:1px solid var(--line);margin-top:36px;padding-top:22px;font-size:.88rem;color:var(--faint)}
+.footer-legal p{margin:0 0 10px;max-width:72rem}
+.footer-legal strong{color:var(--muted)}
+.footer-bottom{border-top:1px solid var(--line);margin-top:22px;padding-top:20px;font-size:.88rem;display:flex;gap:10px 22px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+.footer-bottom nav{display:flex;gap:4px 18px;flex-wrap:wrap}
+.footer-bottom a,.footer-bottom button{display:inline-block;padding:6px 0;min-height:32px;font-size:.88rem}
+.cookiebar{position:fixed;left:0;right:0;bottom:0;z-index:55;background:#0b1119;color:var(--ink);
+  border-top:1px solid var(--cyan-dim);box-shadow:0 -18px 50px rgba(0,0,0,.6);
+  padding:16px max(20px,calc((100% - 1120px)/2)) calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.cookiebar h2{font-size:1.3rem;margin:0}
+.cookiebar p{margin:0;color:var(--muted);font-size:.92rem;flex:1 1 340px}
+.cookiebar .row{display:flex;gap:10px;flex-wrap:wrap}
+.cookiebar .btn{min-height:48px;padding:11px 18px}
+.cookiebar[hidden]{display:none}
+body.cookie-open .bottomnav{display:none}
+.switch-row{display:flex;gap:14px;align-items:flex-start;justify-content:space-between;border:1px solid var(--line2);
+  border-radius:6px;padding:16px;margin-bottom:12px;background:var(--panel3)}
+.switch-row p{margin:4px 0 0;font-size:.92rem;color:var(--muted)}
+.switch-row input{width:26px;height:26px;flex:none;margin-top:2px;accent-color:var(--cyan)}
+.modal-body h3{margin:24px 0 6px;font-size:1.3rem}
+.modal-body ul{padding-left:20px}
+.modal-body .updated{font-family:"IBM Plex Mono",monospace;font-size:.8rem;color:var(--faint);font-weight:500}
+.bottomnav{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(5,8,12,.97);backdrop-filter:blur(10px);border-top:1px solid var(--line2);
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+.bottomnav .inner{display:grid;grid-template-columns:repeat(5,1fr);max-width:720px;margin:0 auto}
+.bottomnav a{color:var(--muted);text-decoration:none;text-align:center;font-size:.72rem;font-weight:600;padding:9px 2px 8px;min-height:58px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}
+.bottomnav a svg{width:21px;height:21px}
+.bottomnav a.active,.bottomnav a:hover{color:var(--cyan)}
+dialog{border:1px solid var(--line2);border-radius:8px;padding:0;width:min(680px,calc(100% - 32px));max-height:86vh;color:var(--ink);background:var(--panel)}
+dialog::backdrop{background:rgba(2,4,7,.78)}
+.modal-body{padding:32px;overflow:auto;max-height:86vh}
+.modal-body h2{font-size:2rem}
+.modal-body p,.modal-body li{color:var(--muted)}
+.modal-body strong{color:var(--ink)}
+.modal-close{position:sticky;top:0;float:right;border:1px solid var(--line2);background:var(--panel2);color:var(--ink);border-radius:6px;
+  width:44px;height:44px;font-size:1.1rem;font-weight:700}
+.toast{position:fixed;left:50%;transform:translate(-50%,20px);bottom:calc(92px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  background:var(--panel2);border:1px solid var(--cyan-dim);color:var(--ink);font-weight:600;padding:13px 20px;border-radius:6px;opacity:0;pointer-events:none;transition:.25s;z-index:60;max-width:calc(100% - 32px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:900px){
+  .nav nav{display:none}
+  .hero-grid,.poll,.about,.newsletter,.contact-grid{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr 1fr}
+  .steps,.socials{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .timeline{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .footer-grid>div:first-child{grid-column:1/-1}
+  .cookiebar{gap:10px;padding:14px 16px calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .cookiebar .row{width:100%}
+  .cookiebar .btn{flex:1 1 30%;padding:10px 8px;font-size:.92rem}
+  .cookiebar .hide-mobile{display:none}
+  .search{margin-left:0;width:100%}.search input{width:100%;flex:1}
+  section{padding:46px 0}.hero{padding:40px 0}
+  .newsletter{padding:28px 22px}
+}
+@media(max-width:560px){.grid,.steps,.socials{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr}#offerGrid{grid-template-columns:1fr!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
+a.social{display:block;text-decoration:none;color:inherit}
+a.social:hover{border-color:var(--cyan)}
+a.social:hover b{color:var(--cyan)}
+body:has(dialog[open]) .cookiebar{display:none}
+</style>
+</head>
+<body>
+<div class="topbar">Darmowa paczka: 9 promptów, które oszczędzają czas po pracy · <a href="#prompty">Pobierz i kopiuj za darmo</a></div>
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="#start">AI <span>po ludzku</span></a>
+    <nav aria-label="Menu główne">
+      <a href="#o-mnie" data-i18n="navAbout">O mnie</a><a href="#prompty" data-i18n="navPrompts">Prompty</a>
+      <a href="#produkty" data-i18n="navCourse">Kurs</a><a href="#oferta" data-i18n="navTraining">Szkolenia</a>
+      <a href="#oferta" data-i18n="navConsult">Konsultacje</a><a href="#narzedzia" data-i18n="navTools">Narzędzia</a>
+      <a href="#poradniki">Blog</a><a href="#kontakt" data-i18n="navContact">Kontakt</a>
+      <button type="button" class="lang-toggle" id="langToggle" aria-label="Switch language / Zmień język">EN</button>
+    </nav>
+  </div>
+</header>
+<main id="start">
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div>
+        <span class="pill">Krótkie testy · ekran i głos · bez twarzy</span>
+        <h1>AI po ludzku <em>dla zapracowanych</em></h1>
+        <p class="sub">Pracuję na etacie i testuję AI po pracy. Pokazuję tylko to, co naprawdę oszczędza czas — w krótkich poradnikach, bez guru, bez ściemy i bez obietnic zarobku.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#prompty">Darmowe prompty<small>9 gotowych do skopiowania</small></a>
+          <a class="btn" href="#poradniki">Zobacz poradniki<small>test w 60 sekund</small></a>
+          <a class="btn dark" href="https://www.youtube.com/@cashflowaix1" target="_blank" rel="noopener noreferrer">YouTube: CashFlow AI<small>filmy i krótkie testy</small></a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>60 s</b><span>jeden test narzędzia</span></div>
+          <div class="stat"><b>14</b><span>tematów na pierwsze 2 tygodnie</span></div>
+          <div class="stat"><b>9</b><span>darmowych promptów na start</span></div>
+          <div class="stat"><b>0</b><span>obietnic łatwego zarobku</span></div>
+        </div>
+      </div>
+      <div class="hero-img"><img src="hero.webp" width="1600" height="1066" loading="eager" decoding="async" alt="Ilustracja biurka po pracy: laptop z checklistą, telefon z czatem AI, słuchawki i herbata"></div>
+    </div>
+  </div>
+
+  <section class="dark" aria-labelledby="jak">
+    <div class="wrap">
+      <span class="kicker">Jak to działa</span>
+      <h2 id="jak">Od krótkiego filmu do konkretnej pomocy</h2>
+      <p class="lead">Żadnych godzin teorii. Każdy materiał kończy się czymś, co możesz od razu skopiować i sprawdzić u siebie.</p>
+      <div class="steps">
+        <div class="step"><div class="no">1</div><h3>Krótki test</h3><p>Jedno narzędzie, jedno zadanie, wynik na ekranie — także to, co nie zadziałało.</p></div>
+        <div class="step"><div class="no">2</div><h3>Darmowa wartość</h3><p>Prompt, checklista albo poradnik na tej stronie. Bez płacenia za podstawy.</p></div>
+        <div class="step"><div class="no">3</div><h3>Twoja decyzja</h3><p>Ankieta pokazuje, czego najbardziej brakuje Ci czasu. Kolejne tematy wybierają odbiorcy.</p></div>
+        <div class="step"><div class="no">4</div><h3>Tani produkt</h3><p>Dopiero potem mini-poradnik w euro dla tych, którzy chcą iść dalej krok po kroku.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="poradniki" aria-labelledby="poradniki-h">
+    <div class="wrap">
+      <span class="kicker">Poradniki</span>
+      <h2 id="poradniki-h">Konkret zamiast teorii</h2>
+      <p class="lead">Sześć poradników na start. Każdy otwiera się tutaj, na stronie — przeczytasz w kilka minut i od razu przetestujesz.</p>
+      <div class="toolbar" role="group" aria-label="Filtr poradników">
+        <button class="chip" data-filter="all" aria-pressed="true">Wszystkie</button>
+        <button class="chip" data-filter="czas" aria-pressed="false">Oszczędność czasu</button>
+        <button class="chip" data-filter="bezpieczenstwo" aria-pressed="false">Bezpieczeństwo</button>
+        <button class="chip" data-filter="praca" aria-pressed="false">Praca i dom</button>
+        <label class="search"><span class="meta">Szukaj&nbsp;</span><input id="articleSearch" type="search" placeholder="np. prompt, oszustwo, plan"></label>
+      </div>
+      <div class="grid" id="articleGrid"></div>
+      <p class="empty" id="articleEmpty">Nic tu nie ma pod tą frazą. Spróbuj krótszego słowa albo wybierz „Wszystkie”.</p>
+    </div>
+  </section>
+
+  <section id="prompty" aria-labelledby="prompty-h" class="alt">
+    <div class="wrap">
+      <span class="kicker">Darmowe repo promptów</span>
+      <h2 id="prompty-h">Kopiuj, wklej, sprawdź u siebie</h2>
+      <p class="lead">Prompty pisane pod zapracowanych: plan tygodnia, pismo, wydatki w euro, nauka po pracy. Uzupełnij miejsca w nawiasach swoimi danymi — nie wklejaj haseł ani dokumentów.</p>
+      <div class="toolbar" role="group" aria-label="Filtr promptów">
+        <button class="chip" data-pfilter="all" aria-pressed="true">Wszystkie</button>
+        <button class="chip" data-pfilter="czas" aria-pressed="false">Czas</button>
+        <button class="chip" data-pfilter="praca" aria-pressed="false">Praca i dom</button>
+        <button class="chip" data-pfilter="bezpieczenstwo" aria-pressed="false">Bezpieczeństwo</button>
+        <button class="btn dark" id="downloadPrompts" type="button" style="margin-left:auto">Pobierz wszystkie (.txt)</button>
+      </div>
+      <div class="grid" id="promptGrid"></div>
+    </div>
+  </section>
+
+  <section id="narzedzia" aria-labelledby="narzedzia-h">
+    <div class="wrap">
+      <span class="kicker">Narzędzia po teście</span>
+      <h2 id="narzedzia-h">Co warto, a co odpuścić</h2>
+      <p class="lead">Werdykt po własnym teście, nie po reklamie. Jeśli przy narzędziu pojawi się link afiliacyjny, będzie oznaczony wprost — cena dla Ciebie się nie zmienia.</p>
+      <div class="grid" id="toolGrid" style="margin-top:30px"></div>
+      <p class="note" style="margin-top:18px">Zasada tej strony: polecam tylko to, co sam przetestowałem. Narzędzie bez testu nie dostaje rekomendacji, nawet jeśli płaci prowizję.</p>
+    </div>
+  </section>
+
+  <section id="produkty" class="dark" aria-labelledby="produkty-h">
+    <div class="wrap">
+      <span class="kicker">Produkty</span>
+      <h2 id="produkty-h">Najpierw darmowe. Potem tanie i konkretne.</h2>
+      <p class="lead">Ceny w euro, bez fałszywych „ostatnich miejsc”. Produkt powstaje dopiero, gdy ankieta i pytania pokażą, że jest potrzebny.</p>
+      <div class="grid" style="margin-top:32px">
+        <article class="card">
+          <span class="status soon">Dostępne teraz · za darmo</span>
+          <h3>Paczka promptów + checklista bezpieczeństwa</h3>
+          <p>9 promptów z tej strony i checklista kont w jednym pliku do pobrania.</p>
+          <ul><li>Gotowe do skopiowania</li><li>Bez zapisu na listę</li><li>Aktualizowana wraz z testami</li></ul>
+          <div class="price">0 €</div>
+          <button class="btn primary" type="button" data-download="checklista">Pobierz paczkę</button>
+        </article>
+        <article class="card">
+          <span class="status soon">Dostępne teraz · Gumroad</span>
+          <h3>50 gotowych promptów i 3 systemy pracy z AI</h3>
+          <p>Gotowy pakiet od CashFlow AI: 50 promptów do skopiowania i 3 systemy pracy z AI. Produkt cyfrowy, kupujesz i pobierasz na Gumroad.</p>
+          <ul><li>50 gotowych promptów</li><li>3 systemy pracy z AI</li><li>Płatność i dostawa przez Gumroad</li></ul>
+          <div class="price">9,99 €</div>
+          <a class="btn primary" href="https://tomaszxxx.gumroad.com/l/dhhiqz" target="_blank" rel="noopener noreferrer">Kup na Gumroad — 9,99 €</a>
+        </article>
+        <article class="card">
+          <span class="status">W przygotowaniu</span>
+          <h3>Mini-poradnik: AI po pracy w 7 wieczorów</h3>
+          <p>Siedem krótkich sesji po 20 minut: plan, pisma, wydatki, nauka i bezpieczeństwo kont.</p>
+          <ul><li>Format PDF, po polsku</li><li>Zadanie na każdy wieczór</li><li>Bez kursowej „waty”</li></ul>
+          <div class="price">14 € <small>planowana cena</small></div>
+          <button class="btn" type="button" data-interest="Mini-poradnik: AI po pracy w 7 wieczorów (14 €)">Zapisz mnie na listę chętnych</button>
+        </article>
+        <article class="card">
+          <span class="status">Po dowodzie sprzedaży</span>
+          <h3>Kurs: prompty, które działają za pierwszym razem</h3>
+          <p>Krótki kurs wideo o pisaniu poleceń do AI na przykładach z pracy i domu. Powstanie, gdy mini-poradnik się sprawdzi.</p>
+          <ul><li>Lekcje po kilka minut</li><li>Przykłady przed i po</li><li>Bez programowania</li></ul>
+          <div class="price">19 € <small>planowana cena</small></div>
+          <button class="btn" type="button" data-interest="Kurs: prompty, które działają za pierwszym razem (19 €)">Zapisz mnie na listę chętnych</button>
+        </article>
+      </div>
+      <p class="note" style="margin-top:18px">Chcesz mini-poradnik i kurs razem? Przy starcie sprzedaży pojawi się pakiet tańszy niż osobno. Na płatne produkty cyfrowe obowiązują zasady zwrotu opisane w stopce — 14 dni, zgodnie z prawem UE.</p>
+      <p class="note" id="interestNote" style="margin-top:10px">Lista chętnych działa na tej stronie: wybierz produkt, a przygotuję gotową wiadomość do skopiowania. Nic nie płacisz i nic nie jest wysyłane bez Ciebie.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="opinie-h" style="padding-bottom:0">
+    <div class="wrap">
+      <span class="kicker">Opinie</span>
+      <h2 id="opinie-h">Opinie tylko prawdziwe</h2>
+      <p class="lead">Profil dopiero startuje, więc nie zobaczysz tu wymyślonych cytatów. Pierwsze opinie pojawią się po starcie — wyłącznie od prawdziwych odbiorców, za ich zgodą i z imieniem, które sami podadzą.</p>
+      <div class="grid" style="margin-top:28px">
+        <article class="card"><span class="tag">Zasada 1</span><h3>Żadnych kupionych opinii</h3><p>Nie kupuję recenzji ani obserwujących. Liczby na tej stronie pochodzą z testów albo są oznaczone jako plan.</p></article>
+        <article class="card"><span class="tag">Zasada 2</span><h3>Także krytyka</h3><p>Jeśli narzędzie albo poradnik nie zadziała, pokażę to w materiale. Opinia negatywna uczy więcej niż laurka.</p></article>
+        <article class="card"><span class="tag">Twoja kolej</span><h3>Przetestuj i oceń</h3><p>Skopiuj darmowy prompt, sprawdź go po pracy i napisz w ankiecie albo kontakcie, co zadziałało, a co nie.</p><a class="more" href="#ankieta">Wypełnij ankietę →</a></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="ankieta" aria-labelledby="ankieta-h">
+    <div class="wrap poll">
+      <div>
+        <span class="kicker">Ankieta</span>
+        <h2 id="ankieta-h">Czego najbardziej brakuje Ci czasu?</h2>
+        <p class="lead">Jedna odpowiedź. Na jej podstawie dostaniesz od razu polecany poradnik, a ja wiem, jaki temat nagrać jako następny.</p>
+        <div class="poll-options" id="pollOptions"></div>
+      </div>
+      <div class="poll-result" id="pollResult" aria-live="polite">
+        <h3>Twój następny krok</h3>
+        <p>Wybierz odpowiedź po lewej, a pokażę Ci konkretny poradnik i prompt pod Twój problem. Bez rejestracji i bez zbierania danych.</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="plan-h" class="alt">
+    <div class="wrap">
+      <span class="kicker">Plan startu</span>
+      <h2 id="plan-h">Pierwsze 14 dni, dzień po dniu</h2>
+      <p class="lead">Jeden krótki materiał dziennie: hak w 2 sekundy, test na ekranie, wynik i ograniczenie, jedno pytanie do komentarzy.</p>
+      <div class="timeline" id="timeline"></div>
+    </div>
+  </section>
+
+  <section id="o-mnie" aria-labelledby="omnie-h">
+    <div class="wrap about">
+      <div class="panel">
+        <p class="big">„Testuję po pracy.<br>Pokazuję tylko to,<br>co działa.”</p>
+        <p>Format bez twarzy: ekran, jeden spójny głos i napisy na każdym filmie. Większość ogląda bez dźwięku — dlatego napisy są zawsze.</p>
+      </div>
+      <div>
+        <span class="kicker">O mnie</span>
+        <h2 id="omnie-h">Nie guru. Człowiek po pracy.</h2>
+        <p class="lead">Nie udaję programisty ani eksperta od wszystkiego. Mam mało czasu, więc każde narzędzie musi zarobić na swoje miejsce: oszczędzić minuty albo wypaść z listy. Testuję na prawdziwych zadaniach — plan tygodnia, pismo, wydatki w euro, nauka wieczorem — i pokazuję też błędy, bo to one uczą najszybciej.</p>
+        <p class="lead">Jeśli AI zrobi coś źle, zobaczysz to w materiale. Jeśli czegoś nie wiem, powiem wprost. Liczby tylko z dowodem albo oznaczone jako test.</p>
+        <div class="tags"><span>Test narzędzia w 60 s</span><span>AI oszczędza czas</span><span>Bezpieczeństwo i oszustwa</span><span>Droga do dodatkowego dochodu</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="oferta" aria-labelledby="oferta-h" style="padding-top:0">
+    <div class="wrap">
+      <span class="kicker">Oferta</span>
+      <h2 id="oferta-h">Więcej niż filmy</h2>
+      <p class="lead">Ta sama kolejność co wszędzie na tej stronie: najpierw darmowa wartość, potem tanie produkty, a usługi dopiero, gdy format się sprawdzi.</p>
+      <div class="grid" style="margin-top:30px;grid-template-columns:repeat(2,1fr)" id="offerGrid">
+        <article class="card">
+          <div class="offer-ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+          <h3>E-book: AI po pracy dla początkujących</h3>
+          <p>Krótki przewodnik po polsku: prompty do planu, pism i wydatków w euro, bezpieczeństwo kont i zadania na 7 wieczorów. Aktualizacje w cenie.</p>
+          <span class="meta">W przygotowaniu · planowana cena 14 €</span>
+          <button class="btn" type="button" data-interest="E-book: AI po pracy dla początkujących (14 €)">Zapisz mnie na listę chętnych</button>
+        </article>
+        <article class="card">
+          <div class="offer-ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3"/></svg></div>
+          <h3>Szkolenia i wystąpienia</h3>
+          <p>Praktyczne AI dla zespołów i grup: co działa po pracy, jak pisać prompty i jak nie dać się oszukać głosówkom AI. Format dopasowany do czasu słuchaczy.</p>
+          <span class="meta">Zapytania mailem: tsyrek71@gmail.com</span>
+          <a class="more" href="#kontakt">Zapytaj o szkolenie →</a>
+        </article>
+        <article class="card">
+          <div class="offer-ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+          <h3>Konsultacje AI 1:1</h3>
+          <p>60 minut rozmowy wideo o Twoim konkretnym problemie: dobór narzędzia, prompty do pracy i domu, bezpieczeństwo kont. Termin ustalamy indywidualnie.</p>
+          <span class="meta">Lista chętnych otwarta · cena w euro przy starcie</span>
+          <button class="btn" type="button" data-interest="Konsultacje AI 1:1 (60 minut)">Zapisz mnie na listę chętnych</button>
+        </article>
+        <article class="card">
+          <div class="offer-ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg></div>
+          <h3>Repo promptów</h3>
+          <p>Darmowa baza sprawdzonych promptów: czas, praca i dom, bezpieczeństwo. Kopiujesz jednym kliknięciem i używasz od razu, bez konta.</p>
+          <span class="meta">Dostępne teraz · za darmo</span>
+          <a class="more" href="#prompty">Przeglądaj prompty →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="sociale-h" style="padding-top:0">
+    <div class="wrap">
+      <span class="kicker">Znajdziesz mnie tutaj</span>
+      <h2 id="sociale-h">YouTube, Gumroad i kontakt</h2>
+      <p class="lead">Filmy znajdziesz na kanale CashFlow AI na YouTube, a gotowy pakiet promptów na Gumroad. Pytania wyślesz mailem.</p>
+      <div class="socials">
+        <a class="social" href="https://www.youtube.com/@cashflowaix1" target="_blank" rel="noopener noreferrer"><div class="ico">▶</div><b>YouTube</b><span>CashFlow AI · @cashflowaix1<br>filmy i poradniki</span></a>
+        <a class="social" href="https://tomaszxxx.gumroad.com/l/dhhiqz" target="_blank" rel="noopener noreferrer"><div class="ico">★</div><b>Gumroad</b><span>50 gotowych promptów<br>i 3 systemy pracy z AI — 9,99 €</span></a>
+        <a class="social" href="mailto:tsyrek71@gmail.com"><div class="ico">@</div><b>E-mail</b><span>tsyrek71@gmail.com<br>pytania, zwroty, RODO</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="news-h" style="padding-top:0">
+    <div class="wrap">
+      <div class="newsletter">
+        <div>
+          <span class="kicker">Checklista za darmo</span>
+          <h2 id="news-h">Bezpieczeństwo kont w 60 sekund</h2>
+          <p>Jedna strona: hasła, weryfikacja dwuetapowa, sesje, fałszywe głosówki AI i co zrobić, gdy coś wygląda podejrzanie. Pobierasz od razu, bez zapisu.</p>
+          <button class="btn primary" type="button" data-download="checklista">Pobierz checklistę (.txt)</button>
+        </div>
+        <form id="newsForm">
+          <div class="field"><label for="newsEmail">Newsletter — jeden konkret w tygodniu</label>
+            <input id="newsEmail" type="email" required placeholder="Twój adres e-mail" autocomplete="email"></div>
+          <label class="check"><input type="checkbox" id="newsConsent" required>
+            <span>Chcę otrzymywać newsletter o praktycznym AI i akceptuję <button type="button" data-legal="prywatnosc" style="background:none;border:none;padding:0;color:var(--cyan);text-decoration:underline;cursor:pointer;font:inherit">politykę prywatności</button>. Wiem, że zgodę mogę wycofać w każdej chwili, a w każdej wiadomości będzie link do wypisu.</span></label>
+          <button class="btn primary" type="submit" style="width:100%">Zapisz się</button>
+          <button type="button" data-legal="newsletter-podglad" style="background:none;border:none;color:var(--cyan);font-weight:700;cursor:pointer;padding:12px 0 0">Zobacz, co dokładnie dostajesz →</button>
+          <p class="note" id="newsNote">Zapis startuje wraz z profilem. Formularz przygotuje gotową wiadomość z Twoim adresem do skopiowania — nic nie wysyła się samo.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="faq-h" style="padding-top:0">
+    <div class="wrap">
+      <span class="kicker">Pytania</span>
+      <h2 id="faq-h">Zanim zapytasz</h2>
+      <div style="margin-top:26px">
+        <details><summary>Czy muszę się znać na technologii?</summary><p>Nie. Każdy poradnik zaczyna się od zera i kończy zadaniem, które zrobisz na telefonie. Jeśli coś wymaga konta albo płatności, mówię o tym przed testem, nie po.</p></details>
+        <details><summary>Czy obiecujesz zarobek z AI?</summary><p>Nie. Pokazuję drogę do dodatkowego dochodu krok po kroku, z liczbami i błędami, ale bez gwarancji. Kto obiecuje pewny zarobek, zwykle zarabia na Tobie.</p></details>
+        <details><summary>Dlaczego bez twarzy?</summary><p>Bo liczy się test na ekranie, nie prezenter. Jeden spójny głos, napisy zawsze i konkret w pierwszych sekundach — tak łatwiej ocenić, czy narzędzie działa.</p></details>
+        <details><summary>Jak działają linki afiliacyjne?</summary><p>Jeśli polecane narzędzie ma program afiliacyjny, link będzie oznaczony wprost przy rekomendacji. Cena dla Ciebie jest taka sama, a ja dostaję prowizję tylko za narzędzia, które sam przetestowałem.</p></details>
+        <details><summary>Co z moimi danymi w promptach?</summary><p>Nie wklejaj do AI haseł, numerów dokumentów ani cudzych danych. W promptach z tej strony zostawiasz tylko to, co potrzebne do zadania — resztę zastępujesz nawiasami.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontakt" class="alt" aria-labelledby="kontakt-h">
+    <div class="wrap contact-grid">
+      <div>
+        <span class="kicker">Kontakt</span>
+        <h2 id="kontakt-h">Masz temat do testu?</h2>
+        <p class="lead">Napisz, co zjada Ci czas po pracy. Najlepsze pytania trafiają do kolejnych materiałów, a odpowiedzi na komentarze są stałym punktem planu.</p>
+        <p class="lead">Napisz bezpośrednio na <a href="mailto:tsyrek71@gmail.com" style="color:var(--cyan);font-weight:700">tsyrek71@gmail.com</a>.</p>
+        <p class="note">Formularz poniżej tylko przygotowuje gotową wiadomość do skopiowania na Twoim urządzeniu. Strona nie zbiera i nie wysyła danych sama — wklej wiadomość do maila na tsyrek71@gmail.com.</p>
+      </div>
+      <form id="contactForm">
+        <div class="field"><label for="cName">Twoje imię lub ksywka</label><input id="cName" required autocomplete="name" placeholder="np. Marek"></div>
+        <div class="field"><label for="cTopic">Temat</label>
+          <select id="cTopic"><option>Temat do testu</option><option>Pytanie o poradnik</option><option>Lista chętnych na produkt</option><option>Współpraca</option><option>Inne</option></select></div>
+        <div class="field"><label for="cMsg">Wiadomość</label><textarea id="cMsg" rows="4" required placeholder="Co mam przetestować i na jakim zadaniu?"></textarea></div>
+        <button class="btn dark" type="submit" style="width:100%">Przygotuj wiadomość do skopiowania</button>
+        <p class="note" id="contactNote" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="#start">AI <span>po ludzku</span></a>
+        <p style="max-width:22rem">Krótkie testy narzędzi AI dla zapracowanych. Ekran, głos i konkret — bez obietnic zarobku.</p>
+        <p class="foot-note">Aiekran.nl · CashFlow AI · Kontakt: <a href="mailto:tsyrek71@gmail.com" style="color:var(--cyan)">tsyrek71@gmail.com</a></p>
+        <p class="foot-note">Treści edukacyjne po polsku. Ceny w euro. Linki afiliacyjne i treści wspierane przez AI oznaczane wprost.</p>
+      </div>
+      <nav aria-label="Mapa strony"><h3>Mapa strony</h3>
+        <a href="#poradniki">Poradniki AI</a><a href="#prompty">Darmowe prompty</a><a href="#narzedzia">Testy narzędzi</a>
+        <a href="#produkty">Kurs i produkty</a><a href="https://www.youtube.com/@cashflowaix1" target="_blank" rel="noopener noreferrer">YouTube: CashFlow AI</a><a href="https://tomaszxxx.gumroad.com/l/dhhiqz" target="_blank" rel="noopener noreferrer">Pakiet 50 promptów (Gumroad)</a><a href="#oferta">Szkolenia i konsultacje</a><a href="#ankieta">Ankieta</a><a href="#o-mnie">O mnie</a>
+      </nav>
+      <nav aria-label="Pomoc"><h3>Pomoc</h3>
+        <a href="#kontakt">Kontakt</a><a href="#news-h">Newsletter</a>
+        <button type="button" class="footlink" data-open="unsubscribe">Wypisz się z newslettera</button>
+        <button type="button" class="footlink" data-legal="zwroty">Zwroty i rezygnacja (14 dni)</button>
+        <button type="button" class="footlink" data-legal="dostepnosc">Dostępność</button>
+        <a href="#start">Wróć na górę</a>
+      </nav>
+      <nav aria-label="Prywatność i cookies"><h3>Prywatność i cookies</h3>
+        <button type="button" class="footlink" data-legal="prywatnosc">Polityka prywatności (RODO)</button>
+        <button type="button" class="footlink" data-legal="cookies">Pliki cookies</button>
+        <button type="button" class="footlink" data-open="cookie-settings">Ustawienia cookies</button>
+        <button type="button" class="footlink" data-legal="prawa">Twoje prawa do danych</button>
+        <button type="button" class="footlink" data-open="unsubscribe">Odsubskrybowanie</button>
+      </nav>
+      <nav aria-label="Zasady i prawo"><h3>Zasady i prawo</h3>
+        <button type="button" class="footlink" data-legal="regulamin">Regulamin strony</button>
+        <button type="button" class="footlink" data-legal="afiliacje">Linki afiliacyjne i reklama</button>
+        <button type="button" class="footlink" data-legal="ai">Treści i głos AI — oznaczenia</button>
+        <button type="button" class="footlink" data-legal="prawa-autorskie">Prawa autorskie</button>
+        <button type="button" class="footlink" data-legal="administrator">Kontakt / Administrator</button>
+      </nav>
+    </div>
+    <div class="footer-legal">
+      <p><strong>Informacja prawna:</strong> treści na tej stronie mają charakter edukacyjny i nie są poradą finansową, prawną, podatkową ani medyczną. Nie obiecujemy zarobku ani konkretnych wyników. Przed decyzją o pieniądzach, zdrowiu lub sprawach urzędowych zweryfikuj informacje w źródle albo u specjalisty.</p>
+      <p><strong>Reklama i afiliacje:</strong> rekomendacje opierają się na własnych testach. Link afiliacyjny lub materiał sponsorowany jest oznaczany wprost przy treści; cena dla Ciebie się nie zmienia.</p>
+      <p><strong>AI:</strong> część materiałów powstaje przy wsparciu narzędzi AI, a głos lektora w filmach jest głosem syntetycznym — zawsze oznaczonym. Fakty, liczby i daty weryfikujemy przed publikacją.</p>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Aiekran.nl · AI po ludzku · CashFlow AI. Wszelkie prawa zastrzeżone.</span>
+      <nav aria-label="Linki prawne">
+        <button type="button" class="footlink" data-legal="prywatnosc">Prywatność</button>
+        <button type="button" class="footlink" data-legal="cookies">Cookies</button>
+        <button type="button" class="footlink" data-open="cookie-settings">Ustawienia cookies</button>
+        <button type="button" class="footlink" data-open="unsubscribe">Wypisz się</button>
+        <button type="button" class="footlink" data-legal="regulamin">Regulamin</button>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<div class="cookiebar" id="cookieBar" role="region" aria-labelledby="cookieTitle" aria-describedby="cookieDesc">
+  <h2 id="cookieTitle">Pliki cookies</h2>
+  <p id="cookieDesc">Ta strona nie używa cookies reklamowych ani śledzących.<span class="hide-mobile"> Twój wybór zapamiętujemy tylko na czas tej wizyty, bez zapisu cookies. Czcionki ładują się z tej samej strony. Szczegóły w polityce cookies — zgodę zmienisz w każdej chwili w stopce.</span></p>
+  <div class="row">
+    <button type="button" class="btn primary" id="cookieAccept">Akceptuję wszystkie</button>
+    <button type="button" class="btn" id="cookieEssential">Tylko niezbędne</button>
+    <button type="button" class="btn" id="cookieCustomize">Dostosuj ustawienia</button>
+  </div>
+</div>
+
+<nav class="bottomnav" aria-label="Menu dolne">
+  <div class="inner">
+    <a href="#start" data-nav="start"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/></svg>Start</a>
+    <a href="#poradniki" data-nav="poradniki"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16M4 12h16M4 19h10"/></svg>Poradniki</a>
+    <a href="#prompty" data-nav="prompty"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>Prompty</a>
+    <a href="#ankieta" data-nav="ankieta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>Ankieta</a>
+    <a href="#kontakt" data-nav="kontakt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Kontakt</a>
+  </div>
+</nav>
+
+<dialog id="reader" aria-labelledby="readerTitle">
+  <div class="modal-body">
+    <button class="modal-close" id="readerClose" aria-label="Zamknij">✕</button>
+    <span class="tag" id="readerTag"></span>
+    <h2 id="readerTitle"></h2>
+    <p class="meta" id="readerMeta"></p>
+    <div id="readerBody"></div>
+  </div>
+</dialog>
+<dialog id="unsubscribeDialog" aria-labelledby="unsubTitle">
+  <div class="modal-body">
+    <button class="modal-close" data-close aria-label="Zamknij">✕</button>
+    <span class="tag">Newsletter</span>
+    <h2 id="unsubTitle">Wypisz się z newslettera</h2>
+    <p>Wypis jest bezpłatny, bez podawania powodu i działa od razu. Każda wiadomość newslettera zawiera też link „Wypisz się” — jedno kliknięcie wystarczy, bez logowania.</p>
+    <p>Newsletter startuje wraz z profilem, dlatego formularz poniżej przygotowuje gotową wiadomość wypisu do skopiowania i wysłania kanałem kontaktowym strony. Gdy lista ruszy w systemie mailingowym, ten sam adres wypisze Cię automatycznie.</p>
+    <form id="unsubForm">
+      <div class="field"><label for="unsubEmail">Adres e-mail zapisany na newsletter</label>
+        <input id="unsubEmail" type="email" required placeholder="Twój adres e-mail" autocomplete="email"></div>
+      <button class="btn dark" type="submit" style="width:100%">Przygotuj wypis do skopiowania</button>
+      <p class="note" id="unsubNote" aria-live="polite">Po wypisie nie wyślemy Ci kolejnych wiadomości marketingowych. Adres może zostać na liście wykluczeń tylko po to, by przypadkiem nie zapisać go ponownie.</p>
+    </form>
+  </div>
+</dialog>
+
+<dialog id="cookieDialog" aria-labelledby="cookieSettingsTitle">
+  <div class="modal-body">
+    <button class="modal-close" data-close aria-label="Zamknij">✕</button>
+    <span class="tag">Prywatność</span>
+    <h2 id="cookieSettingsTitle">Ustawienia cookies</h2>
+    <p>Wybierz, na co się zgadzasz. Opcjonalne kategorie są domyślnie wyłączone i nic się nie włączy bez Twojej zgody. Wybór obowiązuje na czas tej wizyty i możesz go zmienić w stopce strony.</p>
+    <div class="switch-row">
+      <div><strong>Niezbędne</strong><p>Potrzebne do działania strony i zapamiętania wyboru cookies. Zawsze aktywne.</p></div>
+      <input type="checkbox" checked disabled aria-label="Cookies niezbędne, zawsze aktywne">
+    </div>
+    <div class="switch-row">
+      <div><strong>Analityczne</strong><p>Pomiar odwiedzin i popularności poradników. Obecnie nie używamy narzędzi analitycznych.</p></div>
+      <input type="checkbox" id="consentAnalytics" aria-label="Zgoda na cookies analityczne">
+    </div>
+    <div class="switch-row">
+      <div><strong>Marketingowe</strong><p>Reklama i remarketing. Obecnie nie używamy cookies marketingowych.</p></div>
+      <input type="checkbox" id="consentMarketing" aria-label="Zgoda na cookies marketingowe">
+    </div>
+    <div class="row" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
+      <button type="button" class="btn primary" id="cookieSave">Zapisz wybór</button>
+      <button type="button" class="btn" id="cookieRejectAll">Odrzuć opcjonalne</button>
+    </div>
+  </div>
+</dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+var ARTICLES=[
+{id:"prompty-po-pracy",cat:"czas",tag:"Oszczędność czasu",title:"3 prompty, które ratują mnie po pracy",mins:4,lead:"Plan wieczoru, streszczenie długiej wiadomości i lista zakupów z tego, co masz w lodówce. Trzy polecenia, które działają od pierwszego wklejenia.",
+body:["<p>Po pracy nie masz siły na naukę narzędzia. Masz siłę na jedno wklejenie. Dlatego te prompty mają stałą budowę: <strong>zadanie, kontekst, format odpowiedzi</strong>. AI nie zgaduje, tylko wypełnia ramę.</p>","<h3>1. Plan wieczoru w 20 minut</h3><p>Podajesz, ile masz czasu i co musi się wydarzyć. AI układa kolejność i zostawia bufor. Ty tylko poprawiasz to, co nierealne — i właśnie ta poprawka jest najważniejsza, bo pokazuje, czy plan jest Twój.</p>","<h3>2. Streszczenie bez lania wody</h3><p>Długa wiadomość albo artykuł zamienia się w 5 punktów i jedną decyzję: co z tym zrobić. Jeśli AI dopisze coś, czego nie było, każ mu wskazać zdanie źródłowe.</p>","<h3>3. Zakupy z lodówki</h3><p>Wpisujesz składniki, dostajesz 2 dania i brakującą listę. Ograniczenie: AI nie zna cen w Twoim sklepie, więc budżet liczysz sam.</p>","<p><strong>Zadanie na dziś:</strong> skopiuj prompt „Plan wieczoru” z repo poniżej i przetestuj na jutrzejszym dniu.</p>"]},
+{id:"falszywa-glosowka",cat:"bezpieczenstwo",tag:"Bezpieczeństwo",title:"Jak rozpoznać fałszywą wiadomość głosową AI",mins:5,lead:"Głos bliskiej osoby prosi o przelew? Trzy sprawdzenia, zanim cokolwiek wyślesz: oddzwoń, zapytaj o szczegół, ustal hasło rodzinne.",
+body:["<p>Synteza głosu potrafi dziś skopiować barwę z krótkiej próbki. Dlatego sam głos przestał być dowodem tożsamości — tak jak kiedyś przestał nim być numer telefonu na wyświetlaczu.</p>","<h3>Trzy sprawdzenia</h3><ul><li><strong>Oddzwoń</strong> na znany numer, nie na ten z wiadomości.</li><li><strong>Zapytaj o szczegół</strong>, którego nie ma w sieci: co jedliśmy w niedzielę, jak nazywa się sąsiad.</li><li><strong>Ustal hasło rodzinne</strong> — jedno słowo znane tylko Wam, używane przy prośbach o pieniądze.</li></ul>","<p>Presja czasu to czerwona flaga. Prawdziwa pilna sprawa wytrzyma dwie minuty weryfikacji, oszustwo — nie.</p>","<p><strong>Zadanie na dziś:</strong> ustal hasło rodzinne z jedną bliską osobą. To najtańsze zabezpieczenie, jakie istnieje.</p>"]},
+{id:"plan-tygodnia",cat:"czas",tag:"Oszczędność czasu",title:"AI napisało mi plan tygodnia — co poprawiłem ręcznie",mins:4,lead:"Plan wyglądał idealnie i był niewykonalny. Pokazuję trzy poprawki, które zamieniają ładną tabelkę w tydzień, który da się przeżyć.",
+body:["<p>AI układa plan jak dla człowieka bez zmęczenia: praca, trening, nauka, dom — wszystko po kolei, zero przerw. Pierwsza wersja zawsze jest za gęsta.</p>","<h3>Trzy poprawki</h3><ul><li><strong>Bufor 30 minut</strong> po pracy, zanim cokolwiek się zacznie.</li><li><strong>Jedna rzecz dziennie</strong> poza pracą i domem. Reszta to bonus, nie obowiązek.</li><li><strong>Wieczór wolny</strong> wpisany w plan jak spotkanie — inaczej zniknie pierwszy.</li></ul>","<p>Dobry prompt zawiera ograniczenia, nie tylko zadania. Napisz AI wprost: „mam 45 minut dziennie i jestem zmęczony po zmianie” — odpowiedź zmieni się całkowicie.</p>"]},
+{id:"kurs-ai",cat:"praca",tag:"Praca i dom",title:"Nie kupuj kursu AI, zanim sprawdzisz te 5 rzeczy",mins:5,lead:"Darmowe podstawy wystarczą na start. Kurs ma sens dopiero, gdy wiesz, jaki problem rozwiązuje — oto lista kontrolna przed zakupem.",
+body:["<p>Rynek kursów AI zarabia na poczuciu, że zostajesz w tyle. Zanim zapłacisz, sprawdź:</p>","<ul><li>Czy program pokazuje <strong>konkretne zadania</strong>, czy tylko nazwy narzędzi?</li><li>Czy lekcje są <strong>krótkie</strong> i da się je zrobić po pracy?</li><li>Czy autor pokazuje <strong>błędy i ograniczenia</strong>, czy tylko sukcesy?</li><li>Czy cena jest <strong>jednorazowa</strong>, bez ukrytego abonamentu?</li><li>Czy umiesz nazwać <strong>jeden problem</strong>, który kurs rozwiąże w tym tygodniu?</li></ul>","<p>Jeśli na ostatnie pytanie nie masz odpowiedzi, zacznij od darmowych promptów z tej strony. Kurs kupisz później — mądrzej i taniej.</p>"]},
+{id:"pismo-nl",cat:"praca",tag:"Praca i dom",title:"Tłumacz AI na holenderskim piśmie urzędowym",mins:5,lead:"AI dobrze tłumaczy sens pisma, ale daty, kwoty i terminy musisz zweryfikować sam. Pokazuję bezpieczny sposób krok po kroku.",
+body:["<p>Pismo z urzędu w obcym języku stresuje podwójnie: nie wiesz, co jest w środku, i boisz się terminu. AI pomaga zrozumieć sens w minutę — pod warunkiem, że nie wklejasz danych osobowych.</p>","<h3>Bezpieczny sposób</h3><ul><li>Zamaż nazwisko, adres i numery spraw przed zdjęciem lub wklejeniem.</li><li>Poproś o: streszczenie, listę terminów i listę wymaganych działań.</li><li>Każdą datę i kwotę porównaj z oryginałem znak po znaku.</li><li>Przy decyzji z konsekwencjami finansowymi potwierdź tłumaczenie u człowieka.</li></ul>","<p>AI jest świetnym pierwszym czytelnikiem i słabym ostatnim. Ta granica chroni Cię przed drogą pomyłką.</p>"]},
+{id:"bledy-ai",cat:"bezpieczenstwo",tag:"Bezpieczeństwo",title:"Co AI zrobiło źle w moim teście",mins:4,lead:"Zmyślone źródło, pewny ton i błędna data. Trzy typowe wpadki AI i jedno zdanie, które każe jej się przyznać do niepewności.",
+body:["<p>Najgroźniejsza cecha AI to nie błędy, tylko pewność, z jaką je podaje. W testach widziałem zmyślone tytuły artykułów, daty przesunięte o rok i przepisy, które nie istnieją.</p>","<h3>Jedno zdanie obronne</h3><p>Dopisuj do ważnych promptów: <em>„Jeśli czegoś nie jesteś pewien, napisz to wprost i wskaż, co mam zweryfikować.”</em> Odpowiedź robi się ostrożniejsza i uczciwsza.</p>","<ul><li>Fakty sprawdzaj w źródle, nie w czacie.</li><li>Liczby przeliczaj kalkulatorem.</li><li>Przy zdrowiu, prawie i pieniądzach AI to wstęp, nie decyzja.</li></ul>"]}
+];
+var PROMPTS=[
+{cat:"czas",tag:"Czas",title:"Plan wieczoru po pracy",text:"Mam dziś [45] minut po pracy. Muszę: [lista zadań]. Jestem zmęczony po zmianie. Ułóż realistyczny plan krok po kroku z buforem 10 minut i jedną rzeczą, którą mogę odpuścić bez konsekwencji."},
+{cat:"czas",tag:"Czas",title:"Streszczenie w 5 punktach",text:"Streść poniższy tekst w maksymalnie 5 punktach. Na końcu napisz jedną decyzję, którą powinienem podjąć, i wskaż zdanie z tekstu, na którym się opierasz. Tekst: [wklej]"},
+{cat:"czas",tag:"Czas",title:"Plan tygodnia z ograniczeniami",text:"Ułóż plan tygodnia: praca [godziny], dojazdy [czas], mam [45] minut dziennie na naukę AI. Jedna dodatkowa rzecz dziennie, jeden wieczór całkowicie wolny, bufor po pracy. Pokaż tabelę dzień po dniu."},
+{cat:"praca",tag:"Praca i dom",title:"Wydatki w euro bez porad finansowych",text:"Oto moje wydatki z tego tygodnia w euro: [lista]. Pogrupuj je w kategorie, policz sumy i wskaż 3 największe pozycje. Nie dawaj porad finansowych, tylko porządkuj dane."},
+{cat:"praca",tag:"Praca i dom",title:"Pismo urzędowe — sens i terminy",text:"Przetłumacz sens tego pisma na prosty polski. Wypisz osobno: wszystkie daty i terminy, kwoty oraz działania, których ode mnie wymagają. Jeśli czegoś nie jesteś pewien, zaznacz to. Tekst bez danych osobowych: [wklej]"},
+{cat:"praca",tag:"Praca i dom",title:"Zakupy z tego, co mam",text:"W lodówce mam: [składniki]. Zaproponuj 2 proste dania na dziś i jutro oraz krótką listę brakujących produktów. Budżet na braki: [kwota] euro."},
+{cat:"praca",tag:"Praca i dom",title:"Nauka w 20 minut",text:"Uczę się [temat] po pracy, mam 20 minut. Podziel materiał na dzisiejszą sesję: 10 minut wyjaśnienia prostym językiem, 5 minut przykładu, 5 minut pytań sprawdzających. Zacznij od razu."},
+{cat:"bezpieczenstwo",tag:"Bezpieczeństwo",title:"Czy to oszustwo?",text:"Dostałem taką wiadomość: [wklej treść bez linków i danych]. Wskaż sygnały ostrzegawcze, wyjaśnij, na czym może polegać oszustwo, i napisz, co powinienem zrobić krok po kroku. Nie klikam żadnych linków."},
+{cat:"bezpieczenstwo",tag:"Bezpieczeństwo",title:"Weryfikacja odpowiedzi AI",text:"Sprawdź swoją poprzednią odpowiedź: wskaż, które twierdzenia są pewne, które wymagają weryfikacji i gdzie mógłbyś się mylić. Przy każdym niepewnym punkcie napisz, jak mogę go sprawdzić."}
+];
+var TOOLS=[
+{tag:"Czat AI",name:"Asystent czatu do codziennych zadań",verdict:"Warto na start",text:"Plan, streszczenia, pisma i nauka w jednym miejscu. Zacznij od darmowej wersji — płatna ma sens dopiero, gdy codziennie uderzasz w limit."},
+{tag:"Napisy do filmów",name:"Automatyczne napisy po polsku",verdict:"Warto",text:"Większość ogląda bez dźwięku, więc napisy decydują o zasięgu. Sprawdzaj polskie znaki i nazwy własne — tu AI myli się najczęściej."},
+{tag:"Głos lektora",name:"Jeden spójny głos do wszystkich filmów",verdict:"Warto, z zasadą",text:"Ten sam głos wszędzie buduje rozpoznawalność. Wybierz głos z jasną licencją komercyjną i zapisz jego ustawienia, żeby brzmiał identycznie w każdym materiale."},
+{tag:"Grafiki",name:"Generator okładek rolek",verdict:"Tylko jako szkic",text:"Dobry do pomysłu, słaby do finalnej okładki: tekst na grafikach nadal potrafi się wysypać. Okładkę składaj w edytorze, 3–5 słów, ten sam układ."},
+{tag:"Automatyzacja",name:"Publikacja „raz, a leci wszędzie”",verdict:"Później",text:"Kuszące, ale na starcie ważniejsza jest regularność i jakość niż automat. Automatyzuj dopiero format, który już działa ręcznie."},
+{tag:"Kursy",name:"Drogi kurs AI na start",verdict:"Odpuść na razie",text:"Podstawy masz za darmo, także na tej stronie. Płać dopiero za konkretny problem, który umiesz nazwać jednym zdaniem."}
+];
+var DAYS=[
+["3 prompty, które ratują mnie po pracy","czas"],["Test darmowego agenta AI na jednym zadaniu","test"],
+["AI napisało mi plan tygodnia — co poprawiłem ręcznie","czas"],["Jak rozpoznać fałszywą wiadomość głosową AI","bezpieczeństwo"],
+["Porównanie dwóch darmowych narzędzi do napisów","test"],["Nie kupuj kursu AI, zanim sprawdzisz te 5 rzeczy","pieniądze"],
+["Ankieta: czego najbardziej brakuje Ci czasu?","ankieta"],["Prompt do porządkowania wydatków w euro","praca i dom"],
+["Test tłumacza AI na holenderskim piśmie urzędowym","praca i dom"],["Co AI zrobiło źle w moim teście","bezpieczeństwo"],
+["Checklista bezpieczeństwa kont w 60 sekund","bezpieczeństwo"],["Darmowa paczka promptów — jak używać","czas"],
+["Odpowiedzi na 3 komentarze","społeczność"],["Podsumowanie liczb tygodnia","pieniądze"]];
+var POLL=[
+{label:"Planowania dnia i tygodnia",title:"Zacznij od planu z ograniczeniami",text:"Twój problem to nie brak narzędzi, tylko za gęsty plan. Przeczytaj poradnik o planie tygodnia i skopiuj prompt „Plan wieczoru po pracy”.",article:"plan-tygodnia"},
+{label:"Pism, maili i dokumentów",title:"Zacznij od bezpiecznego tłumaczenia",text:"AI zrozumie pismo w minutę, ale daty i kwoty weryfikujesz sam. Poradnik o piśmie urzędowym pokazuje bezpieczny sposób.",article:"pismo-nl"},
+{label:"Bezpieczeństwa kont i oszustw",title:"Zacznij od hasła rodzinnego",text:"Fałszywe głosówki to realne zagrożenie. Ustal hasło rodzinne i pobierz darmową checklistę bezpieczeństwa z tej strony.",article:"falszywa-glosowka"},
+{label:"Nauki nowych rzeczy po pracy",title:"Zacznij od sesji 20 minut",text:"Nie potrzebujesz kursu, tylko krótkiej sesji dziennie. Skopiuj prompt „Nauka w 20 minut” i sprawdź, czy wytrzymasz tydzień.",article:"kurs-ai"},
+{label:"Dodatkowego dochodu",title:"Zacznij od darmowej wartości",text:"Droga jest prosta i bez gwarancji: darmowa pomoc, lista odbiorców, tani produkt. Najpierw przeczytaj, czego nie kupować.",article:"kurs-ai"}];
+var LEGAL_UPDATED="Ostatnia aktualizacja: 24 grudnia 2026 r.";
+var MAIL='<a href="mailto:tsyrek71@gmail.com">tsyrek71&#64;gmail.com</a>';
+var LEGAL={
+prywatnosc:{title:"Polityka prywatności (RODO / AVG)",body:"<p class='updated'>"+LEGAL_UPDATED+"</p>"
++"<h3>1. Administrator</h3><p>Administratorem danych jest właściciel marki <strong>Aiekran / CashFlow AI</strong> (strona aiekran.nl). Kontakt we wszystkich sprawach dotyczących danych: "+MAIL+". Nie podajemy adresu ani telefonu — kontakt odbywa się wyłącznie mailowo.</p>"
++"<h3>2. Czego strona nie robi</h3><p>aiekran.nl to statyczna strona na hostingu GitHub Pages. Nie ma kont użytkowników, nie zbiera danych osobowych automatycznie, nie używa narzędzi analitycznych ani cookies reklamowych i śledzących. Formularze na stronie (kontakt, newsletter, wypis) działają tylko w Twojej przeglądarce: przygotowują tekst do skopiowania i niczego nie wysyłają. Ankieta i pliki do pobrania działają lokalnie. Czcionki są zapisane na tej samej stronie, więc przeglądarka nie łączy się z Google Fonts.</p>"
++"<h3>3. Logi hostingu</h3><p>Jak każdy serwer, hosting GitHub Pages (GitHub, Inc.) może zapisywać techniczne dane połączenia, np. adres IP, w celu bezpieczeństwa i działania usługi. My nie mamy dostępu do tych logów i nie łączymy ich z osobami.</p>"
++"<h3>4. Wiadomości e-mail</h3><p>Jeśli napiszesz na "+MAIL+", przetwarzamy Twój adres e-mail i treść wiadomości wyłącznie po to, by odpowiedzieć i załatwić sprawę (podstawa: art. 6 ust. 1 lit. b lub f RODO — Twoje zapytanie i nasz uzasadniony interes w udzieleniu odpowiedzi). Wiadomości przechowujemy tak długo, jak to potrzebne do załatwienia sprawy, a potem usuwamy. Nie zapisujemy Cię na żadną listę mailingową bez Twojej wyraźnej zgody.</p>"
++"<h3>5. Zakupy na Gumroad</h3><p>Produkty cyfrowe kupujesz na zewnętrznej platformie Gumroad (Gumroad, Inc.). Sprzedaż, płatność, dostawę pliku i dane kupującego obsługuje Gumroad jako odrębny administrator — obowiązuje tam polityka prywatności Gumroad. My nie otrzymujemy danych Twojej karty.</p>"
++"<h3>6. Linki zewnętrzne</h3><p>Po kliknięciu linku do YouTube lub Gumroad przechodzisz do serwisu zewnętrznego, który działa według własnych zasad prywatności i cookies.</p>"
++"<h3>7. Twoje prawa</h3><p>Masz prawo do dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia danych, sprzeciwu oraz wycofania zgody. Wystarczy mail na "+MAIL+". Odpowiadamy bez zbędnej zwłoki, najpóźniej w ciągu miesiąca. Możesz też złożyć skargę do organu nadzorczego: w Holandii Autoriteit Persoonsgegevens, w Polsce Prezes UODO.</p>"
++"<h3>8. Dzieci</h3><p>Strona jest skierowana do osób dorosłych.</p>"},
+prawa:{title:"Twoje prawa do danych",body:"<p class='updated'>"+LEGAL_UPDATED+"</p>"
++"<p>Zgodnie z RODO (w Holandii: AVG) masz prawo do: dostępu do swoich danych, ich sprostowania, usunięcia („prawo do bycia zapomnianym”), ograniczenia przetwarzania, przenoszenia danych, sprzeciwu wobec przetwarzania oraz wycofania zgody w każdej chwili — bez wpływu na zgodność z prawem przetwarzania sprzed wycofania.</p>"
++"<p>Żądanie wyślij mailem na "+MAIL+". Odpowiadamy bez zbędnej zwłoki, najpóźniej w ciągu miesiąca.</p>"
++"<p>Masz też prawo skargi do organu nadzorczego: w Holandii jest to Autoriteit Persoonsgegevens, w Polsce — Prezes Urzędu Ochrony Danych Osobowych.</p>"},
+cookies:{title:"Pliki cookies",body:"<p class='updated'>"+LEGAL_UPDATED+"</p>"
++"<p><strong>aiekran.nl nie używa cookies reklamowych, analitycznych ani śledzących.</strong> Nie ma pikseli reklamowych, remarketingu ani narzędzi statystycznych.</p>"
++"<h3>Pamięć przeglądarki</h3><p>Wybór w banerze cookies jest zapamiętywany tylko na czas bieżącej wizyty i nigdzie nie jest wysyłany. Jeśli przeglądarka zapisze dane techniczne potrzebne do działania strony, nie służą one do śledzenia.</p>"
++"<h3>Zasoby zewnętrzne</h3><p>Czcionki ładują się z tej samej strony (bez Google Fonts). Po kliknięciu linku do YouTube lub Gumroad obowiązują zasady cookies tych serwisów.</p>"
++"<h3>Jak zarządzać</h3><p>Cookies możesz usunąć lub zablokować w ustawieniach przeglądarki — strona pozostanie w pełni czytelna.</p>"},
+regulamin:{title:"Regulamin",body:"<p class='updated'>"+LEGAL_UPDATED+"</p>"
++"<h3>1. Postanowienia ogólne</h3><p>Regulamin dotyczy strony aiekran.nl prowadzonej pod marką Aiekran / CashFlow AI. Kontakt: "+MAIL+".</p>"
++"<h3>2. Charakter treści</h3><p>Treści na stronie (poradniki, prompty, checklisty) mają charakter informacyjny i edukacyjny. Nie są poradą finansową, prawną, podatkową ani medyczną i nie zastępują konsultacji ze specjalistą. Korzystanie ze strony jest bezpłatne.</p>"
++"<h3>3. Brak obietnic zarobku</h3><p>Nie gwarantujemy zarobku, zasięgów ani konkretnych wyników. Liczby w materiałach pochodzą z własnych testów albo są oznaczone jako plan.</p>"
++"<h3>4. Korzystanie z materiałów</h3><p>Darmowe prompty i checklisty możesz kopiować i używać do własnych celów, także zawodowo. Nie wolno odsprzedawać ich jako własnego produktu ani usuwać oznaczeń źródła przy publikacji.</p>"
++"<h3>5. Produkty cyfrowe</h3><p>Płatne produkty cyfrowe, np. „50 gotowych promptów i 3 systemy pracy z AI” (9,99 €), są sprzedawane przez platformę Gumroad. Umowę kupna zawierasz na Gumroad; obowiązują tam także warunki i zasady płatności Gumroad. Ceny podajemy w euro. Produkt otrzymujesz jako plik do pobrania po opłaceniu zamówienia, zgodnie z opisem na stronie produktu.</p>"
++"<h3>6. Zwroty</h3><p>Zasady odstąpienia od umowy i reklamacji opisuje sekcja „Zwroty i rezygnacja” w stopce.</p>"
++"<h3>7. Odpowiedzialność</h3><p>Materiały przygotowujemy starannie, ale nie odpowiadamy za decyzje podjęte wyłącznie na ich podstawie. Zawsze weryfikuj fakty, daty i kwoty w źródle. Nie odpowiadamy za działanie serwisów zewnętrznych (YouTube, Gumroad).</p>"
++"<h3>8. Zmiany</h3><p>Regulamin może się zmieniać wraz z rozwojem strony. Aktualna wersja zawsze znajduje się w stopce, z datą aktualizacji.</p>"},
+zwroty:{title:"Zwroty i rezygnacja",body:"<p class='updated'>"+LEGAL_UPDATED+"</p>"
++"<h3>1. 14 dni na odstąpienie (UE / Holandia)</h3><p>Jako konsument w UE (w tym w Holandii) możesz odstąpić od zakupu produktu cyfrowego w ciągu 14 dni od zawarcia umowy, bez podawania przyczyny.</p>"
++"<h3>2. Wyjątek dla treści cyfrowych</h3><p>Prawo odstąpienia od treści cyfrowych dostarczanych natychmiast wygasa, jeśli przed rozpoczęciem pobierania wyraźnie zgodziłeś się na rozpoczęcie dostawy przed upływem 14 dni i przyjąłeś do wiadomości, że przez to tracisz prawo odstąpienia, a sprzedawca dostarczył potwierdzenie tej zgody. Jeśli te warunki nie zostały spełnione, zachowujesz 14-dniowe prawo odstąpienia.</p>"
++"<h3>3. Jak odstąpić lub zgłosić zwrot</h3><p>Napisz mail na "+MAIL+" (wystarczy jednoznaczne oświadczenie, np. „odstępuję od umowy”, z adresem e-mail użytym przy zakupie i nazwą produktu) albo skorzystaj z opcji zwrotu / kontaktu ze sprzedawcą na Gumroad. Zwrot pieniędzy następuje tą samą metodą płatności, najpóźniej w ciągu 14 dni.</p>"
++"<h3>4. Reklamacje</h3><p>Jeśli plik jest wadliwy, nie otwiera się albo nie dostałeś dostępu, napisz na "+MAIL+" — naprawimy dostęp albo zwrócimy pieniądze. Przysługują Ci ustawowe prawa z tytułu niezgodności produktu z umową.</p>"
++"<h3>5. Subskrypcje</h3><p>Obecnie nie oferujemy subskrypcji. Jeśli w przyszłości pojawią się płatne subskrypcje, możesz je anulować w każdej chwili mailowo na "+MAIL+" lub w ustawieniach platformy sprzedażowej; anulowanie działa najpóźniej od końca opłaconego okresu, a przy zakupie online przez konsumenta obowiązują ustawowe zasady rezygnacji.</p>"},
+administrator:{title:"Kontakt / Administrator",body:"<p class='updated'>"+LEGAL_UPDATED+"</p>"
++"<p><strong>Marka:</strong> Aiekran / CashFlow AI<br><strong>Strona:</strong> aiekran.nl<br><strong>Kontakt (także sprawy prawne, RODO, zwroty):</strong> "+MAIL+"</p>"
++"<p>Kontakt odbywa się wyłącznie mailowo. Sprzedaż produktów cyfrowych odbywa się przez platformę Gumroad.</p>"},
+afiliacje:{title:"Linki afiliacyjne i reklama",body:"<p class='updated'>"+LEGAL_UPDATED+"</p>"
++"<p>Rekomendacje narzędzi opieram na własnych testach. Jeśli link jest afiliacyjny, oznaczam go wprost przy rekomendacji słowem „link afiliacyjny”. Cena dla Ciebie się nie zmienia, a ja mogę otrzymać prowizję od sprzedawcy.</p>"
++"<p>Materiał sponsorowany oznaczamy słowem „reklama” lub „współpraca płatna” na początku treści — także w filmach i rolkach.</p>"
++"<p>Narzędzie bez własnego testu nie dostaje rekomendacji, niezależnie od wysokości prowizji. Werdykt „odpuść” też zobaczysz na tej stronie.</p>"},
+ai:{title:"Treści i głos AI — oznaczenia",body:"<p class='updated'>"+LEGAL_UPDATED+"</p>"
++"<p>Część materiałów powstaje przy wsparciu narzędzi sztucznej inteligencji: szkice, napisy, grafiki poglądowe i głos lektora w filmach. Głos jest głosem syntetycznym i oznaczamy go jako taki; nie udaje prawdziwej osoby.</p>"
++"<p>Nie publikujemy deepfake'ów ani materiałów podszywających się pod inne osoby. Fakty, liczby, daty i cytaty weryfikujemy przed publikacją, a błędy poprawiamy jawnie.</p>"
++"<p>Ilustracje na stronie są grafikami generowanymi lub własnymi — nie przedstawiają prawdziwych osób ani zdarzeń, chyba że podpis mówi inaczej.</p>"},
+dostepnosc:{title:"Dostępność",body:"<p class='updated'>"+LEGAL_UPDATED+"</p>"
++"<p>Staramy się, by strona była czytelna dla każdego: napisy na filmach, sensowna kolejność nagłówków, opisy alternatywne grafik, obsługa klawiatury i kontrast tekstu zgodny z wytycznymi WCAG.</p>"
++"<p>Jeśli coś na stronie jest dla Ciebie niedostępne, napisz na "+MAIL+" — poprawimy to i wyślemy treść w wygodnej formie.</p>"},
+"prawa-autorskie":{title:"Prawa autorskie",body:"<p class='updated'>"+LEGAL_UPDATED+"</p>"
++"<p>Teksty, prompty, checklisty i grafiki na tej stronie są oryginalne i chronione prawem autorskim. Możesz je cytować z podaniem źródła i linkiem do strony.</p>"
++"<p>Nazwy narzędzi i znaki towarowe należą do ich właścicieli; używamy ich wyłącznie w celu opisania testów. Jeśli uważasz, że jakaś treść narusza Twoje prawa, napisz na "+MAIL+" — sprawdzimy i usuniemy sporną treść, jeśli zgłoszenie będzie zasadne.</p>"},
+"newsletter-podglad":{title:"Co dokładnie dostajesz w newsletterze",body:"<p>Jedna wiadomość w tygodniu, do przeczytania w 3 minuty:</p>"
++"<ul><li><strong>Jedna zmiana w AI</strong>, która ma znaczenie po pracy — bez szumu.</li><li><strong>Jedno narzędzie po teście</strong>: co działa, co nie i czy warto płacić.</li><li><strong>Jeden prompt do skopiowania</strong> pod konkretne zadanie.</li></ul>"
++"<p>Bez spamu i bez sprzedawania adresów. W każdej wiadomości znajdziesz link „Wypisz się” — jedno kliknięcie, bez logowania i bez pytań.</p>"}};
+
+function toast(msg){var t=document.getElementById("toast");t.textContent=msg;t.classList.add("show");
+  clearTimeout(t._h);t._h=setTimeout(function(){t.classList.remove("show")},3200);}
+function copyText(text,msg){
+  function done(){toast(msg||"Skopiowano. Wklej i uzupełnij nawiasy.");}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done,function(){fallback()});}
+  else fallback();
+  function fallback(){var ta=document.createElement("textarea");ta.value=text;document.body.appendChild(ta);
+    ta.select();try{document.execCommand("copy");done();}catch(e){toast("Nie udało się skopiować automatycznie — zaznacz tekst ręcznie.");}
+    document.body.removeChild(ta);}
+}
+function download(name,text){
+  var blob=new Blob([text],{type:"text/plain;charset=utf-8"});
+  var a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;
+  document.body.appendChild(a);a.click();document.body.removeChild(a);
+  setTimeout(function(){URL.revokeObjectURL(a.href)},2000);
+  toast("Pobrano: "+name);
+}
+function checklistText(){
+  var lines=["AI PO LUDZKU — PACZKA STARTOWA","================================","",
+  "CHECKLISTA BEZPIECZEŃSTWA KONT (60 SEKUND)",
+  "1. Włącz weryfikację dwuetapową na poczcie i w banku.",
+  "2. Używaj unikalnych haseł — menedżer haseł zamiast pamięci.",
+  "3. Przejrzyj aktywne sesje i urządzenia, wyloguj nieznane.",
+  "4. Ustal hasło rodzinne na prośby o pieniądze głosem.",
+  "5. Presja czasu w wiadomości = czerwona flaga. Oddzwoń na znany numer.",
+  "6. Nie wklejaj do AI haseł, numerów dokumentów ani cudzych danych.","",
+  "9 PROMPTÓW DO SKOPIOWANIA","--------------------------"];
+  PROMPTS.forEach(function(p,i){lines.push("");lines.push((i+1)+". "+p.title);lines.push(p.text);});
+  lines.push("");lines.push("Bez obietnic zarobku. Testuj, sprawdzaj, poprawiaj ręcznie.");
+  return lines.join("\n");
+}
+
+/* Poradniki */
+var articleGrid=document.getElementById("articleGrid"),activeCat="all";
+function renderArticles(){
+  var q=(document.getElementById("articleSearch").value||"").toLowerCase();
+  var shown=0;articleGrid.innerHTML="";
+  ARTICLES.forEach(function(a){
+    var hay=(a.title+" "+a.lead+" "+a.tag).toLowerCase();
+    if(activeCat!=="all"&&a.cat!==activeCat)return;
+    if(q&&hay.indexOf(q)===-1)return;
+    shown++;
+    var el=document.createElement("article");el.className="card";
+    el.innerHTML='<span class="tag"></span><h3></h3><p></p><span class="meta"></span>';
+    el.querySelector(".tag").textContent=a.tag;
+    el.querySelector("h3").textContent=a.title;
+    el.querySelector("p").textContent=a.lead;
+    el.querySelector(".meta").textContent="Czytanie: ok. "+a.mins+" min";
+    var b=document.createElement("button");b.className="btn";b.type="button";b.textContent="Czytaj poradnik";
+    b.addEventListener("click",function(){openArticle(a.id)});
+    el.appendChild(b);articleGrid.appendChild(el);
+  });
+  document.getElementById("articleEmpty").style.display=shown?"none":"block";
+}
+document.querySelectorAll("[data-filter]").forEach(function(btn){
+  btn.addEventListener("click",function(){
+    document.querySelectorAll("[data-filter]").forEach(function(x){x.setAttribute("aria-pressed","false")});
+    btn.setAttribute("aria-pressed","true");activeCat=btn.getAttribute("data-filter");renderArticles();
+  });
+});
+document.getElementById("articleSearch").addEventListener("input",renderArticles);
+renderArticles();
+
+var reader=document.getElementById("reader");
+function openReader(tag,title,meta,html){
+  document.getElementById("readerTag").textContent=tag;
+  document.getElementById("readerTitle").textContent=title;
+  document.getElementById("readerMeta").textContent=meta||"";
+  document.getElementById("readerBody").innerHTML=html;
+  if(reader.showModal)reader.showModal();else reader.setAttribute("open","");
+}
+function openArticle(id){
+  var a=ARTICLES.filter(function(x){return x.id===id})[0];if(!a)return;
+  openReader(a.tag,a.title,"Czytanie: ok. "+a.mins+" min · AI po ludzku",a.body.join(""));
+}
+document.getElementById("readerClose").addEventListener("click",function(){reader.close()});
+reader.addEventListener("click",function(e){if(e.target===reader)reader.close()});
+
+/* Prompty */
+var promptGrid=document.getElementById("promptGrid"),activeP="all";
+function renderPrompts(){
+  promptGrid.innerHTML="";
+  PROMPTS.forEach(function(p){
+    if(activeP!=="all"&&p.cat!==activeP)return;
+    var el=document.createElement("article");el.className="card";
+    el.innerHTML='<span class="tag"></span><h3></h3><div class="prompt-text"></div>';
+    el.querySelector(".tag").textContent=p.tag;
+    el.querySelector("h3").textContent=p.title;
+    el.querySelector(".prompt-text").textContent=p.text;
+    var b=document.createElement("button");b.className="btn primary";b.type="button";b.textContent="Kopiuj prompt";
+    b.addEventListener("click",function(){copyText(p.text,"Skopiowano prompt: "+p.title)});
+    el.appendChild(b);promptGrid.appendChild(el);
+  });
+}
+document.querySelectorAll("[data-pfilter]").forEach(function(btn){
+  btn.addEventListener("click",function(){
+    document.querySelectorAll("[data-pfilter]").forEach(function(x){x.setAttribute("aria-pressed","false")});
+    btn.setAttribute("aria-pressed","true");activeP=btn.getAttribute("data-pfilter");renderPrompts();
+  });
+});
+renderPrompts();
+document.getElementById("downloadPrompts").addEventListener("click",function(){
+  download("ai-po-ludzku-paczka-startowa.txt",checklistText());
+});
+document.querySelectorAll("[data-download]").forEach(function(btn){
+  btn.addEventListener("click",function(){download("ai-po-ludzku-paczka-startowa.txt",checklistText())});
+});
+
+/* Narzędzia */
+var toolGrid=document.getElementById("toolGrid");
+TOOLS.forEach(function(t){
+  var el=document.createElement("article");el.className="card";
+  el.innerHTML='<span class="tag"></span><h3></h3><p></p><span class="meta"></span>';
+  el.querySelector(".tag").textContent=t.tag;
+  el.querySelector("h3").textContent=t.name;
+  el.querySelector("p").textContent=t.text;
+  el.querySelector(".meta").textContent="Werdykt po teście: "+t.verdict;
+  toolGrid.appendChild(el);
+});
+
+/* Produkty — lista chętnych */
+document.querySelectorAll("[data-interest]").forEach(function(btn){
+  btn.addEventListener("click",function(){
+    var msg="Cześć! Zapisz mnie na listę chętnych: "+btn.getAttribute("data-interest")+
+      ". Daj znać, gdy produkt będzie gotowy. (Wiadomość ze strony AI po ludzku)";
+    copyText(msg,"Skopiowano zgłoszenie. Wyślij je mailem na tsyrek71@gmail.com.");
+    document.getElementById("interestNote").textContent=
+      "Gotowe: zgłoszenie na „"+btn.getAttribute("data-interest")+"” jest w schowku. Wyślij je mailem na tsyrek71@gmail.com.";
+    document.getElementById("cTopic").value="Lista chętnych na produkt";
+    document.getElementById("cMsg").value=msg;
+  });
+});
+
+/* Ankieta */
+var pollBox=document.getElementById("pollOptions"),pollResult=document.getElementById("pollResult");
+POLL.forEach(function(p){
+  var b=document.createElement("button");b.type="button";b.textContent=p.label;b.setAttribute("aria-pressed","false");
+  b.addEventListener("click",function(){
+    pollBox.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed","false")});
+    b.setAttribute("aria-pressed","true");
+    pollResult.innerHTML="<h3></h3><p></p>";
+    pollResult.querySelector("h3").textContent=p.title;
+    pollResult.querySelector("p").textContent=p.text;
+    var go=document.createElement("button");go.className="btn primary";go.type="button";go.textContent="Otwórz polecany poradnik";
+    go.addEventListener("click",function(){openArticle(p.article)});
+    pollResult.appendChild(go);
+    var cp=document.createElement("button");cp.className="btn";cp.type="button";cp.style.marginLeft="10px";
+    cp.textContent="Kopiuj moją odpowiedź";
+    cp.addEventListener("click",function(){
+      copyText("Ankieta AI po ludzku: najbardziej brakuje mi czasu na: "+p.label+".",
+        "Skopiowano odpowiedź — wklej ją w komentarzu pod filmem.");
+    });
+    pollResult.appendChild(cp);
+  });
+  pollBox.appendChild(b);
+});
+
+/* Plan 14 dni */
+var tl=document.getElementById("timeline");
+DAYS.forEach(function(d,i){
+  var el=document.createElement("div");el.className="day";
+  el.innerHTML="<b></b><p></p>";
+  el.querySelector("b").textContent=i+1;
+  var p=el.querySelector("p");p.textContent=d[0];
+  var s=document.createElement("span");s.textContent="Dzień "+(i+1)+" · "+d[1];p.appendChild(s);
+  tl.appendChild(el);
+});
+
+/* Newsletter i kontakt — gotowa wiadomość do skopiowania */
+document.getElementById("newsForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  var email=document.getElementById("newsEmail").value.trim();
+  copyText("Zapis na newsletter AI po ludzku. Mój adres: "+email+
+    ". Zgadzam się na jeden konkret w tygodniu i wiem, że mogę się wypisać w każdej chwili.",
+    "Skopiowano zapis. Wyślij go mailem na tsyrek71@gmail.com.");
+  document.getElementById("newsNote").textContent=
+    "Gotowe dla adresu "+email+". Zapis jest w schowku — wyślij go mailem na tsyrek71@gmail.com.";
+  document.getElementById("cTopic").value="Inne";
+  document.getElementById("cMsg").value="Zapis na newsletter AI po ludzku. Mój adres: "+email;
+});
+document.getElementById("contactForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  var msg="Cześć, tu "+document.getElementById("cName").value.trim()+
+    ".\nTemat: "+document.getElementById("cTopic").value+
+    "\n"+document.getElementById("cMsg").value.trim();
+  copyText(msg,"Skopiowano wiadomość. Wyślij ją mailem na tsyrek71@gmail.com.");
+  document.getElementById("contactNote").textContent=
+    "Wiadomość jest w schowku i gotowa do wysłania. Strona niczego nie wysłała sama.";
+});
+
+/* Zasady w stopce */
+document.querySelectorAll("[data-legal]").forEach(function(a){
+  a.addEventListener("click",function(e){
+    e.preventDefault();var l=LEGAL[a.getAttribute("data-legal")];
+    if(l)openReader("Zasady i prawo",l.title,"AI po ludzku",l.body);
+  });
+});
+
+/* Cookies, wypis z newslettera, język */
+var cookieBar=document.getElementById("cookieBar");
+var cookieDialog=document.getElementById("cookieDialog");
+var unsubDialog=document.getElementById("unsubscribeDialog");
+function showDialog(d){if(d.showModal)d.showModal();else d.setAttribute("open","");}
+document.body.classList.add("cookie-open");
+function consentSaved(msg){
+  cookieBar.hidden=true;
+  document.body.classList.remove("cookie-open");
+  toast(msg||"Zapisano wybór cookies. Zmienisz go w stopce strony.");
+}
+document.getElementById("cookieAccept").addEventListener("click",function(){
+  document.getElementById("consentAnalytics").checked=true;
+  document.getElementById("consentMarketing").checked=true;
+  consentSaved("Dziękujemy. Zgoda na wszystkie cookies zapisana na czas wizyty.");
+});
+document.getElementById("cookieEssential").addEventListener("click",function(){
+  document.getElementById("consentAnalytics").checked=false;
+  document.getElementById("consentMarketing").checked=false;
+  consentSaved("Zapisano: tylko cookies niezbędne.");
+});
+document.getElementById("cookieCustomize").addEventListener("click",function(){showDialog(cookieDialog);});
+document.getElementById("cookieSave").addEventListener("click",function(){
+  cookieDialog.close();consentSaved();
+});
+document.getElementById("cookieRejectAll").addEventListener("click",function(){
+  document.getElementById("consentAnalytics").checked=false;
+  document.getElementById("consentMarketing").checked=false;
+  cookieDialog.close();consentSaved("Zapisano: odrzucono cookies opcjonalne.");
+});
+document.querySelectorAll("[data-open]").forEach(function(b){
+  b.addEventListener("click",function(){
+    if(b.getAttribute("data-open")==="cookie-settings")showDialog(cookieDialog);
+    if(b.getAttribute("data-open")==="unsubscribe")showDialog(unsubDialog);
+  });
+});
+document.querySelectorAll("dialog [data-close]").forEach(function(b){
+  b.addEventListener("click",function(){b.closest("dialog").close();});
+});
+[cookieDialog,unsubDialog].forEach(function(d){
+  d.addEventListener("click",function(e){if(e.target===d)d.close();});
+});
+document.getElementById("unsubForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  var email=document.getElementById("unsubEmail").value.trim();
+  copyText("Wypis z newslettera AI po ludzku. Adres do usunięcia: "+email+
+    ". Proszę o usunięcie z listy i potwierdzenie.",
+    "Skopiowano wypis. Wyślij go mailem na tsyrek71@gmail.com.");
+  document.getElementById("unsubNote").textContent=
+    "Gotowe dla adresu "+email+". Wypis jest w schowku — wyślij go mailem na tsyrek71@gmail.com, a usuniemy adres.";
+  document.getElementById("cTopic").value="Inne";
+  document.getElementById("cMsg").value="Wypis z newslettera AI po ludzku. Adres do usunięcia: "+email;
+});
+var I18N={
+  pl:{navAbout:"O mnie",navPrompts:"Prompty",navCourse:"Kurs",navTraining:"Szkolenia",navConsult:"Konsultacje",navTools:"Narzędzia",navContact:"Kontakt"},
+  en:{navAbout:"About",navPrompts:"Prompts",navCourse:"Course",navTraining:"Training",navConsult:"Consulting",navTools:"Tools",navContact:"Contact"}
+};
+var lang="pl";
+document.getElementById("langToggle").addEventListener("click",function(){
+  lang=(lang==="pl")?"en":"pl";
+  this.textContent=(lang==="pl")?"EN":"PL";
+  document.documentElement.lang=lang;
+  document.querySelectorAll("[data-i18n]").forEach(function(el){
+    var k=el.getAttribute("data-i18n");if(I18N[lang][k])el.textContent=I18N[lang][k];
+  });
+  toast(lang==="en"?"Menu in English. Full English version is in preparation — content stays in Polish for now."
+    :"Menu po polsku.");
+});
+
+/* Aktywna pozycja menu dolnego */
+var navLinks=document.querySelectorAll(".bottomnav a");
+function markNav(){
+  var ids=["start","poradniki","prompty","ankieta","kontakt"],current="start";
+  ids.forEach(function(id){
+    var el=document.getElementById(id);if(!el)return;
+    if(el.getBoundingClientRect().top<=window.innerHeight*0.45)current=id;
+  });
+  navLinks.forEach(function(a){a.classList.toggle("active",a.getAttribute("data-nav")===current)});
+}
+window.addEventListener("scroll",markNav,{passive:true});markNav();
+</script>
+</body>
+</html>
