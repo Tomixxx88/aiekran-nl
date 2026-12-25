@@ -322,14 +322,50 @@ body:has(dialog[open]) .cookiebar{display:none}
   <section id="nowosc-tygodnia" class="alt week" aria-labelledby="nowosc-h">
     <div class="wrap">
       <span class="kicker">Nowość tygodnia</span>
-      <h2 id="nowosc-h">Claude Sonnet 5.6 – nowy domyślny model w darmowym planie Claude (Anthropic, 21.12.2026)</h2>
-      <p class="lead">Anthropic ogłosiło 21.12.2026 modele Claude Opus 5.6 i Claude Sonnet 5.6. Sonnet 5.6 jest teraz domyślnym modelem w darmowym planie na claude.ai („We've made it the new default model on our Free plan on claude.ai”). Źródło: <a class="src" href="https://www.anthropic.com/news/claude-opus-5-6" target="_blank" rel="noopener noreferrer">Anthropic, 21.12.2026</a>.</p>
+      <h2 id="nowosc-h">Kimi K3.2 Flash – nowy model do wypróbowania za 0 € (Kimi / Moonshot AI, 22.12.2026) · plan na nowy rok 2027</h2>
+      <p class="lead">Kimi udostępniło 22.12.2026 model Kimi K3.2 Flash w czacie na kimi.ai i w aplikacji Kimi („Kimi K3.2 Flash is available today in Kimi Work, Kimi Code, Kimi.ai, and the Kimi app”). Według Notebookcheck (24.12.2026) model dało się wybrać bez logowania; Kimi nie podaje limitu darmowego użycia. Kimi przyznaje też, że model „tends to over-explain”, dlatego prompt od razu ogranicza długość odpowiedzi. Źródło: <a class="src" href="https://www.kimi.ai/blog/kimi-k3-2-flash" target="_blank" rel="noopener noreferrer">Kimi, 22.12.2026</a>.</p>
       <div class="week-grid">
         <article class="card">
           <span class="tag">Darmowy prompt z tego tygodnia</span>
           <h3>Prompt do skopiowania (PL + EN)</h3>
+          <p class="week-lbl">Wersja PL — wklej w Kimi albo w dowolnym darmowym czacie AI</p>
+          <pre class="prompt-text week-prompt" id="weekPromptPl">Pomóż mi zaplanować nowy rok.
+Najpierw zapytaj mnie o 3 rzeczy, które chcę zmienić lub osiągnąć w 2027 roku, i poczekaj na moją odpowiedź.
+Potem przygotuj tabelę z kolumnami: cel | dlaczego to dla mnie ważne | pierwszy krok w tym tygodniu | termin.
+Na końcu zaproponuj 3 małe nawyki na styczeń i 1 rzecz, którą mogę odpuścić.
+Pisz krótko, maksymalnie 150 słów, bez wstępu i podsumowania.
+Nie wymyślaj faktów o mnie – jeśli czegoś nie wiem, zapytaj.</pre>
+          <div class="week-btns">
+            <button class="btn primary" type="button" id="copyWeekPl">Kopiuj prompt</button>
+          </div>
+          <p class="week-lbl">Wersja EN</p>
+          <pre class="prompt-text week-prompt" id="weekPromptEn">Help me plan the new year.
+First, ask me about 3 things I want to change or achieve in 2027, and wait for my answer.
+Then make a table with the columns: goal | why it matters to me | first step this week | deadline.
+Finish with 3 small habits for January and 1 thing I can drop.
+Keep it short, 150 words max, no introduction and no summary.
+Do not invent facts about me – if something is missing, ask.</pre>
+          <div class="week-btns">
+            <button class="btn dark" type="button" id="copyWeekEn">Kopiuj prompt EN</button>
+          </div>
+          <p class="note week-warn">Nie wpisuj danych osobowych, haseł ani informacji o innych osobach. Kimi to usługa chińskiej firmy Moonshot AI – traktuj ją jak każdy darmowy czat i nie wklejaj prywatnych danych. Terminy dopasuj do swojego kalendarza.</p>
+        </article>
+        <article class="card week-cta">
+          <span class="status soon">Pełny pakiet · Gumroad</span>
+          <h3>50 gotowych promptów i 3 systemy AI</h3>
+          <p>Plan na nowy rok to dopiero początek. Jeśli chcesz mieć gotowe polecenia na cały rok – maile, pisma urzędowe, budżet domowy, CV, naukę po pracy i plan tygodnia – w pakiecie „50 gotowych promptów i 3 systemy AI” dostajesz 50 promptów do skopiowania i 3 systemy pracy z AI na co dzień. Działa w każdym darmowym czacie AI.</p>
+          <div class="price">9,99 €</div>
+          <a class="btn primary" id="weekGumroad" href="https://tomaszxxx.gumroad.com/l/dhhiqz" target="_blank" rel="noopener noreferrer">Pobierz pełny pakiet: 50 promptów i 3 systemy AI (9,99 €)</a>
+          <p class="note">Płatność i dostawa przez Gumroad.</p>
+        </article>
+      </div>
+      <details class="week-archive" id="archiwum-promptow">
+        <summary><span class="arch-tag">Archiwum darmowych promptów</span><span>Short06 (Claude Sonnet 5.6) + Short05 (Gemini w Gmailu)</span><span class="arch-hint">(kliknij, aby rozwinąć)</span></summary>
+        <div class="arch-body">
+          <h3>Short06: Claude Sonnet 5.6 – nowy domyślny model w darmowym planie Claude (Anthropic, 21.12.2026)</h3>
+          <p class="lead">Anthropic ogłosiło 21.12.2026 modele Claude Opus 5.6 i Claude Sonnet 5.6. Sonnet 5.6 jest teraz domyślnym modelem w darmowym planie na claude.ai („We've made it the new default model on our Free plan on claude.ai”). Źródło: <a class="src" href="https://www.anthropic.com/news/claude-opus-5-6" target="_blank" rel="noopener noreferrer">Anthropic, 21.12.2026</a>.</p>
           <p class="week-lbl">Wersja PL — wklej w darmowym Claude albo w dowolnym czacie AI</p>
-          <pre class="prompt-text week-prompt" id="weekPromptPl">Zamień poniższy tekst na listę zadań.
+          <pre class="prompt-text week-prompt" id="arch06PromptPl">Zamień poniższy tekst na listę zadań.
 Zrób tabelę z kolumnami: zadanie | termin | priorytet (wysoki / średni / niski) | kto odpowiada.
 Termin i osobę wpisuj tylko wtedy, gdy są w tekście – w przeciwnym razie wpisz „brak terminu” albo „nie podano”.
 Niczego nie wymyślaj i nie dodawaj zadań, których nie ma w tekście.
@@ -339,10 +375,10 @@ Na końcu zadaj mi maksymalnie 3 pytania o brakujące informacje.
 Tekst:
 [WKLEJ E-MAIL, PISMO LUB NOTATKĘ – bez haseł i danych, których nie chcesz udostępniać]</pre>
           <div class="week-btns">
-            <button class="btn primary" type="button" id="copyWeekPl">Kopiuj prompt</button>
+            <button class="btn primary" type="button" id="copyArch06Pl">Kopiuj prompt Short06 (PL)</button>
           </div>
           <p class="week-lbl">Wersja EN</p>
-          <pre class="prompt-text week-prompt" id="weekPromptEn">Turn the text below into a to-do list.
+          <pre class="prompt-text week-prompt" id="arch06PromptEn">Turn the text below into a to-do list.
 Make a table with the columns: task | deadline | priority (high / medium / low) | owner.
 Fill in a deadline or owner only if it appears in the text – otherwise write "no deadline" or "not stated".
 Do not invent anything and do not add tasks that are not in the text.
@@ -352,23 +388,11 @@ Finish with up to 3 questions about missing information.
 Text:
 [PASTE AN EMAIL, LETTER OR NOTES – without passwords or data you don't want to share]</pre>
           <div class="week-btns">
-            <button class="btn dark" type="button" id="copyWeekEn">Kopiuj prompt EN</button>
+            <button class="btn dark" type="button" id="copyArch06En">Kopiuj prompt Short06 (EN)</button>
           </div>
           <p class="note week-warn">Terminy i nazwiska zawsze porównaj z oryginałem. AI może się pomylić.</p>
           <p class="note">Nie wklejaj do AI haseł ani danych, których nie chcesz udostępniać.</p>
-        </article>
-        <article class="card week-cta">
-          <span class="status soon">Pełny pakiet · Gumroad</span>
-          <h3>50 gotowych promptów i 3 systemy AI</h3>
-          <p>Ten prompt to jeden przykład. Jeśli chcesz mieć gotowe polecenia na cały tydzień – maile, pisma, plan tygodnia, wydatki, naukę po pracy – w pakiecie „50 gotowych promptów i 3 systemy AI” dostajesz 50 promptów do skopiowania i 3 systemy pracy z AI na co dzień.</p>
-          <div class="price">9,99 €</div>
-          <a class="btn primary" id="weekGumroad" href="https://tomaszxxx.gumroad.com/l/dhhiqz" target="_blank" rel="noopener noreferrer">Pobierz pełny pakiet: 50 promptów i 3 systemy AI (9,99 €)</a>
-          <p class="note">Płatność i dostawa przez Gumroad.</p>
-        </article>
-      </div>
-      <details class="week-archive" id="archiwum-promptow" open>
-        <summary><span class="arch-tag">Archiwum darmowych promptów</span><span>Short05: Znajdź zapomniane subskrypcje z Gemini w Gmailu</span><span class="arch-hint">(kliknij, aby zwinąć lub rozwinąć)</span></summary>
-        <div class="arch-body">
+          <hr style="border:0;border-top:1px solid var(--line2);margin:8px 0">
           <h3>Znajdź zapomniane subskrypcje z Gemini w Gmailu</h3>
           <p class="lead">Google opublikowało 21.12.2026 na swoim blogu listę „70 porad i promptów do Gemini z 2026 roku”. Wskazówka nr 36: poproś Gemini w Gmailu o listę subskrypcji, które odnawiają się automatycznie — z kosztem miesięcznym i datą odnowienia. Źródło: <a class="src" href="https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/" target="_blank" rel="noopener noreferrer">blog Google, tip #36</a>.</p>
           <p class="week-lbl">Wersja PL — wklej w panel Gemini w Gmailu</p>
@@ -1162,7 +1186,7 @@ function markNav(){
 window.addEventListener("scroll",markNav,{passive:true});markNav();
 
 /* Nowość tygodnia – kopiowanie promptu */
-[["copyWeekPl","weekPromptPl","Skopiowano darmowy prompt (PL)."],["copyWeekEn","weekPromptEn","Skopiowano prompt EN."],["copyArchPl","archPromptPl","Skopiowano prompt z archiwum (PL)."],["copyArchEn","archPromptEn","Skopiowano prompt z archiwum (EN)."]].forEach(function(x){
+[["copyWeekPl","weekPromptPl","Skopiowano darmowy prompt (PL)."],["copyWeekEn","weekPromptEn","Skopiowano prompt EN."],["copyArch06Pl","arch06PromptPl","Skopiowano prompt Short06 (PL)."],["copyArch06En","arch06PromptEn","Skopiowano prompt Short06 (EN)."],["copyArchPl","archPromptPl","Skopiowano prompt Short05 (PL)."],["copyArchEn","archPromptEn","Skopiowano prompt Short05 (EN)."]].forEach(function(x){
   var b=document.getElementById(x[0]),t=document.getElementById(x[1]);
   if(b&&t)b.addEventListener("click",function(){copyText(t.textContent,x[2]);});
 });
