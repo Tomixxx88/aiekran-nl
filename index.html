@@ -322,14 +322,52 @@ body:has(dialog[open]) .cookiebar{display:none}
   <section id="nowosc-tygodnia" class="alt week" aria-labelledby="nowosc-h">
     <div class="wrap">
       <span class="kicker">Nowość tygodnia</span>
-      <h2 id="nowosc-h">Hy4.1 flash od Tencent – model mocniejszy w arkuszach i dokumentach (24.12.2026) · roczny budżet domowy 2027</h2>
-      <p class="lead">Tencent Hy udostępniło 24.12.2026 model Hy4.1 flash z otwartymi wagami. W porównaniu z Hy4 flash jest „significantly stronger at editing slides, working with documents, and handling spreadsheets”. Model ma 220B parametrów, więc zwykły telefon go nie uruchomi. Ten prompt działa w dowolnym darmowym czacie AI. Źródło: <a class="src" href="https://github.com/Tencent-Hunyuan/Hy4.1-flash" target="_blank" rel="noopener noreferrer">github.com/Tencent-Hunyuan/Hy4.1-flash (24.12.2026)</a>.</p>
+      <h2 id="nowosc-h">Ling-3.3-flash od Ant Group – model lepszy w rozumieniu dokumentów zawodowych (24.12.2026) · odpowiedź na maila albo pismo z urzędu (PL + NL)</h2>
+      <p class="lead">Ant Group (inclusionAI) udostępniło 24.12.2026 model Ling-3.3-flash z otwartymi wagami (licencja MIT). W karcie modelu jest zdanie: „Ling-3.3-flash also makes significant progress in professional document understanding and factual reliability.” Model ma 560B parametrów, więc na telefonie go nie uruchomisz. Ten prompt działa w dowolnym darmowym czacie AI. Źródło: <a class="src" href="https://huggingface.co/inclusionAI/Ling-3.3-flash" target="_blank" rel="noopener noreferrer">huggingface.co/inclusionAI/Ling-3.3-flash (24.12.2026)</a>.</p>
       <div class="week-grid">
         <article class="card">
           <span class="tag">Darmowy prompt z tego tygodnia</span>
-          <h3>Prompt do skopiowania (PL + EN)</h3>
+          <h3>Prompt do skopiowania (PL + NL)</h3>
           <p class="week-lbl">Wersja PL — wklej w dowolnym darmowym czacie AI</p>
-          <pre class="prompt-text week-prompt" id="weekPromptPl">Pomóż mi ułożyć roczny budżet domowy na 2027.
+          <pre class="prompt-text week-prompt" id="weekPromptPl">Pomóż mi odpowiedzieć na maila albo pismo z urzędu.
+Wkleję treść bez danych osobowych.
+Wypisz: o co chodzi, termin i czego ode mnie chcą.
+Potem szkic odpowiedzi: po polsku i po niderlandzku, krótko, uprzejmie.</pre>
+          <div class="week-btns">
+            <button class="btn primary" type="button" id="copyWeekPl">Kopiuj prompt</button>
+          </div>
+          <p class="week-lbl">Wersja NL</p>
+          <pre class="prompt-text week-prompt" id="weekPromptEn">Help mij te antwoorden op een e-mail of brief van een instantie.
+Ik plak de tekst zonder persoonsgegevens.
+Schrijf op: waar het over gaat, wat de termijn is en wat ze van mij willen.
+Daarna een conceptantwoord: in het Pools en in het Nederlands, kort en beleefd.</pre>
+          <div class="week-btns">
+            <button class="btn dark" type="button" id="copyWeekEn">Kopiuj prompt NL</button>
+          </div>
+          <p class="note week-warn">Usuń nazwiska, adresy, numery spraw i BSN — wklej tylko treść. Termin i treść sprawdź sam przed wysłaniem. AI może się pomylić.</p>
+        </article>
+        <article class="card week-cta">
+          <span class="status soon">Nowość · Gumroad</span>
+          <h3>Planer 2027 – budżet domowy na 12 miesięcy (PL / EN / NL)</h3>
+          <p>Odpowiedź na pismo z urzędu to jedna sprawa, a stałe koszty domu to druga. Jeśli chcesz mieć budżet domowy na stałe, bez układania go od zera co miesiąc, jest Planer 2027 od CashFlow AI za 1,99 €, w 3 językach (PL / EN / NL). W module „Budżet roczny / Dom” wpisujesz raz na początku roku stałe koszty domu – czynsz, energię, internet, subskrypcje – i zaznaczasz, czy kwota jest miesięczna, czy roczna. Planer sam rozkłada koszty na 12 miesięcy, pokazuje sumę miesięczną i roczną oraz ile zostaje z dochodu. Wybrany miesiąc możesz poprawić, np. gdy zimą rachunek jest wyższy. Działa offline, bez logowania, a dane zostają na Twoim urządzeniu. Planer pomaga się organizować i nie jest poradą finansową.</p>
+          <div class="price">1,99 €</div>
+          <a class="btn primary" id="weekPlaner" href="https://tomaszxxx.gumroad.com/l/cisccl" target="_blank" rel="noopener noreferrer">👉 Planer 2027 (1,99 €)</a>
+          <p class="note">Płatność i dostawa przez Gumroad.</p>
+          <hr style="border:0;border-top:1px solid var(--line2);margin:8px 0">
+          <h3>50 gotowych promptów i 3 systemy AI</h3>
+          <p>Chcesz gotowe polecenia nie tylko do maili i pism urzędowych, ale też do budżetu domowego, CV, nauki po pracy i planu tygodnia? W pakiecie „50 gotowych promptów i 3 systemy AI” dostajesz 50 promptów do skopiowania. Działa w każdym darmowym czacie AI.</p>
+          <div class="price">9,99 €</div>
+          <a class="btn primary" id="weekGumroad" href="https://tomaszxxx.gumroad.com/l/dhhiqz" target="_blank" rel="noopener noreferrer">Pobierz pełny pakiet: 50 promptów i 3 systemy AI (9,99 €)</a>
+          <p class="note">Płatność i dostawa przez Gumroad.</p>
+        </article>
+      </div>
+      <details class="week-archive" id="archiwum-promptow">
+        <summary><span class="arch-tag">Archiwum darmowych promptów</span><span>Short08 (Tencent Hy4.1 flash) + Short07 (Kimi K3.2 Flash) + Short06 (Claude Sonnet 5.6) + Short05 (Gemini w Gmailu)</span><span class="arch-hint">(kliknij, aby rozwinąć)</span></summary>
+        <div class="arch-body">
+          <h3>Short08: Hy4.1 flash od Tencent – model mocniejszy w arkuszach i dokumentach (24.12.2026) · roczny budżet domowy 2027</h3>
+          <p class="lead">Tencent Hy udostępniło 24.12.2026 model Hy4.1 flash z otwartymi wagami. W porównaniu z Hy4 flash jest „significantly stronger at editing slides, working with documents, and handling spreadsheets”. Model ma 220B parametrów, więc zwykły telefon go nie uruchomi. Ten prompt działa w dowolnym darmowym czacie AI. Źródło: <a class="src" href="https://github.com/Tencent-Hunyuan/Hy4.1-flash" target="_blank" rel="noopener noreferrer">github.com/Tencent-Hunyuan/Hy4.1-flash (24.12.2026)</a>.</p>
+          <p class="week-lbl">Wersja PL — wklej w dowolnym darmowym czacie AI</p>
+          <pre class="prompt-text week-prompt" id="arch08PromptPl">Pomóż mi ułożyć roczny budżet domowy na 2027.
 Najpierw zapytaj mnie o stałe koszty: czynsz lub kredyt, energię, internet, telefon, ubezpieczenia i subskrypcje. Poczekaj na moją odpowiedź.
 Potem przygotuj tabelę z kolumnami: koszt | miesięcznie | rocznie | czy da się obniżyć.
 Na dole podaj sumę miesięczną i sumę roczną.
@@ -338,10 +376,10 @@ Jeśli jakiejś kwoty nie podam, zostaw puste pole i zapytaj – nie wymyślaj k
 Nie pytaj o numery kont, numery kart, hasła ani dane logowania do banku.
 Pisz krótko, bez wstępu.</pre>
           <div class="week-btns">
-            <button class="btn primary" type="button" id="copyWeekPl">Kopiuj prompt</button>
+            <button class="btn primary" type="button" id="copyArch08Pl">Kopiuj prompt Short08 (PL)</button>
           </div>
           <p class="week-lbl">Wersja EN</p>
-          <pre class="prompt-text week-prompt" id="weekPromptEn">Help me build a yearly household budget for 2027.
+          <pre class="prompt-text week-prompt" id="arch08PromptEn">Help me build a yearly household budget for 2027.
 First, ask me about my fixed costs: rent or mortgage, energy, internet, phone, insurance and subscriptions. Wait for my answer.
 Then make a table with the columns: cost | monthly | yearly | can it be reduced.
 At the bottom, give the monthly total and the yearly total.
@@ -350,28 +388,10 @@ If I do not give an amount, leave the cell empty and ask – do not invent numbe
 Do not ask for account numbers, card numbers, passwords or bank login details.
 Keep it short, no introduction.</pre>
           <div class="week-btns">
-            <button class="btn dark" type="button" id="copyWeekEn">Kopiuj prompt EN</button>
+            <button class="btn dark" type="button" id="copyArch08En">Kopiuj prompt Short08 (EN)</button>
           </div>
           <p class="note week-warn">Podawaj kwoty orientacyjne. Nie wklejaj do czatu AI numerów kont, numerów kart, haseł, numeru BSN ani innych prywatnych danych. AI może się pomylić w obliczeniach – sprawdź sumy.</p>
-        </article>
-        <article class="card week-cta">
-          <span class="status soon">Nowość · Gumroad</span>
-          <h3>Planer 2027 – budżet domowy na 12 miesięcy (PL / EN / NL)</h3>
-          <p>Prompt pokaże Ci układ budżetu na 12 miesięcy. Jeśli chcesz mieć to na stałe, bez wpisywania promptu co miesiąc, jest Planer 2027 od CashFlow AI za 1,99 €, w 3 językach (PL / EN / NL). W module „Budżet roczny / Dom” wpisujesz raz na początku roku stałe koszty domu – czynsz, energię, internet, subskrypcje – i zaznaczasz, czy kwota jest miesięczna, czy roczna. Planer sam rozkłada koszty na 12 miesięcy, pokazuje sumę miesięczną i roczną oraz ile zostaje z dochodu. Wybrany miesiąc możesz poprawić, np. gdy zimą rachunek jest wyższy. Działa offline, bez logowania, a dane zostają na Twoim urządzeniu. Planer pomaga się organizować i nie jest poradą finansową.</p>
-          <div class="price">1,99 €</div>
-          <a class="btn primary" id="weekPlaner" href="https://tomaszxxx.gumroad.com/l/cisccl" target="_blank" rel="noopener noreferrer">👉 Planer 2027 (1,99 €)</a>
-          <p class="note">Płatność i dostawa przez Gumroad.</p>
           <hr style="border:0;border-top:1px solid var(--line2);margin:8px 0">
-          <h3>50 gotowych promptów i 3 systemy AI</h3>
-          <p>Chcesz gotowe polecenia nie tylko do budżetu, ale też do maili, pism urzędowych, CV, nauki po pracy i planu tygodnia? W pakiecie „50 gotowych promptów i 3 systemy AI” dostajesz 50 promptów do skopiowania. Działa w każdym darmowym czacie AI.</p>
-          <div class="price">9,99 €</div>
-          <a class="btn primary" id="weekGumroad" href="https://tomaszxxx.gumroad.com/l/dhhiqz" target="_blank" rel="noopener noreferrer">Pobierz pełny pakiet: 50 promptów i 3 systemy AI (9,99 €)</a>
-          <p class="note">Płatność i dostawa przez Gumroad.</p>
-        </article>
-      </div>
-      <details class="week-archive" id="archiwum-promptow">
-        <summary><span class="arch-tag">Archiwum darmowych promptów</span><span>Short07 (Kimi K3.2 Flash) + Short06 (Claude Sonnet 5.6) + Short05 (Gemini w Gmailu)</span><span class="arch-hint">(kliknij, aby rozwinąć)</span></summary>
-        <div class="arch-body">
           <h3>Short07: Kimi K3.2 Flash – nowy model do wypróbowania za 0 € (Kimi / Moonshot AI, 22.12.2026) · plan na nowy rok 2027</h3>
           <p class="lead">Kimi udostępniło 22.12.2026 model Kimi K3.2 Flash w czacie na kimi.ai i w aplikacji Kimi („Kimi K3.2 Flash is available today in Kimi Work, Kimi Code, Kimi.ai, and the Kimi app”). Według Notebookcheck (24.12.2026) model dało się wybrać bez logowania; Kimi nie podaje limitu darmowego użycia. Kimi przyznaje też, że model „tends to over-explain”, dlatego prompt od razu ogranicza długość odpowiedzi. Źródło: <a class="src" href="https://www.kimi.ai/blog/kimi-k3-2-flash" target="_blank" rel="noopener noreferrer">Kimi, 22.12.2026</a>.</p>
           <p class="week-lbl">Wersja PL — wklej w Kimi albo w dowolnym darmowym czacie AI</p>
@@ -1228,7 +1248,7 @@ function markNav(){
 window.addEventListener("scroll",markNav,{passive:true});markNav();
 
 /* Nowość tygodnia – kopiowanie promptu */
-[["copyWeekPl","weekPromptPl","Skopiowano darmowy prompt (PL)."],["copyWeekEn","weekPromptEn","Skopiowano prompt EN."],["copyArch07Pl","arch07PromptPl","Skopiowano prompt Short07 (PL)."],["copyArch07En","arch07PromptEn","Skopiowano prompt Short07 (EN)."],["copyArch06Pl","arch06PromptPl","Skopiowano prompt Short06 (PL)."],["copyArch06En","arch06PromptEn","Skopiowano prompt Short06 (EN)."],["copyArchPl","archPromptPl","Skopiowano prompt Short05 (PL)."],["copyArchEn","archPromptEn","Skopiowano prompt Short05 (EN)."]].forEach(function(x){
+[["copyWeekPl","weekPromptPl","Skopiowano darmowy prompt (PL)."],["copyWeekEn","weekPromptEn","Skopiowano prompt NL."],["copyArch08Pl","arch08PromptPl","Skopiowano prompt Short08 (PL)."],["copyArch08En","arch08PromptEn","Skopiowano prompt Short08 (EN)."],["copyArch07Pl","arch07PromptPl","Skopiowano prompt Short07 (PL)."],["copyArch07En","arch07PromptEn","Skopiowano prompt Short07 (EN)."],["copyArch06Pl","arch06PromptPl","Skopiowano prompt Short06 (PL)."],["copyArch06En","arch06PromptEn","Skopiowano prompt Short06 (EN)."],["copyArchPl","archPromptPl","Skopiowano prompt Short05 (PL)."],["copyArchEn","archPromptEn","Skopiowano prompt Short05 (EN)."]].forEach(function(x){
   var b=document.getElementById(x[0]),t=document.getElementById(x[1]);
   if(b&&t)b.addEventListener("click",function(){copyText(t.textContent,x[2]);});
 });
