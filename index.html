@@ -280,6 +280,21 @@ body:has(dialog[open]) .cookiebar{display:none}
 @media(max-width:900px){.week-grid{grid-template-columns:1fr}}
 @media(max-width:560px){.week{padding-top:32px}}
 @media(max-width:560px){.week-archive{padding:0 12px}}
+
+/* Ksiazki na Amazon */
+.books{padding-top:28px}
+.books h2 em{font-style:normal;color:var(--cyan)}
+.books-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:24px}
+.books-grid>*{min-width:0}
+.book{border-top:3px solid var(--orange)}
+.book-meta{color:var(--faint);font-weight:600;font-size:.92rem;margin-top:-4px}
+.book .langs{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:10px 0}
+.book .langs li{border:1px solid var(--line2);border-radius:999px;padding:3px 12px;font-weight:700;font-size:.88rem;color:var(--cyan)}
+.book-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.book-cta .btn{flex-direction:column;gap:2px;flex:1 1 100%}
+.btn.kdp.soon{opacity:.8;cursor:default;border-style:dashed}
+.book-cover{display:block;width:min(200px,60%);height:auto;align-self:center;border:1px solid var(--line2);border-radius:4px;box-shadow:var(--shadow)}
+@media (max-width:760px){.books-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -297,6 +312,44 @@ body:has(dialog[open]) .cookiebar{display:none}
   </div>
 </header>
 <main id="start">
+
+  <!-- KSIAZKI NA AMAZON (KDP). Po wyjsciu z In Review: wpisz URL do data-kdp-url-nl / data-kdp-url-pl oraz href, usun klase "soon" i aria-disabled. -->
+  <section id="ksiazki-amazon" class="books" aria-labelledby="ksiazki-h">
+    <div class="wrap">
+      <span class="kicker">Książki · Books · Boeken</span>
+      <h2 id="ksiazki-h">Książki na Amazon <em>/ Books on Amazon</em></h2>
+      <p class="lead">Wersje drukowane (paperback) są w weryfikacji Amazon KDP. Print editions are in review · Gedrukte edities worden beoordeeld.</p>
+      <div class="books-grid">
+        <article class="card book" id="ksiazka-planer-2027">
+          <span class="status soon">Druk wkrótce · Cyfrowo teraz</span>
+          <img class="book-cover" src="ksiazki/planer-2027-okladka.webp" width="440" height="570" loading="lazy" decoding="async" alt="Okładka książki Planer 2027 – planer domowy, styczeń–grudzień">
+          <h3>Planer 2027</h3>
+          <p class="book-meta">120 stron · język polski · paperback</p>
+          <p>Roczny planer: budżet domu, zadania, cele i nawyki na 2027. Wersję cyfrową (PL / EN / NL, offline) kupisz już teraz na Gumroad.</p>
+          <div class="price">9,99 € <small>/ 40 zł · druk</small></div>
+          <div class="book-cta">
+            <a class="btn primary" href="https://tomaszxxx.gumroad.com/l/cisccl" target="_blank" rel="noopener noreferrer">Wersja cyfrowa — 1,99 €<small>Digital · Digitaal · Gumroad</small></a>
+            <!-- KDP Planer 2027: podmien data-kdp-url-nl / data-kdp-url-pl -->
+            <span class="btn kdp soon" role="link" aria-disabled="true" data-kdp-url-nl="" data-kdp-url-pl="">Wkrótce na Amazon.nl / Amazon.pl<small>Soon on Amazon · Binnenkort op Amazon</small></span>
+          </div>
+        </article>
+        <article class="card book" id="ksiazka-kulinaria">
+          <span class="status soon">Druk wkrótce</span>
+          <img class="book-cover" src="ksiazki/kulinaria-na-szybko-okladka.webp" width="440" height="570" loading="lazy" decoding="async" alt="Okładka książki Kulinaria na szybko – polska kuchnia w 3 językach">
+          <h3>Kulinaria na szybko</h3>
+          <p class="book-meta">20 prostych przepisów polskiej kuchni · paperback</p>
+          <p>Przepisy obok siebie w trzech językach — dla Polaków za granicą, rodzin dwujęzycznych i nauki języka przez gotowanie.</p>
+          <ul class="langs" aria-label="Wersje językowe"><li>PL · Polski</li><li>EN · English</li><li>NL · Nederlands</li></ul>
+          <div class="price">9,99 € <small>/ 40 zł · druk</small></div>
+          <div class="book-cta">
+            <!-- KDP Kulinaria na szybko: podmien data-kdp-url-nl / data-kdp-url-pl -->
+            <span class="btn kdp soon" role="link" aria-disabled="true" data-kdp-url-nl="" data-kdp-url-pl="">Wkrótce na Amazon.nl / Amazon.pl<small>Soon on Amazon · Binnenkort op Amazon</small></span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <div class="wrap hero">
     <div class="hero-grid">
       <div>
