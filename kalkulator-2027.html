@@ -408,7 +408,7 @@ body:has(dialog[open]) .cookiebar{display:none}
             <button type="button" class="btn primary" id="btnExample">Przykładowy budżet</button>
             <button type="button" class="btn" id="btnClear">Wyczyść</button>
           </div>
-          <p class="privacy" id="privacy">Kwoty zostają w Twojej przeglądarce — nic nie jest wysyłane ani zapisywane.</p>
+          <p class="privacy" id="privacy">Kwoty zostają w Twojej przeglądarce — nie są wysyłane ani zapisywane.</p>
         </div>
 
         <div class="card result" aria-live="polite">
@@ -442,18 +442,18 @@ body:has(dialog[open]) .cookiebar{display:none}
     </div>
   </section>
 </main>
-<footer class="site"><div class="wrap"><p class="foot-note" id="footNote">Aiekran.nl · CashFlow AI · Kalkulator pomaga się organizować i nie jest poradą finansową.</p></div></footer>
+<footer class="site"><div class="wrap"><p class="foot-note" id="footNote">Aiekran.nl · CashFlow AI · Kalkulator pomaga się organizować i nie jest poradą finansową.</p><p class="foot-note" id="analyticsNotice" style="margin-top:10px">Używamy GoatCounter do zbiorczej statystyki odwiedzin i kliknięć w linki do Gumroad oraz Amazon. Ta analityka działa bez cookies i nie służy do reklamy. Nie wysyłamy kwot wpisanych w kalkulatorze ani treści formularzy.</p><a id="footPrivacy" href="/#prywatnosc" style="margin-top:10px;text-decoration:underline">Polityka prywatności</a></div></footer>
 
 <script>
 (function(){
 "use strict";
 var CATS=["rent","utilities","internet","insurance","subs","other"];
 var T={
-pl:{kicker:"Darmowe narzędzie · PL / EN / NL",lblLang:"Język",lblCur:"Waluta",navBack:"← Strona główna",footBack:"← Wróć na stronę główną aiekran.nl",
+pl:{footPrivacy:"Polityka prywatności",kicker:"Darmowe narzędzie · PL / EN / NL",lblLang:"Język",lblCur:"Waluta",navBack:"← Strona główna",footBack:"← Wróć na stronę główną aiekran.nl",
  title:"Kalkulator Stałych Opłat 2027",intro:"Wpisz swoje miesięczne stałe opłaty. Od razu zobaczysz sumę miesięczną, sumę roczną na 2027 i udział każdej kategorii.",
  cats:{rent:"Czynsz / kredyt",utilities:"Prąd, gaz i woda",internet:"Internet i telefon",insurance:"Ubezpieczenia",subs:"Subskrypcje i abonamenty",other:"Inne stałe opłaty"},
  ph:{rent:"np. 950",utilities:"np. 180",internet:"np. 60",insurance:"np. 45",subs:"np. 35",other:"np. 25"},
- example:"Przykładowy budżet",clear:"Wyczyść",privacy:"Kwoty zostają w Twojej przeglądarce — nic nie jest wysyłane ani zapisywane.",
+ example:"Przykładowy budżet",clear:"Wyczyść",privacy:"Kwoty zostają w Twojej przeglądarce — nie są wysyłane ani zapisywane.",analytics:"Używamy GoatCounter do zbiorczej statystyki odwiedzin i kliknięć w linki do Gumroad oraz Amazon. Ta analityka działa bez cookies i nie służy do reklamy. Nie wysyłamy kwot wpisanych w kalkulatorze ani treści formularzy.",
  year:"Suma roczna 2027 (× 12 miesięcy)",month:"Suma miesięczna:",share:"Udział kategorii",tipL:"Wskazówka oszczędnościowa",
  tipEmpty:"Wpisz kwoty albo kliknij „Przykładowy budżet”, a tu pojawi się wskazówka.",
  tipBiggest:"Największa kategoria: {c} ({p} sumy).",
@@ -462,11 +462,11 @@ pl:{kicker:"Darmowe narzędzie · PL / EN / NL",lblLang:"Język",lblCur:"Waluta"
  ctaH:"Chcesz pilnować tych opłat przez cały rok?",ctaP:"Planer 2027 rozkłada stałe koszty domu na 12 miesięcy i pokazuje, ile zostaje z dochodu. Do tego zadania, cele i nawyki.",
  ctaD:"Planer 2027 — wersja cyfrowa 1,99 € (Gumroad)",ctaP2:"Planer 2027 — druk 9,99 € / 40 zł (Wkrótce na Amazon.nl / Amazon.pl)",
  foot:"Aiekran.nl · CashFlow AI · Kalkulator pomaga się organizować i nie jest poradą finansową.",docTitle:"Kalkulator Stałych Opłat 2027 — za darmo | aiekran.nl"},
-en:{kicker:"Free tool · PL / EN / NL",lblLang:"Language",lblCur:"Currency",navBack:"← Home page",footBack:"← Back to the aiekran.nl home page",
+en:{footPrivacy:"Privacy policy",kicker:"Free tool · PL / EN / NL",lblLang:"Language",lblCur:"Currency",navBack:"← Home page",footBack:"← Back to the aiekran.nl home page",
  title:"Fixed Bills Calculator 2027",intro:"Enter your monthly fixed bills. You instantly see the monthly total, the 2027 yearly total and each category's share.",
  cats:{rent:"Rent / mortgage",utilities:"Electricity, gas & water",internet:"Internet & phone",insurance:"Insurance",subs:"Subscriptions",other:"Other fixed bills"},
  ph:{rent:"e.g. 950",utilities:"e.g. 180",internet:"e.g. 60",insurance:"e.g. 45",subs:"e.g. 35",other:"e.g. 25"},
- example:"Example budget",clear:"Clear",privacy:"Amounts stay in your browser — nothing is sent or saved.",
+ example:"Example budget",clear:"Clear",privacy:"Amounts stay in your browser — they are not sent or saved.",analytics:"We use GoatCounter for aggregate statistics on visits and clicks on Gumroad and Amazon links. This analytics works without cookies and is not used for advertising. We do not send amounts entered in the calculator or form contents.",
  year:"2027 yearly total (× 12 months)",month:"Monthly total:",share:"Category share",tipL:"Savings tip",
  tipEmpty:"Enter amounts or click “Example budget” to see a tip here.",
  tipBiggest:"Largest category: {c} ({p} of the total).",
@@ -475,11 +475,11 @@ en:{kicker:"Free tool · PL / EN / NL",lblLang:"Language",lblCur:"Currency",navB
  ctaH:"Want to keep track of these bills all year?",ctaP:"Planer 2027 spreads fixed home costs over 12 months and shows what is left of your income. Plus tasks, goals and habits.",
  ctaD:"Planer 2027 — digital version €1.99 (Gumroad)",ctaP2:"Planer 2027 — print €9.99 / 40 zł (Coming soon on Amazon.nl / Amazon.pl)",
  foot:"Aiekran.nl · CashFlow AI · The calculator helps you organise and is not financial advice.",docTitle:"Fixed Bills Calculator 2027 — free | aiekran.nl"},
-nl:{kicker:"Gratis tool · PL / EN / NL",lblLang:"Taal",lblCur:"Valuta",navBack:"← Startpagina",footBack:"← Terug naar de startpagina van aiekran.nl",
+nl:{footPrivacy:"Privacybeleid",kicker:"Gratis tool · PL / EN / NL",lblLang:"Taal",lblCur:"Valuta",navBack:"← Startpagina",footBack:"← Terug naar de startpagina van aiekran.nl",
  title:"Calculator Vaste Lasten 2027",intro:"Vul je maandelijkse vaste lasten in. Je ziet direct het maandtotaal, het jaartotaal voor 2027 en het aandeel van elke categorie.",
  cats:{rent:"Huur / hypotheek",utilities:"Energie & water",internet:"Internet & mobiel",insurance:"Verzekeringen",subs:"Abonnementen",other:"Overige vaste lasten"},
  ph:{rent:"bijv. 950",utilities:"bijv. 180",internet:"bijv. 60",insurance:"bijv. 45",subs:"bijv. 35",other:"bijv. 25"},
- example:"Voorbeeldbudget",clear:"Wissen",privacy:"Bedragen blijven in je browser — er wordt niets verzonden of opgeslagen.",
+ example:"Voorbeeldbudget",clear:"Wissen",privacy:"Bedragen blijven in je browser — ze worden niet verzonden of opgeslagen.",analytics:"We gebruiken GoatCounter voor verzamelde statistieken over bezoeken en klikken op links naar Gumroad en Amazon. Deze statistieken werken zonder cookies en worden niet gebruikt voor advertenties. We versturen geen bedragen uit de calculator en geen inhoud van formulieren.",
  year:"Jaartotaal 2027 (× 12 maanden)",month:"Maandtotaal:",share:"Aandeel per categorie",tipL:"Bespaartip",
  tipEmpty:"Vul bedragen in of klik op “Voorbeeldbudget” om hier een tip te zien.",
  tipBiggest:"Grootste categorie: {c} ({p} van het totaal).",
@@ -509,7 +509,7 @@ function render(){
   ["kicker","lblLang","lblCur","intro","privacy","ctaH","ctaP"].forEach(function(k){$(k).textContent=t[k]});
   $("calc-h").textContent=t.title;$("navBack").textContent=t.navBack;$("footBack").textContent=t.footBack;
   $("btnExample").textContent=t.example;$("btnClear").textContent=t.clear;
-  $("ctaDigital").textContent=t.ctaD;$("ctaPrint").textContent=t.ctaP2;$("footNote").textContent=t.foot;
+  $("ctaDigital").textContent=t.ctaD;$("ctaPrint").textContent=t.ctaP2;$("footNote").textContent=t.foot;$("analyticsNotice").textContent=t.analytics;$("footPrivacy").textContent=t.footPrivacy;
   document.querySelectorAll("#langSeg button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.lang===lang)});
   document.querySelectorAll("#curSeg button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.cur===cur)});
   var vals={},total=0;
@@ -541,6 +541,102 @@ document.querySelectorAll("#curSeg button").forEach(function(b){b.addEventListen
 $("btnExample").addEventListener("click",function(){CATS.forEach(function(c){$("f-"+c).value=String(EXAMPLE[c])});render()});
 $("btnClear").addEventListener("click",function(){CATS.forEach(function(c){$("f-"+c).value=""});render()});
 render();
+})();
+</script>
+<!-- Analityka GoatCounter bez cookies: konto aiekran-nl, https://aiekran-nl.goatcounter.com/count -->
+<script>
+(function(){
+  "use strict";
+  var code = "aiekran-nl";
+  if (!/^[a-z0-9](?:[a-z0-9-]{0,48}[a-z0-9])?$/.test(code)) return;
+  var page = "kalkulator-2027";
+  var ready = false, failed = false, queue = [];
+
+  function send(ev){
+    try {
+      if (ready && window.goatcounter && typeof window.goatcounter.count === "function") window.goatcounter.count(ev);
+      else if (!failed && queue.length < 20) queue.push(ev);
+    } catch (e) { /* Blokada analityki nie wpływa na działanie strony. */ }
+  }
+  function hostIs(h, d){ return h === d || h.endsWith("." + d); }
+  function track(e){
+    try {
+      if (e.type === "auxclick" ? e.button !== 1 : e.button !== 0) return;
+      var t = e.target;
+      if (t && t.nodeType !== 1) t = t.parentElement;
+      var a = t && t.closest ? t.closest("a[href]") : null;
+      if (!a || a.getAttribute("aria-disabled") === "true") return;
+      var u = new URL(a.href, location.href);
+      if (u.protocol !== "https:" && u.protocol !== "http:") return;
+      var h = u.hostname.toLowerCase(), store = "", product = "inne";
+      if (hostIs(h, "gumroad.com")) {
+        store = "gumroad";
+        if (/^\/l\/cisccl(?:\/|$)/.test(u.pathname)) product = "planer-2027";
+        else if (/^\/l\/dhhiqz(?:\/|$)/.test(u.pathname)) product = "pakiet-promptow";
+      } else if (["amazon.nl","amazon.pl","amazon.com","amzn.to","amzn.eu","link.amazon"].some(function(d){return hostIs(h,d);})) {
+        store = "amazon";
+        if (a.closest("#ksiazka-planer-2027, #planer-cta") || a.id === "ctaPrint") product = "planer-2027";
+        else if (a.closest("#ksiazka-kulinaria")) product = "kulinaria";
+      }
+      if (!store) return;
+      var name = "klik-" + page + "-" + store + "-" + product;
+      send({path:name, title:name, event:true});
+    } catch (err) { /* Nie blokuj przejścia do sklepu. */ }
+  }
+  document.addEventListener("click", track, true);
+  document.addEventListener("auxclick", track, true);
+
+  var params = new URLSearchParams(location.search), campaign = new URLSearchParams();
+  ["utm_campaign","campaign","utm_source","ref","src","source"].forEach(function(k){
+    var v = params.get(k);
+    if (v && /^[a-zA-Z0-9_.-]{1,80}$/.test(v)) campaign.set(k,v);
+  });
+  var safeQuery = campaign.toString() ? "?" + campaign.toString() : "";
+  var safeReferrer = "";
+  try {
+    if (document.referrer) {
+      var ref = new URL(document.referrer);
+      if (ref.protocol === "https:" || ref.protocol === "http:") safeReferrer = ref.origin + "/";
+    }
+  } catch (err) {}
+
+  var path = location.pathname || "/";
+  if (path === "/index.html") path = "/";
+  var gcBase = {path:path};
+  /* Ogranicz dane wysyłane do GoatCounter już od pierwszego odczytu. */
+  Object.defineProperty(gcBase, "get_data", {
+    configurable:true,
+    set:function(original){
+      Object.defineProperty(gcBase, "get_data", {
+        configurable:true, writable:true,
+        value:function(vars){
+          var data = original.call(gcBase, vars);
+          data.q = data.e ? "" : safeQuery;
+          data.r = safeReferrer;
+          data.t = data.e ? data.p : (page === "index" ? "aiekran.nl" : "aiekran.nl - Kalkulator 2027");
+          return data;
+        }
+      });
+    }
+  });
+  window.goatcounter = gcBase;
+
+  var s = document.createElement("script");
+  s.async = true;
+  s.src = "https://gc.zgo.at/count.js";
+  s.setAttribute("data-goatcounter", "https://" + code + ".goatcounter.com/count");
+  s.setAttribute("data-goatcounter-settings", '{"no_events":true}');
+  s.onload = function(){
+    if (!window.goatcounter || typeof window.goatcounter.count !== "function") {
+      failed = true; queue.length = 0; return;
+    }
+    ready = true;
+    var pending = queue.slice();
+    queue.length = 0;
+    pending.forEach(send);
+  };
+  s.onerror = function(){ failed = true; queue.length = 0; };
+  document.body.appendChild(s);
 })();
 </script>
 </body>

@@ -969,7 +969,7 @@ Jeśli czegoś nie da się ustalić z maili, wpisz „brak danych”.</pre>
         <h2 id="kontakt-h">Masz temat do testu?</h2>
         <p class="lead">Napisz, co zjada Ci czas po pracy. Najlepsze pytania trafiają do kolejnych materiałów, a odpowiedzi na komentarze są stałym punktem planu.</p>
         <p class="lead">Napisz bezpośrednio na <a href="mailto:tsyrek71@gmail.com" style="color:var(--cyan);font-weight:700">tsyrek71@gmail.com</a>.</p>
-        <p class="note">Formularz poniżej tylko przygotowuje gotową wiadomość do skopiowania na Twoim urządzeniu. Strona nie zbiera i nie wysyła danych sama — wklej wiadomość do maila na tsyrek71@gmail.com.</p>
+        <p class="note">Formularz poniżej tylko przygotowuje gotową wiadomość do skopiowania na Twoim urządzeniu. Formularz nie wysyła danych sam — wklej wiadomość do maila na tsyrek71@gmail.com.</p>
       </div>
       <form id="contactForm">
         <div class="field"><label for="cName">Twoje imię lub ksywka</label><input id="cName" required autocomplete="name" placeholder="np. Marek"></div>
@@ -1003,7 +1003,7 @@ Jeśli czegoś nie da się ustalić z maili, wpisz „brak danych”.</pre>
         <button type="button" class="footlink" data-legal="dostepnosc">Dostępność</button>
         <a href="#start">Wróć na górę</a>
       </nav>
-      <nav aria-label="Prywatność i cookies"><h3>Prywatność i cookies</h3>
+      <nav id="prywatnosc" aria-label="Prywatność i cookies"><h3>Prywatność i cookies</h3>
         <button type="button" class="footlink" data-legal="prywatnosc">Polityka prywatności (RODO)</button>
         <button type="button" class="footlink" data-legal="cookies">Pliki cookies</button>
         <button type="button" class="footlink" data-open="cookie-settings">Ustawienia cookies</button>
@@ -1038,7 +1038,7 @@ Jeśli czegoś nie da się ustalić z maili, wpisz „brak danych”.</pre>
 
 <div class="cookiebar" id="cookieBar" role="region" aria-labelledby="cookieTitle" aria-describedby="cookieDesc">
   <h2 id="cookieTitle">Pliki cookies</h2>
-  <p id="cookieDesc">Ta strona nie używa cookies reklamowych ani śledzących.<span class="hide-mobile"> Twój wybór zapamiętujemy tylko na czas tej wizyty, bez zapisu cookies. Czcionki ładują się z tej samej strony. Szczegóły w polityce cookies — zgodę zmienisz w każdej chwili w stopce.</span></p>
+  <p id="cookieDesc">Ta strona nie używa cookies reklamowych ani śledzących. <span id="analyticsNotice">Używamy GoatCounter do statystyk bez cookies.</span><span class="hide-mobile"> Twój wybór zapamiętujemy tylko na czas tej wizyty, bez zapisu cookies. Czcionki ładują się z tej samej strony. Szczegóły w polityce cookies — zgodę zmienisz w każdej chwili w stopce.</span></p>
   <div class="row">
     <button type="button" class="btn primary" id="cookieAccept">Akceptuję wszystkie</button>
     <button type="button" class="btn" id="cookieEssential">Tylko niezbędne</button>
@@ -1086,13 +1086,13 @@ Jeśli czegoś nie da się ustalić z maili, wpisz „brak danych”.</pre>
     <button class="modal-close" data-close aria-label="Zamknij">✕</button>
     <span class="tag">Prywatność</span>
     <h2 id="cookieSettingsTitle">Ustawienia cookies</h2>
-    <p>Wybierz, na co się zgadzasz. Opcjonalne kategorie są domyślnie wyłączone i nic się nie włączy bez Twojej zgody. Wybór obowiązuje na czas tej wizyty i możesz go zmienić w stopce strony.</p>
+    <p>Wybierz ustawienia cookies. Opcjonalne cookies są domyślnie wyłączone. Analityka GoatCounter bez cookies działa niezależnie od tego wyboru; szczegóły i sposób jej wyłączenia znajdziesz w polityce prywatności. Wybór obowiązuje na czas tej wizyty i możesz go zmienić w stopce strony.</p>
     <div class="switch-row">
       <div><strong>Niezbędne</strong><p>Potrzebne do działania strony i zapamiętania wyboru cookies. Zawsze aktywne.</p></div>
       <input type="checkbox" checked disabled aria-label="Cookies niezbędne, zawsze aktywne">
     </div>
     <div class="switch-row">
-      <div><strong>Analityczne</strong><p>Pomiar odwiedzin i popularności poradników. Obecnie nie używamy narzędzi analitycznych.</p></div>
+      <div><strong>Cookies analityczne</strong><p>Nie używamy cookies analitycznych. GoatCounter zbiera zbiorcze statystyki bez cookies niezależnie od tego przełącznika.</p></div>
       <input type="checkbox" id="consentAnalytics" aria-label="Zgoda na cookies analityczne">
     </div>
     <div class="switch-row">
@@ -1155,26 +1155,28 @@ var POLL=[
 {label:"Bezpieczeństwa kont i oszustw",title:"Zacznij od hasła rodzinnego",text:"Fałszywe głosówki to realne zagrożenie. Ustal hasło rodzinne i pobierz darmową checklistę bezpieczeństwa z tej strony.",article:"falszywa-glosowka"},
 {label:"Nauki nowych rzeczy po pracy",title:"Zacznij od sesji 20 minut",text:"Nie potrzebujesz kursu, tylko krótkiej sesji dziennie. Skopiuj prompt „Nauka w 20 minut” i sprawdź, czy wytrzymasz tydzień.",article:"kurs-ai"},
 {label:"Dodatkowego dochodu",title:"Zacznij od darmowej wartości",text:"Droga jest prosta i bez gwarancji: darmowa pomoc, lista odbiorców, tani produkt. Najpierw przeczytaj, czego nie kupować.",article:"kurs-ai"}];
+var ANALYTICS_POLICY_DATE="Ostatnia aktualizacja: 29 grudnia 2026 r.";
 var LEGAL_UPDATED="Ostatnia aktualizacja: 24 grudnia 2026 r.";
 var MAIL='<a href="mailto:tsyrek71@gmail.com">tsyrek71&#64;gmail.com</a>';
 var LEGAL={
-prywatnosc:{title:"Polityka prywatności (RODO / AVG)",body:"<p class='updated'>"+LEGAL_UPDATED+"</p>"
+prywatnosc:{title:"Polityka prywatności (RODO / AVG)",body:"<p class='updated'>"+ANALYTICS_POLICY_DATE+"</p>"
 +"<h3>1. Administrator</h3><p>Administratorem danych jest właściciel marki <strong>Aiekran / CashFlow AI</strong> (strona aiekran.nl). Kontakt we wszystkich sprawach dotyczących danych: "+MAIL+". Nie podajemy adresu ani telefonu — kontakt odbywa się wyłącznie mailowo.</p>"
-+"<h3>2. Czego strona nie robi</h3><p>aiekran.nl to statyczna strona na hostingu GitHub Pages. Nie ma kont użytkowników, nie zbiera danych osobowych automatycznie, nie używa narzędzi analitycznych ani cookies reklamowych i śledzących. Formularze na stronie (kontakt, newsletter, wypis) działają tylko w Twojej przeglądarce: przygotowują tekst do skopiowania i niczego nie wysyłają. Ankieta i pliki do pobrania działają lokalnie. Czcionki są zapisane na tej samej stronie, więc przeglądarka nie łączy się z Google Fonts.</p>"
++"<h3>2. Czego strona nie robi</h3><p>aiekran.nl to statyczna strona na hostingu GitHub Pages. Nie ma kont użytkowników i nie używa cookies reklamowych ani śledzących. Do pomiaru ruchu używa tylko analityki GoatCounter bez cookies, opisanej poniżej. Formularze na stronie (kontakt, newsletter, wypis) działają tylko w Twojej przeglądarce: przygotowują tekst do skopiowania i niczego nie wysyłają. Ankieta i pliki do pobrania działają lokalnie. Czcionki są zapisane na tej samej stronie, więc przeglądarka nie łączy się z Google Fonts.</p>"
 +"<h3>3. Logi hostingu</h3><p>Jak każdy serwer, hosting GitHub Pages (GitHub, Inc.) może zapisywać techniczne dane połączenia, np. adres IP, w celu bezpieczeństwa i działania usługi. My nie mamy dostępu do tych logów i nie łączymy ich z osobami.</p>"
 +"<h3>4. Wiadomości e-mail</h3><p>Jeśli napiszesz na "+MAIL+", przetwarzamy Twój adres e-mail i treść wiadomości wyłącznie po to, by odpowiedzieć i załatwić sprawę (podstawa: art. 6 ust. 1 lit. b lub f RODO — Twoje zapytanie i nasz uzasadniony interes w udzieleniu odpowiedzi). Wiadomości przechowujemy tak długo, jak to potrzebne do załatwienia sprawy, a potem usuwamy. Nie zapisujemy Cię na żadną listę mailingową bez Twojej wyraźnej zgody.</p>"
 +"<h3>5. Zakupy na Gumroad</h3><p>Produkty cyfrowe kupujesz na zewnętrznej platformie Gumroad (Gumroad, Inc.). Sprzedaż, płatność, dostawę pliku i dane kupującego obsługuje Gumroad jako odrębny administrator — obowiązuje tam polityka prywatności Gumroad. My nie otrzymujemy danych Twojej karty.</p>"
 +"<h3>6. Linki zewnętrzne</h3><p>Po kliknięciu linku do YouTube lub Gumroad przechodzisz do serwisu zewnętrznego, który działa według własnych zasad prywatności i cookies.</p>"
++"<h3>Statystyka bez cookies (GoatCounter)</h3><p>Używamy GoatCounter do zbiorczej statystyki odwiedzin i kliknięć w linki do Gumroad oraz Amazon. Ta analityka działa bez cookies i nie służy do reklamy. Nie wysyłamy kwot wpisanych w kalkulatorze ani treści formularzy. Analityka uruchamia się niezależnie od wyboru w banerze cookies, na podstawie naszego prawnie uzasadnionego interesu w poznaniu popularności strony (art. 6 ust. 1 lit. f RODO / AVG). GoatCounter przetwarza adres odwiedzonej strony, domenę strony odsyłającej, parametry kampanii oraz dane techniczne: przeglądarkę, system, język, szerokość ekranu i przybliżoną lokalizację ustaloną na podstawie adresu IP. Według dostawcy adres IP i pełny identyfikator przeglądarki są przechowywane tylko w pamięci przez maksymalnie 8 godzin, a zapisywane są dane zbiorcze. GoatCounter prowadzi Martin Tournoij w Irlandii, na serwerach w Unii Europejskiej. Aby wyłączyć lub ponownie włączyć pomiar w tej przeglądarce, dodaj #toggle-goatcounter na końcu adresu strony; tylko ten wybór zostanie zapisany w jej pamięci lokalnej. Możesz też zablokować pomiar w przeglądarce lub zgłosić sprzeciw pod adresem kontaktowym powyżej. <a href='https://www.goatcounter.com/help/privacy' target='_blank' rel='noopener noreferrer'>Prywatność GoatCounter</a></p><p lang='en'><strong>English:</strong> We use GoatCounter for aggregate statistics on visits and clicks on Gumroad and Amazon links. This analytics works without cookies and is not used for advertising. We do not send amounts entered in the calculator or form contents. Analytics runs independently of the cookie banner choice, based on our legitimate interest in understanding website usage. To disable or re-enable measurement in this browser, add #toggle-goatcounter to the end of the page address.</p><p lang='nl'><strong>Nederlands:</strong> We gebruiken GoatCounter voor verzamelde statistieken over bezoeken en klikken op links naar Gumroad en Amazon. Deze statistieken werken zonder cookies en worden niet gebruikt voor advertenties. We versturen geen bedragen uit de calculator en geen inhoud van formulieren. De statistieken worden verzameld onafhankelijk van je keuze in de cookiebanner, op basis van ons gerechtvaardigd belang om het gebruik van de website te begrijpen. Om de meting in deze browser uit of weer in te schakelen, voeg je #toggle-goatcounter toe aan het einde van het webadres.</p>"
 +"<h3>7. Twoje prawa</h3><p>Masz prawo do dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia danych, sprzeciwu oraz wycofania zgody. Wystarczy mail na "+MAIL+". Odpowiadamy bez zbędnej zwłoki, najpóźniej w ciągu miesiąca. Możesz też złożyć skargę do organu nadzorczego: w Holandii Autoriteit Persoonsgegevens, w Polsce Prezes UODO.</p>"
 +"<h3>8. Dzieci</h3><p>Strona jest skierowana do osób dorosłych.</p>"},
 prawa:{title:"Twoje prawa do danych",body:"<p class='updated'>"+LEGAL_UPDATED+"</p>"
 +"<p>Zgodnie z RODO (w Holandii: AVG) masz prawo do: dostępu do swoich danych, ich sprostowania, usunięcia („prawo do bycia zapomnianym”), ograniczenia przetwarzania, przenoszenia danych, sprzeciwu wobec przetwarzania oraz wycofania zgody w każdej chwili — bez wpływu na zgodność z prawem przetwarzania sprzed wycofania.</p>"
 +"<p>Żądanie wyślij mailem na "+MAIL+". Odpowiadamy bez zbędnej zwłoki, najpóźniej w ciągu miesiąca.</p>"
 +"<p>Masz też prawo skargi do organu nadzorczego: w Holandii jest to Autoriteit Persoonsgegevens, w Polsce — Prezes Urzędu Ochrony Danych Osobowych.</p>"},
-cookies:{title:"Pliki cookies",body:"<p class='updated'>"+LEGAL_UPDATED+"</p>"
-+"<p><strong>aiekran.nl nie używa cookies reklamowych, analitycznych ani śledzących.</strong> Nie ma pikseli reklamowych, remarketingu ani narzędzi statystycznych.</p>"
+cookies:{title:"Pliki cookies",body:"<p class='updated'>"+ANALYTICS_POLICY_DATE+"</p>"
++"<p><strong>aiekran.nl nie używa cookies reklamowych, analitycznych ani śledzących.</strong> Nie ma pikseli reklamowych ani remarketingu.</p><p>Używamy GoatCounter do zbiorczej statystyki odwiedzin i kliknięć w linki do Gumroad oraz Amazon. Ta analityka działa bez cookies i nie służy do reklamy. Nie wysyłamy kwot wpisanych w kalkulatorze ani treści formularzy. Analityka działa niezależnie od wyboru w banerze cookies. Szczegóły i sposób wyłączenia znajdziesz w polityce prywatności.</p><p lang='en'>We use GoatCounter for aggregate statistics on visits and clicks on Gumroad and Amazon links. This analytics works without cookies and is not used for advertising. We do not send amounts entered in the calculator or form contents.</p>"
 +"<h3>Pamięć przeglądarki</h3><p>Wybór w banerze cookies jest zapamiętywany tylko na czas bieżącej wizyty i nigdzie nie jest wysyłany. Jeśli przeglądarka zapisze dane techniczne potrzebne do działania strony, nie służą one do śledzenia.</p>"
-+"<h3>Zasoby zewnętrzne</h3><p>Czcionki ładują się z tej samej strony (bez Google Fonts). Po kliknięciu linku do YouTube lub Gumroad obowiązują zasady cookies tych serwisów.</p>"
++"<h3>Zasoby zewnętrzne</h3><p>Czcionki ładują się z tej samej strony (bez Google Fonts). Skrypt statystyk pobierany jest z serwera GoatCounter (gc.zgo.at). Po kliknięciu linku do YouTube lub Gumroad obowiązują zasady cookies tych serwisów.</p>"
 +"<h3>Jak zarządzać</h3><p>Cookies możesz usunąć lub zablokować w ustawieniach przeglądarki — strona pozostanie w pełni czytelna.</p>"},
 regulamin:{title:"Regulamin",body:"<p class='updated'>"+LEGAL_UPDATED+"</p>"
 +"<h3>1. Postanowienia ogólne</h3><p>Regulamin dotyczy strony aiekran.nl prowadzonej pod marką Aiekran / CashFlow AI. Kontakt: "+MAIL+".</p>"
@@ -1472,6 +1474,7 @@ document.getElementById("langToggle").addEventListener("click",function(){
   lang=(lang==="pl")?"en":"pl";
   this.textContent=(lang==="pl")?"EN":"PL";
   document.documentElement.lang=lang;
+  document.getElementById("analyticsNotice").textContent=lang==="en"?"We use GoatCounter for cookie-free statistics.":"Używamy GoatCounter do statystyk bez cookies.";
   document.querySelectorAll("[data-i18n]").forEach(function(el){
     var k=el.getAttribute("data-i18n");if(I18N[lang][k])el.textContent=I18N[lang][k];
   });
@@ -1500,6 +1503,115 @@ window.addEventListener("scroll",markNav,{passive:true});markNav();
 (function(){var d=document.getElementById("archiwum-promptow");if(!d)return;
 function op(){if(location.hash==="#archiwum-promptow")d.open=true;}
 op();window.addEventListener("hashchange",op);})();
+/* Otwórz politykę prywatności po wejściu z linku /#prywatnosc */
+(function(){
+  function openPrivacy(){
+    if(location.hash!=="#prywatnosc")return;
+    var l=LEGAL.prywatnosc;
+    if(!reader.open)openReader("Zasady i prawo",l.title,"AI po ludzku",l.body);
+  }
+  openPrivacy();
+  window.addEventListener("hashchange",openPrivacy);
+  reader.addEventListener("close",function(){
+    if(location.hash==="#prywatnosc"&&!reader.open)history.replaceState(null,"",location.pathname+location.search);
+  });
+})();
+</script>
+<!-- Analityka GoatCounter bez cookies: konto aiekran-nl, https://aiekran-nl.goatcounter.com/count -->
+<script>
+(function(){
+  "use strict";
+  var code = "aiekran-nl";
+  if (!/^[a-z0-9](?:[a-z0-9-]{0,48}[a-z0-9])?$/.test(code)) return;
+  var page = "index";
+  var ready = false, failed = false, queue = [];
+
+  function send(ev){
+    try {
+      if (ready && window.goatcounter && typeof window.goatcounter.count === "function") window.goatcounter.count(ev);
+      else if (!failed && queue.length < 20) queue.push(ev);
+    } catch (e) { /* Blokada analityki nie wpływa na działanie strony. */ }
+  }
+  function hostIs(h, d){ return h === d || h.endsWith("." + d); }
+  function track(e){
+    try {
+      if (e.type === "auxclick" ? e.button !== 1 : e.button !== 0) return;
+      var t = e.target;
+      if (t && t.nodeType !== 1) t = t.parentElement;
+      var a = t && t.closest ? t.closest("a[href]") : null;
+      if (!a || a.getAttribute("aria-disabled") === "true") return;
+      var u = new URL(a.href, location.href);
+      if (u.protocol !== "https:" && u.protocol !== "http:") return;
+      var h = u.hostname.toLowerCase(), store = "", product = "inne";
+      if (hostIs(h, "gumroad.com")) {
+        store = "gumroad";
+        if (/^\/l\/cisccl(?:\/|$)/.test(u.pathname)) product = "planer-2027";
+        else if (/^\/l\/dhhiqz(?:\/|$)/.test(u.pathname)) product = "pakiet-promptow";
+      } else if (["amazon.nl","amazon.pl","amazon.com","amzn.to","amzn.eu","link.amazon"].some(function(d){return hostIs(h,d);})) {
+        store = "amazon";
+        if (a.closest("#ksiazka-planer-2027, #planer-cta") || a.id === "ctaPrint") product = "planer-2027";
+        else if (a.closest("#ksiazka-kulinaria")) product = "kulinaria";
+      }
+      if (!store) return;
+      var name = "klik-" + page + "-" + store + "-" + product;
+      send({path:name, title:name, event:true});
+    } catch (err) { /* Nie blokuj przejścia do sklepu. */ }
+  }
+  document.addEventListener("click", track, true);
+  document.addEventListener("auxclick", track, true);
+
+  var params = new URLSearchParams(location.search), campaign = new URLSearchParams();
+  ["utm_campaign","campaign","utm_source","ref","src","source"].forEach(function(k){
+    var v = params.get(k);
+    if (v && /^[a-zA-Z0-9_.-]{1,80}$/.test(v)) campaign.set(k,v);
+  });
+  var safeQuery = campaign.toString() ? "?" + campaign.toString() : "";
+  var safeReferrer = "";
+  try {
+    if (document.referrer) {
+      var ref = new URL(document.referrer);
+      if (ref.protocol === "https:" || ref.protocol === "http:") safeReferrer = ref.origin + "/";
+    }
+  } catch (err) {}
+
+  var path = location.pathname || "/";
+  if (path === "/index.html") path = "/";
+  var gcBase = {path:path};
+  /* Ogranicz dane wysyłane do GoatCounter już od pierwszego odczytu. */
+  Object.defineProperty(gcBase, "get_data", {
+    configurable:true,
+    set:function(original){
+      Object.defineProperty(gcBase, "get_data", {
+        configurable:true, writable:true,
+        value:function(vars){
+          var data = original.call(gcBase, vars);
+          data.q = data.e ? "" : safeQuery;
+          data.r = safeReferrer;
+          data.t = data.e ? data.p : (page === "index" ? "aiekran.nl" : "aiekran.nl - Kalkulator 2027");
+          return data;
+        }
+      });
+    }
+  });
+  window.goatcounter = gcBase;
+
+  var s = document.createElement("script");
+  s.async = true;
+  s.src = "https://gc.zgo.at/count.js";
+  s.setAttribute("data-goatcounter", "https://" + code + ".goatcounter.com/count");
+  s.setAttribute("data-goatcounter-settings", '{"no_events":true}');
+  s.onload = function(){
+    if (!window.goatcounter || typeof window.goatcounter.count !== "function") {
+      failed = true; queue.length = 0; return;
+    }
+    ready = true;
+    var pending = queue.slice();
+    queue.length = 0;
+    pending.forEach(send);
+  };
+  s.onerror = function(){ failed = true; queue.length = 0; };
+  document.body.appendChild(s);
+})();
 </script>
 </body>
 </html>
