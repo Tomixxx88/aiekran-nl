@@ -434,10 +434,46 @@ body:has(dialog[open]) .cookiebar{display:none}
 .calc-banner:hover{border-color:var(--cyan)}
 .calc-banner b{display:block;color:var(--cyan);font-size:1.15rem}
 .calc-banner small{display:block;color:var(--muted);margin-top:2px}
+
+/* Sprzedaż i darmowy pakiet na górze strony */
+#kup-teraz{padding:22px 0 24px;background:linear-gradient(180deg,rgba(255,139,61,.09),rgba(16,26,40,.35));border-bottom:1px solid var(--line2)}
+.buy-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+#kup-teraz h2{font-size:2rem;margin:0;color:var(--ink)}
+.buy-lang{display:none;gap:4px}
+.buy-lang button,.buy-langs button{min-width:44px;min-height:44px;border:1px solid var(--line2);border-radius:6px;background:#0e1722;color:var(--ink);font-weight:700}
+.buy-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.buy-item{min-width:0}
+.buy-item h3{display:none}
+#kup-teraz .buy-main{display:flex;width:100%;min-height:66px;padding:12px 18px;background:#ff9b4a;border:2px solid #ff9b4a;color:#190d02;font-size:1.35rem;line-height:1.2;font-weight:800;border-radius:8px;text-align:center;align-items:center;justify-content:center;text-decoration:none}
+#kup-teraz .buy-main:hover{background:#ffb96f;border-color:#ffb96f}
+#kup-teraz .buy-desc{margin:8px 0 0;text-align:center;color:#c3d2df;font-size:.98rem;line-height:1.35}
+#kup-teraz .leadmagnet{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:18px;padding:14px 18px;border:1px solid #315064;border-radius:8px;background:#0e1722}
+#kup-teraz .leadmagnet h3{display:block;margin:0 0 4px;font-size:1.45rem;color:var(--cyan)}
+#kup-teraz .leadmagnet p{margin:0;color:#c3d2df;font-size:.95rem;line-height:1.35}
+#kup-teraz .lead-btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;min-width:180px;padding:10px 20px;border:1px solid var(--cyan);border-radius:8px;color:#dffaff;background:#12303b;font-weight:700;text-decoration:none;white-space:nowrap}
+#kup-teraz a.lead-btn:hover{background:#194352}
+#kup-teraz a:focus-visible,#kup-teraz button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.buy-status{display:none}
+@media(max-width:900px){
+ .buy-lang{display:flex}
+}
+@media(max-width:760px){
+ #kup-teraz{padding:14px 0 16px}
+ .buy-head{margin-bottom:10px}
+ #kup-teraz h2{font-size:1.55rem}
+ .buy-grid{grid-template-columns:1fr;gap:11px}
+ #kup-teraz .buy-main{min-height:58px;padding:9px 10px;font-size:1.12rem}
+ #kup-teraz .buy-desc{margin-top:4px;font-size:.82rem;line-height:1.3}
+ #kup-teraz .leadmagnet{display:block;margin-top:14px;padding:12px}
+ #kup-teraz .leadmagnet h3{font-size:1.3rem}
+ #kup-teraz .leadmagnet p{font-size:.85rem}
+ #kup-teraz .lead-btn{display:flex;width:100%;margin-top:9px;min-height:46px}
+}
+ .buy-lang button[aria-pressed="true"]{border-color:var(--cyan);background:#12303b;color:#fff;text-decoration:underline;text-underline-offset:4px}
 </style>
 </head>
 <body>
-<div class="topbar">Darmowa paczka: 9 promptów, które oszczędzają czas po pracy · <a href="#prompty">Pobierz i kopiuj za darmo</a></div>
+<div class="topbar"><span data-buy="topbarText">Darmowe: 5 promptów AI po polsku</span> · <a id="leadmagnet-topbar" data-sales-event="leadmagnet-topbar" data-buy="topbarLink" href="https://tomaszxxx.gumroad.com/l/osvnd" target="_blank" rel="noopener noreferrer">Pobierz za darmo</a></div>
 <header class="site">
   <div class="wrap nav">
     <a class="brand" href="#start">AI <span>po ludzku</span></a>
@@ -451,6 +487,34 @@ body:has(dialog[open]) .cookiebar{display:none}
   </div>
 </header>
 <main id="start">
+  <section id="kup-teraz" aria-labelledby="kup-teraz-h">
+  <div class="wrap">
+    <div class="buy-head">
+      <h2 id="kup-teraz-h" data-buy="heading">Kup przez Gumroad</h2>
+      <div class="buy-lang" role="group" aria-label="Język / Language / Taal">
+        <button type="button" data-buy-lang="pl" aria-pressed="true" lang="pl">PL</button><button type="button" data-buy-lang="en" aria-pressed="false" lang="en">EN</button><button type="button" data-buy-lang="nl" aria-pressed="false" lang="nl">NL</button>
+      </div>
+    </div>
+    <div class="buy-grid">
+      <div class="buy-item">
+        <a class="buy-main" id="kup-50-promptow-hero" data-sales-event="kup-50-promptow-hero" aria-describedby="kup-50-desc" href="https://tomaszxxx.gumroad.com/l/dhhiqz" target="_blank" rel="noopener noreferrer" data-buy="prompts">Kup: 50 gotowych promptów AI — €9.99</a>
+        <p class="buy-desc" id="kup-50-desc" data-buy="promptsDesc">50 promptów i 3 systemy AI do skopiowania.</p>
+      </div>
+      <div class="buy-item">
+        <a class="buy-main" id="kup-planer-hero" data-sales-event="kup-planer-hero" aria-describedby="kup-planer-desc" href="https://tomaszxxx.gumroad.com/l/cisccl" target="_blank" rel="noopener noreferrer" data-buy="planner">Kup: Planer 2027 (PDF) — €1.99</a>
+        <p class="buy-desc" id="kup-planer-desc" data-buy="plannerDesc">Budżet, zadania i nawyki na 2027. Działa offline.</p>
+      </div>
+    </div>
+    <div class="leadmagnet" id="leadmagnet">
+      <div>
+        <h3 data-buy="leadTitle">5 promptów za darmo</h3>
+        <p id="leadmagnet-desc" data-buy="leadDesc">PDF po polsku. Podaj e-mail na Gumroad. Cena 0 € (możesz wpłacić dowolną kwotę).</p>
+      </div>
+      <a class="lead-btn" id="leadmagnet-hero" aria-describedby="leadmagnet-desc" data-sales-event="leadmagnet-hero" data-buy="leadButton" href="https://tomaszxxx.gumroad.com/l/osvnd" target="_blank" rel="noopener noreferrer">Pobierz za darmo</a>
+    </div>
+  </div>
+</section>
+
 
   <!-- KSIAZKI NA AMAZON (KDP). Po wyjsciu z In Review: wpisz URL do data-kdp-url-nl / data-kdp-url-pl oraz href, usun klase "soon" i aria-disabled. -->
   <section id="ksiazki-amazon" class="books" aria-labelledby="ksiazki-h">
@@ -1164,7 +1228,7 @@ prywatnosc:{title:"Polityka prywatności (RODO / AVG)",body:"<p class='updated'>
 +"<h3>2. Czego strona nie robi</h3><p>aiekran.nl to statyczna strona na hostingu GitHub Pages. Nie ma kont użytkowników i nie używa cookies reklamowych ani śledzących. Do pomiaru ruchu używa tylko analityki GoatCounter bez cookies, opisanej poniżej. Formularze na stronie (kontakt, newsletter, wypis) działają tylko w Twojej przeglądarce: przygotowują tekst do skopiowania i niczego nie wysyłają. Ankieta i pliki do pobrania działają lokalnie. Czcionki są zapisane na tej samej stronie, więc przeglądarka nie łączy się z Google Fonts.</p>"
 +"<h3>3. Logi hostingu</h3><p>Jak każdy serwer, hosting GitHub Pages (GitHub, Inc.) może zapisywać techniczne dane połączenia, np. adres IP, w celu bezpieczeństwa i działania usługi. My nie mamy dostępu do tych logów i nie łączymy ich z osobami.</p>"
 +"<h3>4. Wiadomości e-mail</h3><p>Jeśli napiszesz na "+MAIL+", przetwarzamy Twój adres e-mail i treść wiadomości wyłącznie po to, by odpowiedzieć i załatwić sprawę (podstawa: art. 6 ust. 1 lit. b lub f RODO — Twoje zapytanie i nasz uzasadniony interes w udzieleniu odpowiedzi). Wiadomości przechowujemy tak długo, jak to potrzebne do załatwienia sprawy, a potem usuwamy. Nie zapisujemy Cię na żadną listę mailingową bez Twojej wyraźnej zgody.</p>"
-+"<h3>5. Zakupy na Gumroad</h3><p>Produkty cyfrowe kupujesz na zewnętrznej platformie Gumroad (Gumroad, Inc.). Sprzedaż, płatność, dostawę pliku i dane kupującego obsługuje Gumroad jako odrębny administrator — obowiązuje tam polityka prywatności Gumroad. My nie otrzymujemy danych Twojej karty.</p>"
++"<h3>5. Zakupy na Gumroad</h3><p>Produkty cyfrowe kupujesz na zewnętrznej platformie Gumroad (Gumroad, Inc.). Sprzedaż, płatność, dostawę pliku i dane kupującego obsługuje Gumroad jako odrębny administrator — obowiązuje tam polityka prywatności Gumroad. My nie otrzymujemy danych Twojej karty.</p><p>Darmowy pakiet 5 promptów pobierzesz po podaniu adresu e-mail na Gumroad (cena 0 €, z możliwością dobrowolnej wpłaty).</p>"
 +"<h3>6. Linki zewnętrzne</h3><p>Po kliknięciu linku do YouTube lub Gumroad przechodzisz do serwisu zewnętrznego, który działa według własnych zasad prywatności i cookies.</p>"
 +"<h3>Statystyka bez cookies (GoatCounter)</h3><p>Używamy GoatCounter do zbiorczej statystyki odwiedzin i kliknięć w linki do Gumroad oraz Amazon. Ta analityka działa bez cookies i nie służy do reklamy. Nie wysyłamy kwot wpisanych w kalkulatorze ani treści formularzy. Analityka uruchamia się niezależnie od wyboru w banerze cookies, na podstawie naszego prawnie uzasadnionego interesu w poznaniu popularności strony (art. 6 ust. 1 lit. f RODO / AVG). GoatCounter przetwarza adres odwiedzonej strony, domenę strony odsyłającej, parametry kampanii oraz dane techniczne: przeglądarkę, system, język, szerokość ekranu i przybliżoną lokalizację ustaloną na podstawie adresu IP. Według dostawcy adres IP i pełny identyfikator przeglądarki są przechowywane tylko w pamięci przez maksymalnie 8 godzin, a zapisywane są dane zbiorcze. GoatCounter prowadzi Martin Tournoij w Irlandii, na serwerach w Unii Europejskiej. Aby wyłączyć lub ponownie włączyć pomiar w tej przeglądarce, dodaj #toggle-goatcounter na końcu adresu strony; tylko ten wybór zostanie zapisany w jej pamięci lokalnej. Możesz też zablokować pomiar w przeglądarce lub zgłosić sprzeciw pod adresem kontaktowym powyżej. <a href='https://www.goatcounter.com/help/privacy' target='_blank' rel='noopener noreferrer'>Prywatność GoatCounter</a></p><p lang='en'><strong>English:</strong> We use GoatCounter for aggregate statistics on visits and clicks on Gumroad and Amazon links. This analytics works without cookies and is not used for advertising. We do not send amounts entered in the calculator or form contents. Analytics runs independently of the cookie banner choice, based on our legitimate interest in understanding website usage. To disable or re-enable measurement in this browser, add #toggle-goatcounter to the end of the page address.</p><p lang='nl'><strong>Nederlands:</strong> We gebruiken GoatCounter voor verzamelde statistieken over bezoeken en klikken op links naar Gumroad en Amazon. Deze statistieken werken zonder cookies en worden niet gebruikt voor advertenties. We versturen geen bedragen uit de calculator en geen inhoud van formulieren. De statistieken worden verzameld onafhankelijk van je keuze in de cookiebanner, op basis van ons gerechtvaardigd belang om het gebruik van de website te begrijpen. Om de meting in deze browser uit of weer in te schakelen, voeg je #toggle-goatcounter toe aan het einde van het webadres.</p>"
 +"<h3>7. Twoje prawa</h3><p>Masz prawo do dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia danych, sprzeciwu oraz wycofania zgody. Wystarczy mail na "+MAIL+". Odpowiadamy bez zbędnej zwłoki, najpóźniej w ciągu miesiąca. Możesz też złożyć skargę do organu nadzorczego: w Holandii Autoriteit Persoonsgegevens, w Polsce Prezes UODO.</p>"
@@ -1467,19 +1531,43 @@ document.getElementById("unsubForm").addEventListener("submit",function(e){
 });
 var I18N={
   pl:{navAbout:"O mnie",navPrompts:"Prompty",navCourse:"Kurs",navTraining:"Szkolenia",navConsult:"Konsultacje",navTools:"Narzędzia",navContact:"Kontakt"},
-  en:{navAbout:"About",navPrompts:"Prompts",navCourse:"Course",navTraining:"Training",navConsult:"Consulting",navTools:"Tools",navContact:"Contact"}
+  en:{navAbout:"About",navPrompts:"Prompts",navCourse:"Course",navTraining:"Training",navConsult:"Consulting",navTools:"Tools",navContact:"Contact"},
+  nl:{navAbout:"Over mij",navPrompts:"Prompts",navCourse:"Cursus",navTraining:"Trainingen",navConsult:"Consultaties",navTools:"Tools",navContact:"Contact"}
+};
+var BUY_I18N={
+ pl:{topbarText:"Darmowe: 5 promptów AI po polsku",topbarLink:"Pobierz za darmo",heading:"Kup przez Gumroad",prompts:"Kup: 50 gotowych promptów AI — €9.99",promptsDesc:"50 promptów i 3 systemy AI do skopiowania.",planner:"Kup: Planer 2027 (PDF) — €1.99",plannerDesc:"Budżet, zadania i nawyki na 2027. Działa offline.",leadTitle:"5 promptów za darmo",leadDesc:"PDF po polsku. Podaj e-mail na Gumroad. Cena 0 € (możesz wpłacić dowolną kwotę).",leadNow:"Pobierz za darmo"},
+ en:{topbarText:"Free: 5 AI prompts in Polish",topbarLink:"Download free",heading:"Buy on Gumroad",prompts:"Buy: 50 ready-to-use AI prompts — €9.99",promptsDesc:"50 AI prompts and 3 AI systems to copy.",planner:"Buy: Planner 2027 (PDF) — €1.99",plannerDesc:"Budget, tasks and habits for 2027. Works offline.",leadTitle:"5 free prompts",leadDesc:"PDF in Polish. Enter your email on Gumroad. Price €0 (pay what you want).",leadNow:"Download for free"},
+ nl:{topbarText:"Gratis: 5 AI-prompts in het Pools",topbarLink:"Gratis downloaden",heading:"Koop via Gumroad",prompts:"Koop: 50 kant-en-klare AI-prompts — €9.99",promptsDesc:"50 AI-prompts en 3 AI-systemen om te kopiëren.",planner:"Koop: Planner 2027 (PDF) — €1.99",plannerDesc:"Budget, taken en gewoonten voor 2027. Werkt offline.",leadTitle:"5 gratis prompts",leadDesc:"PDF in het Pools. Vul je e-mailadres in op Gumroad. Prijs €0 (betaal wat je wilt).",leadNow:"Download gratis"}
 };
 var lang="pl";
+function setSiteLang(next){
+ if(!I18N[next])return;
+ lang=next;
+ var order=["pl","en","nl"],following=order[(order.indexOf(lang)+1)%order.length];
+ document.getElementById("langToggle").textContent=following.toUpperCase();
+ document.documentElement.lang=lang;
+ document.getElementById("analyticsNotice").textContent={
+  pl:"Używamy GoatCounter do statystyk bez cookies.",
+  en:"We use GoatCounter for cookie-free statistics.",
+  nl:"We gebruiken GoatCounter voor statistieken zonder cookies."
+ }[lang];
+ document.querySelectorAll("[data-i18n]").forEach(function(el){
+  var k=el.getAttribute("data-i18n");if(I18N[lang][k])el.textContent=I18N[lang][k];
+ });
+ document.querySelectorAll("[data-buy]").forEach(function(el){
+  var k=el.getAttribute("data-buy"),t=BUY_I18N[lang];
+  el.textContent=k==="leadButton"?t.leadNow:t[k];
+ });
+ document.querySelectorAll("[data-buy-lang]").forEach(function(b){
+  b.setAttribute("aria-pressed",String(b.getAttribute("data-buy-lang")===lang));
+ });
+ toast({pl:"Menu po polsku.",en:"Menu and top offers in English. Other content stays in Polish for now.",nl:"Menu en bovenste aanbiedingen in het Nederlands. De overige inhoud blijft voorlopig in het Pools."}[lang]);
+}
 document.getElementById("langToggle").addEventListener("click",function(){
-  lang=(lang==="pl")?"en":"pl";
-  this.textContent=(lang==="pl")?"EN":"PL";
-  document.documentElement.lang=lang;
-  document.getElementById("analyticsNotice").textContent=lang==="en"?"We use GoatCounter for cookie-free statistics.":"Używamy GoatCounter do statystyk bez cookies.";
-  document.querySelectorAll("[data-i18n]").forEach(function(el){
-    var k=el.getAttribute("data-i18n");if(I18N[lang][k])el.textContent=I18N[lang][k];
-  });
-  toast(lang==="en"?"Menu in English. Full English version is in preparation — content stays in Polish for now."
-    :"Menu po polsku.");
+ setSiteLang(lang==="pl"?"en":lang==="en"?"nl":"pl");
+});
+document.querySelectorAll("[data-buy-lang]").forEach(function(b){
+ b.addEventListener("click",function(){setSiteLang(b.getAttribute("data-buy-lang"));});
 });
 
 /* Aktywna pozycja menu dolnego */
@@ -1553,7 +1641,7 @@ op();window.addEventListener("hashchange",op);})();
         else if (a.closest("#ksiazka-kulinaria")) product = "kulinaria";
       }
       if (!store) return;
-      var name = "klik-" + page + "-" + store + "-" + product;
+      var name = a.getAttribute("data-sales-event") || ("klik-" + page + "-" + store + "-" + product);
       send({path:name, title:name, event:true});
     } catch (err) { /* Nie blokuj przejścia do sklepu. */ }
   }
