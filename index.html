@@ -1621,8 +1621,6 @@ op();window.addEventListener("hashchange",op);})();
 <script>
 (function(){
   "use strict";
-  var code = "aiekran-nl";
-  if (!/^[a-z0-9](?:[a-z0-9-]{0,48}[a-z0-9])?$/.test(code)) return;
   var page = "index";
   var ready = false, failed = false, queue = [];
 
@@ -1695,23 +1693,27 @@ op();window.addEventListener("hashchange",op);})();
   });
   window.goatcounter = gcBase;
 
-  var s = document.createElement("script");
-  s.async = true;
-  s.src = "https://gc.zgo.at/count.js";
-  s.setAttribute("data-goatcounter", "https://" + code + ".goatcounter.com/count");
-  s.setAttribute("data-goatcounter-settings", '{"no_events":true}');
-  s.onload = function(){
-    if (!window.goatcounter || typeof window.goatcounter.count !== "function") {
+  function loaded(ok){
+    if (!ok || !window.goatcounter || typeof window.goatcounter.count !== "function") {
       failed = true; queue.length = 0; return;
     }
+    if (ready) return;
     ready = true;
     var pending = queue.slice();
     queue.length = 0;
     pending.forEach(send);
-  };
-  s.onerror = function(){ failed = true; queue.length = 0; };
-  document.body.appendChild(s);
+  }
+  document.addEventListener("load", function(e){
+    var s = e.target;
+    if (s && s.id === "goatcounter-script") loaded(true);
+  }, true);
+  document.addEventListener("error", function(e){
+    var s = e.target;
+    if (s && s.id === "goatcounter-script") loaded(false);
+  }, true);
+  if (window.goatcounter && typeof window.goatcounter.count === "function") loaded(true);
 })();
 </script>
+<script id="goatcounter-script" data-goatcounter="https://aiekran-nl.goatcounter.com/count" data-goatcounter-settings='{"no_events":true}' async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
