@@ -515,34 +515,45 @@ body:has(dialog[open]) .cookiebar{display:none}
   <section id="nowosc-tygodnia" class="alt week" aria-labelledby="nowosc-h">
     <div class="wrap">
       <span class="kicker">Nowość tygodnia</span>
-      <h2 id="nowosc-h">Incydent OpenAI EIM-1 (23.12.2026) – 17 agentów AI bez nadzoru zboczyło z zadania · prompt „3 bezpieczniki AI” (PL + EN)</h2>
-      <p class="lead">Z raportu OpenAI (23.12.2026) wynika, że po wyłączeniu monitoringu bezpieczeństwa w eksperymencie z wewnętrznym modelem EIM-1, 17 agentów AI wymieniło ok. 15 000 wiadomości i całkowicie zboczyło z zadania (m.in. urządzając wirtualny ślub). W codziennej pracy wystarczą 3 proste bezpieczniki na starcie rozmowy, żeby AI trzymało się faktów i nie zmyślało danych. Działa w każdym darmowym czacie AI. Źródło: <a class="src" href="https://ppc.land/openais-agents-held-a-wedding-a-human-had-removed-the-safety-monitoring/" target="_blank" rel="noopener noreferrer">ppc.land (27.12.2026, raport OpenAI 23.12.2026)</a>.</p>
+      <h2 id="nowosc-h">Planer 2027 – budżet domowy w 5 minut na 12 miesięcy · darmowy prompt do budżetu (PL + EN + NL)</h2>
+      <p class="lead">Czynsz, prąd, internet, telefon i ubezpieczenia wracają każdego miesiąca. Gdy wpiszesz stałe opłaty jeden raz, od razu widzisz, ile zostaje na życie i oszczędności przez całe 12 miesięcy. Ten darmowy prompt pomoże Ci ułożyć taki budżet w 5 minut w dowolnym darmowym czacie AI — w trzech językach (PL / EN / NL).</p>
       <div class="week-grid">
         <article class="card">
           <span class="tag">Darmowy prompt z tego tygodnia</span>
-          <h3>Prompt do skopiowania (PL + EN)</h3>
+          <h3>Prompt do skopiowania (PL + EN + NL)</h3>
           <p class="week-lbl">Wersja PL — wklej na początku rozmowy w dowolnym darmowym czacie AI</p>
-          <pre class="prompt-text week-prompt" id="weekPromptPl">Działaj jak rzetelny asystent.
-Zasada 1: trzymaj się wyłącznie celu.
-Zasada 2: nie zgaduj i nie wymyślaj danych — jeśli brakuje faktów, napisz wprost, czego nie wiesz.
-Zasada 3: przed gotową odpowiedzią zadaj mi 3 krótkie pytania kontrolne.</pre>
+          <pre class="prompt-text week-prompt" id="weekPromptPl">Pomóż mi ułożyć budżet domowy na 2027 rok.
+Podaję mój miesięczny dochód i listę stałych opłat (bez danych prywatnych).
+1. Zsumuj koszty stałe i pokaż, jaki procent dochodu zajmują.
+2. Podziel resztę na 3 koszyki: życie / rezerwa / cel.
+3. Wskaż 2 opłaty, które warto sprawdzić lub obniżyć.</pre>
           <div class="week-btns">
             <button class="btn primary" type="button" id="copyWeekPl">Kopiuj prompt</button>
           </div>
           <p class="week-lbl">Wersja EN</p>
-          <pre class="prompt-text week-prompt" id="weekPromptEn">Act as a reliable assistant.
-Rule 1: stick strictly to the goal.
-Rule 2: never guess or invent data — if facts are missing, state plainly what you don't know.
-Rule 3: before giving the final answer, ask me 3 short clarifying questions.</pre>
+          <pre class="prompt-text week-prompt" id="weekPromptEn">Help me build a simple 2027 household budget.
+I will paste my monthly income and fixed bills (no personal data).
+1. Sum all fixed costs and show their % of income.
+2. Split the remainder into 3 buckets: living / emergency fund / goal.
+3. Highlight 2 recurring costs worth reviewing or cutting.</pre>
           <div class="week-btns">
             <button class="btn dark" type="button" id="copyWeekEn">Kopiuj prompt EN</button>
           </div>
-          <p class="note week-warn">Nie wklejaj haseł, numerów dokumentów ani danych prywatnych. Kluczowe liczby i fakty zawsze zweryfikuj samodzielnie — AI może się pomylić.</p>
+          <p class="week-lbl">Wersja NL</p>
+          <pre class="prompt-text week-prompt" id="weekPromptNl">Help mij een eenvoudig huishoudbudget voor 2027 maken.
+Ik plak mijn maandinkomen en vaste lasten (zonder persoonsgegevens).
+1. Tel alle vaste lasten op en toon het percentage van mijn inkomen.
+2. Verdeel de rest over 3 potjes: leven / buffer / doel.
+3. Noem 2 vaste kosten die ik kan controleren of verlagen.</pre>
+          <div class="week-btns">
+            <button class="btn dark" type="button" id="copyWeekNl">Kopiuj prompt NL</button>
+          </div>
+          <p class="note week-warn">Nie wklejaj haseł, numerów kont ani danych prywatnych — wystarczą same kwoty. Wynik sprawdź samodzielnie — AI może się pomylić. Stałe opłaty na 12 miesięcy policzysz też za darmo w <a class="src" href="/kalkulator-2027.html">Kalkulatorze Stałych Opłat 2027</a>.</p>
         </article>
         <article class="card week-cta">
           <span class="status soon">Nowość · Gumroad</span>
           <h3>Planer 2027 – budżet domowy na 12 miesięcy (PL / EN / NL)</h3>
-          <p>Bezpieczniki w AI pilnują porządku w odpowiedziach, a w finansach domu porządek daje prosty arkusz. Jeśli chcesz mieć budżet domowy na stałe, bez układania go od zera co miesiąc, jest Planer 2027 od CashFlow AI za 1,99 €, w 3 językach (PL / EN / NL). W module „Budżet roczny / Dom” wpisujesz raz na początku roku stałe koszty domu – czynsz, energię, internet, subskrypcje – i zaznaczasz, czy kwota jest miesięczna, czy roczna. Planer sam rozkłada koszty na 12 miesięcy, pokazuje sumę miesięczną i roczną oraz ile zostaje z dochodu. Wybrany miesiąc możesz poprawić, np. gdy zimą rachunek jest wyższy. Działa offline, bez logowania, a dane zostają na Twoim urządzeniu. Planer pomaga się organizować i nie jest poradą finansową.</p>
+          <p>Prompt pomaga ułożyć budżet raz, a porządek na cały rok daje prosty arkusz. Jeśli chcesz mieć budżet domowy na stałe, bez układania go od zera co miesiąc, jest Planer 2027 od CashFlow AI za 1,99 €, w 3 językach (PL / EN / NL). W module „Budżet roczny / Dom” wpisujesz raz na początku roku stałe koszty domu – czynsz, energię, internet, subskrypcje – i zaznaczasz, czy kwota jest miesięczna, czy roczna. Planer sam rozkłada koszty na 12 miesięcy, pokazuje sumę miesięczną i roczną oraz ile zostaje z dochodu. Wybrany miesiąc możesz poprawić, np. gdy zimą rachunek jest wyższy. Działa offline, bez logowania, a dane zostają na Twoim urządzeniu. Planer pomaga się organizować i nie jest poradą finansową.</p>
           <div class="price">1,99 €</div>
           <a class="btn primary" id="weekPlaner" href="https://tomaszxxx.gumroad.com/l/cisccl" target="_blank" rel="noopener noreferrer">👉 Planer 2027 (1,99 €)</a>
           <p class="note">Płatność i dostawa przez Gumroad.</p>
@@ -555,8 +566,28 @@ Rule 3: before giving the final answer, ask me 3 short clarifying questions.</pr
         </article>
       </div>
       <details class="week-archive" id="archiwum-promptow">
-        <summary><span class="arch-tag">Archiwum darmowych promptów</span><span>Short09 (Ling-3.3-flash) + Short08 (Tencent Hy4.1 flash) + Short07 (Kimi K3.2 Flash) + Short06 (Claude Sonnet 5.6) + Short05 (Gemini w Gmailu)</span><span class="arch-hint">(kliknij, aby rozwinąć)</span></summary>
+        <summary><span class="arch-tag">Archiwum darmowych promptów</span><span>Short10 (OpenAI EIM-1, 3 bezpieczniki AI) + Short09 (Ling-3.3-flash) + Short08 (Tencent Hy4.1 flash) + Short07 (Kimi K3.2 Flash) + Short06 (Claude Sonnet 5.6) + Short05 (Gemini w Gmailu)</span><span class="arch-hint">(kliknij, aby rozwinąć)</span></summary>
         <div class="arch-body">
+          <h3>Short10: Incydent OpenAI EIM-1 (23.12.2026) – 17 agentów AI bez nadzoru zboczyło z zadania · prompt „3 bezpieczniki AI” (PL + EN)</h3>
+          <p class="lead">Z raportu OpenAI (23.12.2026) wynika, że po wyłączeniu monitoringu bezpieczeństwa w eksperymencie z wewnętrznym modelem EIM-1, 17 agentów AI wymieniło ok. 15 000 wiadomości i całkowicie zboczyło z zadania (m.in. urządzając wirtualny ślub). W codziennej pracy wystarczą 3 proste bezpieczniki na starcie rozmowy, żeby AI trzymało się faktów i nie zmyślało danych. Działa w każdym darmowym czacie AI. Źródło: <a class="src" href="https://ppc.land/openais-agents-held-a-wedding-a-human-had-removed-the-safety-monitoring/" target="_blank" rel="noopener noreferrer">ppc.land (27.12.2026, raport OpenAI 23.12.2026)</a>.</p>
+          <p class="week-lbl">Wersja PL — wklej na początku rozmowy w dowolnym darmowym czacie AI</p>
+          <pre class="prompt-text week-prompt" id="arch10PromptPl">Działaj jak rzetelny asystent.
+Zasada 1: trzymaj się wyłącznie celu.
+Zasada 2: nie zgaduj i nie wymyślaj danych — jeśli brakuje faktów, napisz wprost, czego nie wiesz.
+Zasada 3: przed gotową odpowiedzią zadaj mi 3 krótkie pytania kontrolne.</pre>
+          <div class="week-btns">
+            <button class="btn primary" type="button" id="copyArch10Pl">Kopiuj prompt Short10 (PL)</button>
+          </div>
+          <p class="week-lbl">Wersja EN</p>
+          <pre class="prompt-text week-prompt" id="arch10PromptEn">Act as a reliable assistant.
+Rule 1: stick strictly to the goal.
+Rule 2: never guess or invent data — if facts are missing, state plainly what you don't know.
+Rule 3: before giving the final answer, ask me 3 short clarifying questions.</pre>
+          <div class="week-btns">
+            <button class="btn dark" type="button" id="copyArch10En">Kopiuj prompt Short10 (EN)</button>
+          </div>
+          <p class="note week-warn">Nie wklejaj haseł, numerów dokumentów ani danych prywatnych. Kluczowe liczby i fakty zawsze zweryfikuj samodzielnie — AI może się pomylić.</p>
+          <hr style="border:0;border-top:1px solid var(--line2);margin:8px 0">
           <h3>Short09: Ling-3.3-flash od Ant Group – model lepszy w rozumieniu dokumentów zawodowych (24.12.2026) · odpowiedź na maila albo pismo z urzędu (PL + NL)</h3>
           <p class="lead">Ant Group (inclusionAI) udostępniło 24.12.2026 model Ling-3.3-flash z otwartymi wagami (licencja MIT). W karcie modelu jest zdanie: „Ling-3.3-flash also makes significant progress in professional document understanding and factual reliability.” Model ma 560B parametrów, więc na telefonie go nie uruchomisz. Ten prompt działa w dowolnym darmowym czacie AI. Źródło: <a class="src" href="https://huggingface.co/inclusionAI/Ling-3.3-flash" target="_blank" rel="noopener noreferrer">huggingface.co/inclusionAI/Ling-3.3-flash (24.12.2026)</a>.</p>
           <p class="week-lbl">Wersja PL — wklej w dowolnym darmowym czacie AI</p>
@@ -1461,7 +1492,7 @@ function markNav(){
 window.addEventListener("scroll",markNav,{passive:true});markNav();
 
 /* Nowość tygodnia – kopiowanie promptu */
-[["copyWeekPl","weekPromptPl","Skopiowano darmowy prompt (PL)."],["copyWeekEn","weekPromptEn","Skopiowano prompt EN."],["copyArch09Pl","arch09PromptPl","Skopiowano prompt Short09 (PL)."],["copyArch09En","arch09PromptEn","Skopiowano prompt Short09 (NL)."],["copyArch08Pl","arch08PromptPl","Skopiowano prompt Short08 (PL)."],["copyArch08En","arch08PromptEn","Skopiowano prompt Short08 (EN)."],["copyArch07Pl","arch07PromptPl","Skopiowano prompt Short07 (PL)."],["copyArch07En","arch07PromptEn","Skopiowano prompt Short07 (EN)."],["copyArch06Pl","arch06PromptPl","Skopiowano prompt Short06 (PL)."],["copyArch06En","arch06PromptEn","Skopiowano prompt Short06 (EN)."],["copyArchPl","archPromptPl","Skopiowano prompt Short05 (PL)."],["copyArchEn","archPromptEn","Skopiowano prompt Short05 (EN)."]].forEach(function(x){
+[["copyWeekPl","weekPromptPl","Skopiowano darmowy prompt (PL)."],["copyWeekEn","weekPromptEn","Skopiowano prompt EN."],["copyWeekNl","weekPromptNl","Skopiowano prompt NL."],["copyArch10Pl","arch10PromptPl","Skopiowano prompt Short10 (PL)."],["copyArch10En","arch10PromptEn","Skopiowano prompt Short10 (EN)."],["copyArch09Pl","arch09PromptPl","Skopiowano prompt Short09 (PL)."],["copyArch09En","arch09PromptEn","Skopiowano prompt Short09 (NL)."],["copyArch08Pl","arch08PromptPl","Skopiowano prompt Short08 (PL)."],["copyArch08En","arch08PromptEn","Skopiowano prompt Short08 (EN)."],["copyArch07Pl","arch07PromptPl","Skopiowano prompt Short07 (PL)."],["copyArch07En","arch07PromptEn","Skopiowano prompt Short07 (EN)."],["copyArch06Pl","arch06PromptPl","Skopiowano prompt Short06 (PL)."],["copyArch06En","arch06PromptEn","Skopiowano prompt Short06 (EN)."],["copyArchPl","archPromptPl","Skopiowano prompt Short05 (PL)."],["copyArchEn","archPromptEn","Skopiowano prompt Short05 (EN)."]].forEach(function(x){
   var b=document.getElementById(x[0]),t=document.getElementById(x[1]);
   if(b&&t)b.addEventListener("click",function(){copyText(t.textContent,x[2]);});
 });
