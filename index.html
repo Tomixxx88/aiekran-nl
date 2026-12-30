@@ -1268,6 +1268,7 @@ body:["<p>Pismo z urzędu w obcym języku stresuje podwójnie: nie wiesz, co jes
 body:["<p>Najgroźniejsza cecha AI to nie błędy, tylko pewność, z jaką je podaje. AI może podawać zmyślone tytuły artykułów, błędne daty i przepisy, które nie istnieją.</p>","<h3>Jedno zdanie obronne</h3><p>Dopisuj do ważnych promptów: <em>„Jeśli czegoś nie jesteś pewien, napisz to wprost i wskaż, co mam zweryfikować.”</em> Odpowiedź robi się ostrożniejsza i uczciwsza.</p>","<ul><li>Fakty sprawdzaj w źródle, nie w czacie.</li><li>Liczby przeliczaj kalkulatorem.</li><li>Przy zdrowiu, prawie i pieniądzach AI to wstęp, nie decyzja.</li></ul>"]}
 ];
 var PROMPTS=[
+{cat:"praca",tag:"Praca i dom",title:"Szablon 4 elementów + kontekst",text:"Rola: działaj jako praktyczny ekspert.\nCel: [napisz dokładnie, co ma powstać].\nKontekst: [dla kogo i jaka jest sytuacja].\nOgraniczenia: krótko, konkretnie, bez lania wody i bez zmyślania faktów.\nFormat: lista kroków albo tabela z 3 kolumnami.",i18n:{en:{title:"4-element template + context",text:"Role: act as a practical expert.\nGoal: [state exactly what you need].\nContext: [who it is for and the situation].\nConstraints: concise, concrete, no fluff, no made-up facts.\nFormat: step-by-step checklist or a 3-column table."},nl:{title:"Sjabloon met 4 elementen + context",text:"Rol: treed op als een praktische expert.\nDoel: [beschrijf precies wat je nodig hebt].\nContext: [voor wie het is en wat de situatie is].\nRegels: kort, concreet, geen vage tekst en geen verzonnen feiten.\nFormat: stappenplan of een tabel met 3 kolommen."}}},
 {cat:"czas",tag:"Czas",title:"Plan wieczoru po pracy",text:"Mam dziś [45] minut po pracy. Muszę: [lista zadań]. Jestem zmęczony po zmianie. Ułóż realistyczny plan krok po kroku z buforem 10 minut i jedną rzeczą, którą mogę odpuścić bez konsekwencji."},
 {cat:"czas",tag:"Czas",title:"Streszczenie w 5 punktach",text:"Streść poniższy tekst w maksymalnie 5 punktach. Na końcu napisz jedną decyzję, którą powinienem podjąć, i wskaż zdanie z tekstu, na którym się opierasz. Tekst: [wklej]"},
 {cat:"czas",tag:"Czas",title:"Plan tygodnia z ograniczeniami",text:"Ułóż plan tygodnia: praca [godziny], dojazdy [czas], mam [45] minut dziennie na naukę AI. Jedna dodatkowa rzecz dziennie, jeden wieczór całkowicie wolny, bufor po pracy. Pokaż tabelę dzień po dniu."},
@@ -1376,6 +1377,7 @@ function download(name,text){
   setTimeout(function(){URL.revokeObjectURL(a.href)},2000);
   toast("Pobrano: "+name);
 }
+function promptLoc(p){return (p.i18n&&p.i18n[document.documentElement.lang])||p;}
 function starterName(){return {pl:"Biblioteka promptów",en:"Prompt library",nl:"Promptbibliotheek"}[document.documentElement.lang]||"Biblioteka promptów";}
 function checklistText(){
   var lines=["AI PO LUDZKU",starterName(),"================================","",
@@ -1387,7 +1389,7 @@ function checklistText(){
   "5. Presja czasu w wiadomości = czerwona flaga. Oddzwoń na znany numer.",
   "6. Nie wklejaj do AI haseł, numerów dokumentów ani cudzych danych.","",
   starterName(),"--------------------------"];
-  PROMPTS.forEach(function(p,i){lines.push("");lines.push((i+1)+". "+p.title);lines.push(p.text);});
+  PROMPTS.forEach(function(p,i){lines.push("");var q=promptLoc(p);lines.push((i+1)+". "+q.title);lines.push(q.text);});
   lines.push("");lines.push("Bez obietnic zarobku. Testuj, sprawdzaj, poprawiaj ręcznie.");
   return lines.join("\n");
 }
@@ -1444,13 +1446,13 @@ function renderPrompts(){
   promptGrid.innerHTML="";
   PROMPTS.forEach(function(p){
     if(activeP!=="all"&&p.cat!==activeP)return;
-    var el=document.createElement("article");el.className="card";
-    el.innerHTML='<span class="tag"></span><h3></h3><div class="prompt-text"></div>';
+    var q=promptLoc(p),el=document.createElement("article");el.className="card";
+    el.innerHTML='<span class="tag"></span><h3></h3><div class="prompt-text" style="white-space:pre-wrap"></div>';
     el.querySelector(".tag").textContent=p.tag;
-    el.querySelector("h3").textContent=p.title;
-    el.querySelector(".prompt-text").textContent=p.text;
+    el.querySelector("h3").textContent=q.title;
+    el.querySelector(".prompt-text").textContent=q.text;
     var b=document.createElement("button");b.className="btn primary";b.type="button";b.textContent="Kopiuj prompt";
-    b.addEventListener("click",function(){copyText(p.text,"Skopiowano prompt: "+p.title)});
+    b.addEventListener("click",function(){copyText(q.text,"Skopiowano prompt: "+q.title)});
     el.appendChild(b);promptGrid.appendChild(el);
   });
 }
@@ -1628,6 +1630,7 @@ function setSiteLang(next){
  var order=["pl","en","nl"],following=order[(order.indexOf(lang)+1)%order.length];
  document.getElementById("langToggle").textContent=following.toUpperCase();
  document.documentElement.lang=lang;
+ renderPrompts();
  document.getElementById("analyticsNotice").textContent={
   pl:"Używamy GoatCounter do statystyk bez cookies.",
   en:"We use GoatCounter for cookie-free statistics.",
