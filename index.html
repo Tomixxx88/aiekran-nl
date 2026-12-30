@@ -551,7 +551,7 @@ body:has(dialog[open]) .cookiebar{display:none}
       <a href="#o-mnie" data-i18n="navAbout">O mnie</a><a href="#prompty" data-i18n="navPrompts">Prompty</a>
       <a href="#produkty" data-i18n="navCourse">Kurs</a><a href="#oferta" data-i18n="navTraining">Szkolenia</a>
       <a href="#oferta" data-i18n="navConsult">Konsultacje</a><a href="#narzedzia" data-i18n="navTools">Narzędzia</a>
-      <a href="kalkulator-2027.html">Kalkulator 2027</a><a href="#poradniki">Blog</a><a href="#kontakt" data-i18n="navContact">Kontakt</a>
+      <a href="kalkulator-2027.html">Kalkulator 2027</a><a href="/polecane/">Polecane</a><a href="#poradniki">Blog</a><a href="#kontakt" data-i18n="navContact">Kontakt</a>
       <button type="button" class="lang-toggle" id="langToggle" aria-label="Switch language / Zmień język">EN</button>
     </nav>
   </div>
@@ -1134,7 +1134,7 @@ Jeśli czegoś nie da się ustalić z maili, wpisz „brak danych”.</pre>
         <p class="foot-note">Treści edukacyjne po polsku. Ceny w euro. Linki afiliacyjne i treści wspierane przez AI oznaczane wprost.</p>
       </div>
       <nav aria-label="Mapa strony"><h3>Mapa strony</h3>
-        <a href="#poradniki">Poradniki AI</a><a href="#prompty" data-starter="name">Biblioteka promptów</a><a href="#narzedzia">Testy narzędzi</a>
+        <a href="#poradniki">Poradniki AI</a><a href="#prompty" data-starter="name">Biblioteka promptów</a><a href="#narzedzia">Testy narzędzi</a><a href="/polecane/">Polecane narzędzia</a>
         <a href="#produkty">Kurs i produkty</a><a href="https://www.youtube.com/@cashflowaix1" target="_blank" rel="noopener noreferrer">YouTube: CashFlow AI</a><a href="https://tomaszxxx.gumroad.com/l/dhhiqz" target="_blank" rel="noopener noreferrer">Pakiet 50 promptów (Gumroad)</a><a href="#oferta">Szkolenia i konsultacje</a><a href="#ankieta">Ankieta</a><a href="#o-mnie">O mnie</a>
       </nav>
       <nav aria-label="Pomoc"><h3>Pomoc</h3>
@@ -1760,7 +1760,7 @@ op();window.addEventListener("hashchange",op);})();
       var u=new URL(a.href,location.href),target=null,params=new URLSearchParams(campaign.toString());
       if(u.protocol==="https:"&&hostIs(u.hostname.toLowerCase(),"gumroad.com")){
         target=u;
-      }else if(u.origin===location.origin&&!a.getAttribute("href").startsWith("#")&&(u.pathname==="/"||u.pathname==="/index.html"||u.pathname==="/kalkulator-2027.html")){
+      }else if(u.origin===location.origin&&!a.getAttribute("href").startsWith("#")&&(u.pathname==="/"||u.pathname==="/index.html"||u.pathname==="/kalkulator-2027.html"||u.pathname==="/polecane/"||u.pathname==="/polecane"||u.pathname==="/polecane/index.html")){
         target=u;
       }
       if(target){
