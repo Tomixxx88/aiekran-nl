@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="AI po ludzku dla zapracowanych: krótkie testy narzędzi AI, 9 promptów na start (bez maila), poradniki o bezpieczeństwie kont i gotowy pakiet 50 promptów od CashFlow AI. Bez obietnic zarobku.">
-<meta name="keywords" content="AI po polsku, sztuczna inteligencja dla początkujących, darmowe prompty, testy narzędzi AI, poradniki AI, bezpieczeństwo kont, AI po pracy">
+<meta name="description" content="AI po ludzku dla zapracowanych: krótkie testy narzędzi AI, 5 promptów za darmo, poradniki o bezpieczeństwie kont i gotowy pakiet 50 promptów od CashFlow AI. Bez obietnic zarobku.">
+<meta name="keywords" content="AI po polsku, sztuczna inteligencja dla początkujących, 5 promptów za darmo, testy narzędzi AI, poradniki AI, bezpieczeństwo kont, AI po pracy">
 <meta name="author" content="AI po ludzku">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#070a0f">
@@ -15,12 +15,12 @@
 <meta property="og:locale:alternate" content="nl_NL">
 <meta property="og:site_name" content="AI po ludzku">
 <meta property="og:title" content="Aiekran.nl — AI po ludzku | CashFlow AI">
-<meta property="og:description" content="Krótkie testy narzędzi AI, 9 promptów na start (bez maila) i poradniki, które oszczędzają czas po pracy. Ekran, głos i konkret — bez obietnic zarobku.">
+<meta property="og:description" content="Krótkie testy narzędzi AI, 5 promptów za darmo i poradniki, które oszczędzają czas po pracy. Ekran, głos i konkret — bez obietnic zarobku.">
 <meta property="og:image" content="https://aiekran.nl/og.jpg">
 <meta property="og:image:alt" content="Biurko po pracy: laptop z checklistą, telefon z czatem AI, słuchawki i herbata">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Aiekran.nl — AI po ludzku | CashFlow AI">
-<meta name="twitter:description" content="Krótkie testy narzędzi AI, 9 promptów na start (bez maila) i poradniki o bezpieczeństwie kont. Bez guru i bez obietnic zarobku.">
+<meta name="twitter:description" content="Krótkie testy narzędzi AI, 5 promptów za darmo i poradniki o bezpieczeństwie kont. Bez guru i bez obietnic zarobku.">
 <meta name="twitter:image" content="https://aiekran.nl/og.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070a0f'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='28' font-weight='900' fill='%232fd4e8' text-anchor='middle'%3EAI%3C/text%3E%3C/svg%3E">
 <title>Aiekran.nl — AI po ludzku | CashFlow AI</title>
@@ -37,7 +37,7 @@
    "name": "AI po ludzku",
    "url": "https://aiekran.nl/",
    "inLanguage": "pl-PL",
-   "description": "Krótkie testy narzędzi AI, 9 promptów na start (bez maila) i poradniki dla zapracowanych. Bez obietnic zarobku."
+   "description": "Krótkie testy narzędzi AI, 5 promptów za darmo i poradniki dla zapracowanych. Bez obietnic zarobku."
   },
   {
    "@type": "FAQPage",
@@ -470,10 +470,80 @@ body:has(dialog[open]) .cookiebar{display:none}
  #kup-teraz .lead-btn{display:flex;width:100%;margin-top:9px;min-height:46px}
 }
  .buy-lang button[aria-pressed="true"]{border-color:var(--cyan);background:#12303b;color:#fff;text-decoration:underline;text-underline-offset:4px}
+
+/* Wariant A: obietnica i darmowy pakiet przed płatnymi produktami */
+#kup-teraz{background:linear-gradient(180deg,rgba(47,212,232,.09),rgba(16,26,40,.35))}
+.buy-intro{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:center}
+.buy-intro-copy,.buy-intro .leadmagnet{min-width:0}
+#kup-teraz .buy-intro h1{font-size:clamp(2.5rem,3.8vw,3.3rem);line-height:1.02;margin:0;color:var(--ink)}
+#kup-teraz .buy-promise{font-size:1.15rem;line-height:1.4;color:#c3d2df;margin:14px 0 0}
+#kup-teraz .buy-intro .leadmagnet{display:block;margin:0;padding:20px;border-color:#2fd4e8}
+#kup-teraz .buy-intro .leadmagnet h2{font-size:1.65rem;line-height:1.1;margin:0 0 8px;color:var(--cyan)}
+#kup-teraz .buy-intro .leadmagnet p{font-size:.98rem;line-height:1.4}
+#kup-teraz .buy-intro a.lead-btn{display:flex;width:100%;min-height:60px;margin:14px 0 10px;background:#2fd4e8;border-color:#2fd4e8;color:#061b21;font-size:1.3rem;font-weight:800;text-align:center;white-space:normal;text-decoration:none}
+#kup-teraz .buy-intro a.lead-btn:hover{background:#8ceaf5;border-color:#8ceaf5}
+#kup-teraz .buy-paid-title{font-size:1.45rem;margin:26px 0 12px;padding-top:20px;border-top:1px solid var(--line2)}
+.hero h2.hero-secondary{font-size:clamp(2.05rem,8.6vw,4.15rem);letter-spacing:0;margin:20px 0 6px;font-weight:700}
+.hero h2.hero-secondary em{font-style:normal;color:var(--cyan)}
+.calc-banner-wrap{padding-bottom:8px}
+#starter-distinction{margin:14px 0;color:var(--ink);font-weight:600;line-height:1.45}
+@media(max-width:760px){
+ #kup-teraz{padding:10px 0 18px}
+ .buy-intro{display:block}
+ #kup-teraz .buy-lang{justify-content:flex-end;margin-bottom:8px}
+ #kup-teraz .buy-intro h1{font-size:2.15rem}
+ #kup-teraz .buy-promise{font-size:.98rem;margin-top:8px}
+ #kup-teraz .buy-intro .leadmagnet{margin-top:14px;padding:13px}
+ #kup-teraz .buy-intro .leadmagnet h2{font-size:1.45rem;margin-bottom:5px}
+ #kup-teraz .buy-intro .leadmagnet p{font-size:.88rem;line-height:1.35}
+ #kup-teraz .buy-intro a.lead-btn{min-height:56px;margin:11px 0 9px;padding:9px 10px;font-size:1.15rem}
+ #kup-teraz .buy-paid-title{margin:18px 0 10px;padding-top:14px}
+ #kup-teraz .buy-main{background:#10212d;color:#ffb96f;border-color:#b97845;min-height:50px;font-size:1.05rem}
+ #kup-teraz .buy-main:hover{background:#183243;border-color:#ffb96f}
+}
+@media(min-width:761px) and (max-width:900px){
+ .buy-intro{grid-template-columns:1fr;gap:18px}
+}
+
+/* Smukły baner cookies */
+#cookieBar{box-sizing:border-box;left:0;right:0;bottom:0;display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;gap:16px;padding:6px max(20px,calc((100% - 1120px)/2)) calc(6px + env(safe-area-inset-bottom,0px));box-shadow:0 -4px 16px rgba(0,0,0,.4)}
+#cookieBar[hidden]{display:none}
+#cookieBar .cookie-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+#cookieBar p{display:flex;align-items:center;gap:10px;flex:1 1 auto;min-width:0;margin:0;color:#c3d2df;font-size:.86rem;line-height:1.2;white-space:nowrap}
+#cookieBar .cookie-full{overflow:hidden;text-overflow:ellipsis;min-width:0}
+#cookieBar .cookie-extra{display:none}
+#cookieBar .cookie-privacy{display:inline-flex;align-items:center;min-height:44px;color:#2fd4e8;text-decoration:underline;text-underline-offset:2px;flex:none}
+#cookieBar .row{display:flex;flex-wrap:nowrap;align-items:center;gap:8px;width:auto;flex:none}
+#cookieBar .btn{box-sizing:border-box;flex:0 0 auto;min-width:44px;min-height:44px;height:44px;padding:6px 12px;font-size:.85rem;line-height:1;white-space:nowrap;background:#142333;color:#f0f5fa;border:1px solid #7890a3}
+#cookieBar .btn:hover{background:#20364b;transform:none}
+#cookieBar a:focus-visible,#cookieBar button:focus-visible{outline:3px solid #fff;outline-offset:1px}
+#cookieBar .cookie-mobile,#cookieBar .cookie-short{display:none}
+@media(min-width:1500px){#cookieBar .cookie-extra{display:inline}}
+@media(max-width:1050px){
+ #cookieBar{gap:6px;padding:4px 6px calc(4px + env(safe-area-inset-bottom,0px))}
+ #cookieBar p{display:flex;flex-wrap:nowrap;gap:4px;align-items:center;font-size:.72rem;line-height:1.1}
+ #cookieBar .cookie-full{
+  position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0
+ }
+ #cookieBar .cookie-short{display:inline}
+ #cookieBar .cookie-privacy{display:inline-flex;font-size:.75rem;min-height:44px;padding:0 2px}
+ #cookieBar .row{gap:4px}
+ #cookieBar .btn{padding:4px 7px;font-size:.72rem}
+ #cookieBar .cookie-desktop{display:none!important}
+ #cookieBar .cookie-mobile{display:inline-flex!important;align-items:center;justify-content:center}
+ #cookieBar .cookie-customize{width:44px;padding:0}
+}
+@media(min-width:760px) and (max-width:1050px){
+ #cookieBar{padding-left:16px;padding-right:16px;gap:12px}
+ #cookieBar p{display:flex;font-size:.82rem;gap:10px}
+ #cookieBar .cookie-short{display:block;font-size:.82rem}
+ #cookieBar .cookie-privacy{font-size:.82rem;min-height:44px}
+}
+.hero .stats{grid-template-columns:repeat(3,1fr)}
+@media(max-width:760px){.hero .stats{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
-<div class="topbar"><span data-buy="topbarText">Darmowe: 5 promptów AI po polsku</span> · <a id="leadmagnet-topbar" data-sales-event="leadmagnet-topbar" data-buy="topbarLink" href="https://tomaszxxx.gumroad.com/l/osvnd" target="_blank" rel="noopener noreferrer">Pobierz za darmo</a></div>
 <header class="site">
   <div class="wrap nav">
     <a class="brand" href="#start">AI <span>po ludzku</span></a>
@@ -489,91 +559,61 @@ body:has(dialog[open]) .cookiebar{display:none}
 <main id="start">
   <section id="kup-teraz" aria-labelledby="kup-teraz-h">
   <div class="wrap">
-    <div class="buy-head">
-      <h2 id="kup-teraz-h" data-buy="heading">Kup przez Gumroad</h2>
-      <div class="buy-lang" role="group" aria-label="Język / Language / Taal">
-        <button type="button" data-buy-lang="pl" aria-pressed="true" lang="pl">PL</button><button type="button" data-buy-lang="en" aria-pressed="false" lang="en">EN</button><button type="button" data-buy-lang="nl" aria-pressed="false" lang="nl">NL</button>
+    <div class="buy-intro">
+      <div class="buy-intro-copy">
+        <div class="buy-lang" role="group" aria-label="Język / Language / Taal">
+          <button type="button" data-buy-lang="pl" aria-pressed="true" lang="pl">PL</button><button type="button" data-buy-lang="en" aria-pressed="false" lang="en">EN</button><button type="button" data-buy-lang="nl" aria-pressed="false" lang="nl">NL</button>
+        </div>
+        <h1 id="kup-teraz-h" data-buy="promise">Budżet 2027 w 5 minut z gotowymi promptami AI</h1>
+        <p class="buy-promise" data-buy="promiseSub">Ułóż domowy budżet, plan tygodnia, CV i plan nauki z pomocą AI.</p>
+      </div>
+      <div class="leadmagnet" id="leadmagnet">
+        <h2 data-buy="leadTitle">5 promptów za darmo</h2>
+        <p class="lead-content" data-buy="leadContent">Budżet domowy, plan tygodnia, CV, plan nauki i opis oferty.</p>
+        <a class="lead-btn" id="leadmagnet-hero" aria-describedby="leadmagnet-desc" data-sales-event="leadmagnet-hero" data-buy="leadButton" href="https://tomaszxxx.gumroad.com/l/osvnd" target="_blank" rel="noopener noreferrer">Pobierz 5 promptów za darmo</a>
+        <p id="leadmagnet-desc" data-buy="leadDesc">PDF po polsku. Podaj e-mail na Gumroad. Cena 0 € (możesz wpłacić dowolną kwotę).</p>
       </div>
     </div>
+    <h2 class="buy-paid-title" data-buy="heading">Kup przez Gumroad</h2>
     <div class="buy-grid">
-      <div class="buy-item">
-        <a class="buy-main" id="kup-50-promptow-hero" data-sales-event="kup-50-promptow-hero" aria-describedby="kup-50-desc" href="https://tomaszxxx.gumroad.com/l/dhhiqz" target="_blank" rel="noopener noreferrer" data-buy="prompts">Kup: 50 gotowych promptów AI — €9.99</a>
-        <p class="buy-desc" id="kup-50-desc" data-buy="promptsDesc">50 promptów i 3 systemy AI do skopiowania.</p>
-      </div>
       <div class="buy-item">
         <a class="buy-main" id="kup-planer-hero" data-sales-event="kup-planer-hero" aria-describedby="kup-planer-desc" href="https://tomaszxxx.gumroad.com/l/cisccl" target="_blank" rel="noopener noreferrer" data-buy="planner">Kup: Planer 2027 (PDF) — €1.99</a>
         <p class="buy-desc" id="kup-planer-desc" data-buy="plannerDesc">Budżet, zadania i nawyki na 2027. Działa offline.</p>
       </div>
-    </div>
-    <div class="leadmagnet" id="leadmagnet">
-      <div>
-        <h3 data-buy="leadTitle">5 promptów za darmo</h3>
-        <p id="leadmagnet-desc" data-buy="leadDesc">PDF po polsku. Podaj e-mail na Gumroad. Cena 0 € (możesz wpłacić dowolną kwotę).</p>
+      <div class="buy-item">
+        <a class="buy-main" id="kup-50-promptow-hero" data-sales-event="kup-50-promptow-hero" aria-describedby="kup-50-desc" href="https://tomaszxxx.gumroad.com/l/dhhiqz" target="_blank" rel="noopener noreferrer" data-buy="prompts">Kup: 50 gotowych promptów AI — €9.99</a>
+        <p class="buy-desc" id="kup-50-desc" data-buy="promptsDesc">50 promptów i 3 systemy AI do skopiowania.</p>
       </div>
-      <a class="lead-btn" id="leadmagnet-hero" aria-describedby="leadmagnet-desc" data-sales-event="leadmagnet-hero" data-buy="leadButton" href="https://tomaszxxx.gumroad.com/l/osvnd" target="_blank" rel="noopener noreferrer">Pobierz za darmo</a>
     </div>
   </div>
 </section>
 
 
-  <!-- KSIAZKI NA AMAZON (KDP). Po wyjsciu z In Review: wpisz URL do data-kdp-url-nl / data-kdp-url-pl oraz href, usun klase "soon" i aria-disabled. -->
-  <section id="ksiazki-amazon" class="books" aria-labelledby="ksiazki-h">
-    <div class="wrap">
-      <span class="kicker">Książki · Books · Boeken</span>
-      <h2 id="ksiazki-h">Książki na Amazon <em>/ Books on Amazon</em></h2>
-      <p class="lead">Wersje drukowane (paperback) są w weryfikacji Amazon KDP. Print editions are in review · Gedrukte edities worden beoordeeld.</p>
-      <div class="books-grid">
-        <article class="card book" id="ksiazka-planer-2027">
-          <span class="status soon">Druk wkrótce · Cyfrowo teraz</span>
-          <img class="book-cover" src="ksiazki/planer-2027-okladka.webp" width="440" height="570" loading="lazy" decoding="async" alt="Okładka książki Planer 2027 – planer domowy, styczeń–grudzień">
-          <h3>Planer 2027</h3>
-          <p class="book-meta">120 stron · język polski · paperback</p>
-          <p>Roczny planer: budżet domu, zadania, cele i nawyki na 2027. Wersję cyfrową (PL / EN / NL, offline) kupisz już teraz na Gumroad.</p>
-          <div class="price">9,99 € <small>/ 40 zł · druk</small></div>
-          <div class="book-cta">
-            <a class="btn primary" href="https://tomaszxxx.gumroad.com/l/cisccl" target="_blank" rel="noopener noreferrer">Wersja cyfrowa — 1,99 €<small>Digital · Digitaal · Gumroad</small></a>
-            <!-- KDP Planer 2027: podmien data-kdp-url-nl / data-kdp-url-pl -->
-            <span class="btn kdp soon" role="link" aria-disabled="true" data-kdp-url-nl="" data-kdp-url-pl="">Wkrótce na Amazon.nl / Amazon.pl<small>Soon on Amazon · Binnenkort op Amazon</small></span>
-          </div>
-        </article>
-        <article class="card book" id="ksiazka-kulinaria">
-          <span class="status soon">Druk wkrótce</span>
-          <img class="book-cover" src="ksiazki/kulinaria-na-szybko-okladka.webp" width="440" height="570" loading="lazy" decoding="async" alt="Okładka książki Kulinaria na szybko – polska kuchnia w 3 językach">
-          <h3>Kulinaria na szybko</h3>
-          <p class="book-meta">20 prostych przepisów polskiej kuchni · paperback</p>
-          <p>Przepisy obok siebie w trzech językach — dla Polaków za granicą, rodzin dwujęzycznych i nauki języka przez gotowanie.</p>
-          <ul class="langs" aria-label="Wersje językowe"><li>PL · Polski</li><li>EN · English</li><li>NL · Nederlands</li></ul>
-          <div class="price">9,99 € <small>/ 40 zł · druk</small></div>
-          <div class="book-cta">
-            <!-- KDP Kulinaria na szybko: podmien data-kdp-url-nl / data-kdp-url-pl -->
-            <span class="btn kdp soon" role="link" aria-disabled="true" data-kdp-url-nl="" data-kdp-url-pl="">Wkrótce na Amazon.nl / Amazon.pl<small>Soon on Amazon · Binnenkort op Amazon</small></span>
-          </div>
-        </article>
-      </div>
-      <a class="calc-banner" href="kalkulator-2027.html"><span><b>Policz swoje stałe opłaty na 2027 za darmo →</b><small>Calculate your fixed bills for 2027 for free · Bereken gratis je vaste lasten voor 2027</small></span></a>
-    </div>
-  </section>
+
 
   <div class="wrap hero">
     <div class="hero-grid">
       <div>
         <span class="pill">Krótkie testy · ekran i głos · bez twarzy</span>
-        <h1>AI po ludzku <em>dla zapracowanych</em></h1>
+        <h2 class="hero-secondary">AI po ludzku <em>dla zapracowanych</em></h2>
         <p class="sub">Pracuję na etacie i testuję AI po pracy. Pokazuję tylko to, co naprawdę oszczędza czas — w krótkich poradnikach, bez guru, bez ściemy i bez obietnic zarobku.</p>
         <div class="cta-row">
-          <a class="btn primary" href="#prompty"><span data-starter="name">9 promptów na start (bez maila)</span><small data-starter="copy">Gotowe do skopiowania</small></a>
+          <a class="btn" href="#prompty"><span data-starter="name">Biblioteka promptów</span><small data-starter="copy">Gotowe do skopiowania</small></a>
           <a class="btn" href="#poradniki">Zobacz poradniki<small>test w 60 sekund</small></a>
           <a class="btn dark" href="https://www.youtube.com/@cashflowaix1" target="_blank" rel="noopener noreferrer">YouTube: CashFlow AI<small>filmy i krótkie testy</small></a>
         </div>
         <div class="stats">
           <div class="stat"><b>60 s</b><span>jeden test narzędzia</span></div>
           <div class="stat"><b>14</b><span>tematów na pierwsze 2 tygodnie</span></div>
-          <div class="stat"><b>9 </b><span data-starter="suffix">promptów na start (bez maila)</span></div>
           <div class="stat"><b>0</b><span>obietnic łatwego zarobku</span></div>
         </div>
       </div>
       <div class="hero-img"><img src="hero.webp" width="1600" height="1066" loading="eager" decoding="async" alt="Ilustracja biurka po pracy: laptop z checklistą, telefon z czatem AI, słuchawki i herbata"></div>
     </div>
+  </div>
+
+  <div class="wrap calc-banner-wrap">
+  <a class="calc-banner" href="kalkulator-2027.html"><span><b>Policz swoje stałe opłaty na 2027 za darmo →</b><small>Calculate your fixed bills for 2027 for free · Bereken gratis je vaste lasten voor 2027</small></span></a>
   </div>
 
   <section id="nowosc-tygodnia" class="alt week" aria-labelledby="nowosc-h">
@@ -810,8 +850,9 @@ Jeśli czegoś nie da się ustalić z maili, wpisz „brak danych”.</pre>
 
   <section id="prompty" aria-labelledby="prompty-h" class="alt">
     <div class="wrap">
-      <span class="kicker" data-starter="name">9 promptów na start (bez maila)</span>
+      <span class="kicker" data-starter="name">Biblioteka promptów</span>
       <h2 id="prompty-h">Kopiuj, wklej, sprawdź u siebie</h2>
+      <p class="starter-distinction" id="starter-distinction">Te prompty skopiujesz bezpośrednio na tej stronie albo pobierzesz jako plik TXT razem z checklistą. Nie podajesz adresu e-mail.</p>
       <p class="lead">Prompty pisane pod zapracowanych: plan tygodnia, pismo, wydatki w euro, nauka po pracy. Uzupełnij miejsca w nawiasach swoimi danymi — nie wklejaj haseł ani dokumentów.</p>
       <div class="toolbar" role="group" aria-label="Filtr promptów">
         <button class="chip" data-pfilter="all" aria-pressed="true">Wszystkie</button>
@@ -842,11 +883,11 @@ Jeśli czegoś nie da się ustalić z maili, wpisz „brak danych”.</pre>
       <div class="grid" style="margin-top:32px">
         <article class="card">
           <span class="status soon">Dostępne teraz · za darmo</span>
-          <h3 data-starter="name">9 promptów na start (bez maila)</h3>
-          <p>9 promptów z tej strony i checklista kont w jednym pliku do pobrania.</p>
+          <h3 data-starter="name">Biblioteka promptów</h3>
+          <p>Prompty z biblioteki na tej stronie i checklista kont w jednym pliku do pobrania.</p>
           <ul><li>Gotowe do skopiowania</li><li>Bez zapisu na listę</li><li>Aktualizowana wraz z testami</li></ul>
           <div class="price">0 €</div>
-          <button class="btn primary" type="button" data-download="checklista">Pobierz paczkę</button>
+          <button class="btn dark" type="button" data-download="checklista">Pobierz plik TXT</button>
         </article>
         <article class="card">
           <span class="status soon">Dostępne teraz · Gumroad</span>
@@ -968,8 +1009,8 @@ Jeśli czegoś nie da się ustalić z maili, wpisz „brak danych”.</pre>
         </article>
         <article class="card">
           <div class="offer-ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg></div>
-          <h3 data-starter="name">9 promptów na start (bez maila)</h3>
-          <p>Darmowa baza sprawdzonych promptów: czas, praca i dom, bezpieczeństwo. Kopiujesz jednym kliknięciem i używasz od razu, bez konta.</p>
+          <h3 data-starter="name">Biblioteka promptów</h3>
+          <p>Prompty dostępne na tej stronie: czas, praca i dom, bezpieczeństwo. Kopiujesz jednym kliknięciem i używasz od razu, bez konta.</p>
           <span class="meta">Dostępne teraz · za darmo</span>
           <a class="more" href="#prompty">Przeglądaj prompty →</a>
         </article>
@@ -1045,6 +1086,42 @@ Jeśli czegoś nie da się ustalić z maili, wpisz „brak danych”.</pre>
       </form>
     </div>
   </section>
+  <!-- KSIAZKI NA AMAZON (KDP). Po wyjsciu z In Review: wpisz URL do data-kdp-url-nl / data-kdp-url-pl oraz href, usun klase "soon" i aria-disabled. -->
+  <section id="ksiazki-amazon" class="books" aria-labelledby="ksiazki-h">
+    <div class="wrap">
+      <span class="kicker">Książki · Books · Boeken</span>
+      <h2 id="ksiazki-h">Książki na Amazon <em>/ Books on Amazon</em></h2>
+      <p class="lead">Wersje drukowane (paperback) są w weryfikacji Amazon KDP. Print editions are in review · Gedrukte edities worden beoordeeld.</p>
+      <div class="books-grid">
+        <article class="card book" id="ksiazka-planer-2027">
+          <span class="status soon">Druk wkrótce · Cyfrowo teraz</span>
+          <img class="book-cover" src="ksiazki/planer-2027-okladka.webp" width="440" height="570" loading="lazy" decoding="async" alt="Okładka książki Planer 2027 – planer domowy, styczeń–grudzień">
+          <h3>Planer 2027</h3>
+          <p class="book-meta">120 stron · język polski · paperback</p>
+          <p>Roczny planer: budżet domu, zadania, cele i nawyki na 2027. Wersję cyfrową (PL / EN / NL, offline) kupisz już teraz na Gumroad.</p>
+          <div class="price">9,99 € <small>/ 40 zł · druk</small></div>
+          <div class="book-cta">
+            <a class="btn primary" href="https://tomaszxxx.gumroad.com/l/cisccl" target="_blank" rel="noopener noreferrer">Wersja cyfrowa — 1,99 €<small>Digital · Digitaal · Gumroad</small></a>
+            <!-- KDP Planer 2027: podmien data-kdp-url-nl / data-kdp-url-pl -->
+            <span class="btn kdp soon" role="link" aria-disabled="true" data-kdp-url-nl="" data-kdp-url-pl="">Wkrótce na Amazon.nl / Amazon.pl<small>Soon on Amazon · Binnenkort op Amazon</small></span>
+          </div>
+        </article>
+        <article class="card book" id="ksiazka-kulinaria">
+          <span class="status soon">Druk wkrótce</span>
+          <img class="book-cover" src="ksiazki/kulinaria-na-szybko-okladka.webp" width="440" height="570" loading="lazy" decoding="async" alt="Okładka książki Kulinaria na szybko – polska kuchnia w 3 językach">
+          <h3>Kulinaria na szybko</h3>
+          <p class="book-meta">20 prostych przepisów polskiej kuchni · paperback</p>
+          <p>Przepisy obok siebie w trzech językach — dla Polaków za granicą, rodzin dwujęzycznych i nauki języka przez gotowanie.</p>
+          <ul class="langs" aria-label="Wersje językowe"><li>PL · Polski</li><li>EN · English</li><li>NL · Nederlands</li></ul>
+          <div class="price">9,99 € <small>/ 40 zł · druk</small></div>
+          <div class="book-cta">
+            <!-- KDP Kulinaria na szybko: podmien data-kdp-url-nl / data-kdp-url-pl -->
+            <span class="btn kdp soon" role="link" aria-disabled="true" data-kdp-url-nl="" data-kdp-url-pl="">Wkrótce na Amazon.nl / Amazon.pl<small>Soon on Amazon · Binnenkort op Amazon</small></span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer class="site">
@@ -1057,7 +1134,7 @@ Jeśli czegoś nie da się ustalić z maili, wpisz „brak danych”.</pre>
         <p class="foot-note">Treści edukacyjne po polsku. Ceny w euro. Linki afiliacyjne i treści wspierane przez AI oznaczane wprost.</p>
       </div>
       <nav aria-label="Mapa strony"><h3>Mapa strony</h3>
-        <a href="#poradniki">Poradniki AI</a><a href="#prompty" data-starter="name">9 promptów na start (bez maila)</a><a href="#narzedzia">Testy narzędzi</a>
+        <a href="#poradniki">Poradniki AI</a><a href="#prompty" data-starter="name">Biblioteka promptów</a><a href="#narzedzia">Testy narzędzi</a>
         <a href="#produkty">Kurs i produkty</a><a href="https://www.youtube.com/@cashflowaix1" target="_blank" rel="noopener noreferrer">YouTube: CashFlow AI</a><a href="https://tomaszxxx.gumroad.com/l/dhhiqz" target="_blank" rel="noopener noreferrer">Pakiet 50 promptów (Gumroad)</a><a href="#oferta">Szkolenia i konsultacje</a><a href="#ankieta">Ankieta</a><a href="#o-mnie">O mnie</a>
       </nav>
       <nav aria-label="Pomoc"><h3>Pomoc</h3>
@@ -1101,12 +1178,12 @@ Jeśli czegoś nie da się ustalić z maili, wpisz „brak danych”.</pre>
 </footer>
 
 <div class="cookiebar" id="cookieBar" role="region" aria-labelledby="cookieTitle" aria-describedby="cookieDesc">
-  <h2 id="cookieTitle">Pliki cookies</h2>
-  <p id="cookieDesc">Ta strona nie używa cookies reklamowych ani śledzących. <span id="analyticsNotice">Używamy GoatCounter do statystyk bez cookies.</span><span class="hide-mobile"> Twój wybór zapamiętujemy tylko na czas tej wizyty, bez zapisu cookies. Czcionki ładują się z tej samej strony. Szczegóły w polityce cookies — zgodę zmienisz w każdej chwili w stopce.</span></p>
+  <h2 id="cookieTitle" class="cookie-sr">Pliki cookies</h2>
+  <p id="cookieDesc"><span class="cookie-full"><span data-cookie="intro">Bez cookies śledzących.</span> <span id="analyticsNotice">Używamy GoatCounter do statystyk bez cookies.</span><span class="cookie-extra"> Opcjonalne cookies są domyślnie wyłączone. Wybór obowiązuje podczas tej wizyty i zmienisz go w stopce.</span></span><span class="cookie-short" data-cookie="short">Cookies ·</span><a class="cookie-privacy" href="/#prywatnosc" data-cookie="privacy">Prywatność</a></p>
   <div class="row">
-    <button type="button" class="btn primary" id="cookieAccept">Akceptuję wszystkie</button>
-    <button type="button" class="btn" id="cookieEssential">Tylko niezbędne</button>
-    <button type="button" class="btn" id="cookieCustomize">Dostosuj ustawienia</button>
+    <button type="button" class="btn" id="cookieAccept" data-cookie-label="accept" aria-label="Akceptuję wszystkie"><span class="cookie-desktop" data-cookie="accept">Akceptuję wszystkie</span><span class="cookie-mobile" data-cookie="acceptShort">Akceptuję</span></button>
+    <button type="button" class="btn" id="cookieEssential" data-cookie-label="essential" aria-label="Tylko niezbędne"><span class="cookie-desktop" data-cookie="essential">Tylko niezbędne</span><span class="cookie-mobile" data-cookie="essentialShort">Odrzuć</span></button>
+    <button type="button" class="btn cookie-customize" id="cookieCustomize" data-cookie-label="customize" aria-label="Dostosuj ustawienia"><span class="cookie-desktop" data-cookie="customize">Dostosuj ustawienia</span><svg class="cookie-mobile" aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="#0b1119"/><circle cx="15" cy="12" r="2" fill="#0b1119"/><circle cx="8" cy="18" r="2" fill="#0b1119"/></svg></button>
   </div>
 </div>
 
@@ -1295,7 +1372,7 @@ function download(name,text){
   setTimeout(function(){URL.revokeObjectURL(a.href)},2000);
   toast("Pobrano: "+name);
 }
-function starterName(){return {pl:"9 promptów na start (bez maila)",en:"9 starter prompts (no email)",nl:"9 startprompts (zonder e-mail)"}[document.documentElement.lang]||"9 promptów na start (bez maila)";}
+function starterName(){return {pl:"Biblioteka promptów",en:"Prompt library",nl:"Promptbibliotheek"}[document.documentElement.lang]||"Biblioteka promptów";}
 function checklistText(){
   var lines=["AI PO LUDZKU",starterName(),"================================","",
   "CHECKLISTA BEZPIECZEŃSTWA KONT (60 SEKUND)",
@@ -1536,9 +1613,9 @@ var I18N={
   nl:{navAbout:"Over mij",navPrompts:"Prompts",navCourse:"Cursus",navTraining:"Trainingen",navConsult:"Consultaties",navTools:"Tools",navContact:"Contact"}
 };
 var BUY_I18N={
- pl:{topbarText:"Darmowe: 5 promptów AI po polsku",topbarLink:"Pobierz za darmo",heading:"Kup przez Gumroad",prompts:"Kup: 50 gotowych promptów AI — €9.99",promptsDesc:"50 promptów i 3 systemy AI do skopiowania.",planner:"Kup: Planer 2027 (PDF) — €1.99",plannerDesc:"Budżet, zadania i nawyki na 2027. Działa offline.",leadTitle:"5 promptów za darmo",leadDesc:"PDF po polsku. Podaj e-mail na Gumroad. Cena 0 € (możesz wpłacić dowolną kwotę).",leadNow:"Pobierz za darmo"},
- en:{topbarText:"Free: 5 AI prompts in Polish",topbarLink:"Download free",heading:"Buy on Gumroad",prompts:"Buy: 50 ready-to-use AI prompts — €9.99",promptsDesc:"50 AI prompts and 3 AI systems to copy.",planner:"Buy: Planner 2027 (PDF) — €1.99",plannerDesc:"Budget, tasks and habits for 2027. Works offline.",leadTitle:"5 free prompts",leadDesc:"PDF in Polish. Enter your email on Gumroad. Price €0 (pay what you want).",leadNow:"Download for free"},
- nl:{topbarText:"Gratis: 5 AI-prompts in het Pools",topbarLink:"Gratis downloaden",heading:"Koop via Gumroad",prompts:"Koop: 50 kant-en-klare AI-prompts — €9.99",promptsDesc:"50 AI-prompts en 3 AI-systemen om te kopiëren.",planner:"Koop: Planner 2027 (PDF) — €1.99",plannerDesc:"Budget, taken en gewoonten voor 2027. Werkt offline.",leadTitle:"5 gratis prompts",leadDesc:"PDF in het Pools. Vul je e-mailadres in op Gumroad. Prijs €0 (betaal wat je wilt).",leadNow:"Download gratis"}
+ pl:{promise:"Budżet 2027 w 5 minut z gotowymi promptami AI",promiseSub:"Ułóż domowy budżet, plan tygodnia, CV i plan nauki z pomocą AI.",leadContent:"Budżet domowy, plan tygodnia, CV, plan nauki i opis oferty.",leadButton:"Pobierz 5 promptów za darmo",starter:"Te prompty skopiujesz bezpośrednio na tej stronie albo pobierzesz jako plik TXT razem z checklistą. Nie podajesz adresu e-mail.",topbarText:"Darmowe: 5 promptów AI po polsku",topbarLink:"Pobierz za darmo",heading:"Kup przez Gumroad",prompts:"Kup: 50 gotowych promptów AI — €9.99",promptsDesc:"50 promptów i 3 systemy AI do skopiowania.",planner:"Kup: Planer 2027 (PDF) — €1.99",plannerDesc:"Budżet, zadania i nawyki na 2027. Działa offline.",leadTitle:"5 promptów za darmo",leadDesc:"PDF po polsku. Podaj e-mail na Gumroad. Cena 0 € (możesz wpłacić dowolną kwotę).",leadNow:"Pobierz za darmo"},
+ en:{promise:"Your 2027 budget in 5 minutes with ready-to-use AI prompts",promiseSub:"Use AI to plan your household budget, your week, your CV and your learning.",leadContent:"Household budget, weekly plan, CV, learning plan and product description.",leadButton:"Download 5 free prompts",starter:"Copy these prompts directly on this page or download them as a TXT file with a checklist. No email address needed.",topbarText:"Free: 5 AI prompts in Polish",topbarLink:"Download free",heading:"Buy on Gumroad",prompts:"Buy: 50 ready-to-use AI prompts — €9.99",promptsDesc:"50 AI prompts and 3 AI systems to copy.",planner:"Buy: Planner 2027 (PDF) — €1.99",plannerDesc:"Budget, tasks and habits for 2027. Works offline.",leadTitle:"5 free prompts",leadDesc:"PDF in Polish. Enter your email on Gumroad. Price €0 (pay what you want).",leadNow:"Download for free"},
+ nl:{promise:"Budget 2027 in 5 minuten met kant-en-klare AI-prompts",promiseSub:"Plan met AI je huishoudbudget, je week, je cv en je leertraject.",leadContent:"Huishoudbudget, weekplanning, cv, leerplan en productbeschrijving.",leadButton:"Download 5 gratis prompts",starter:"Kopieer deze prompts direct op deze pagina of download ze als TXT-bestand met checklist. Je hoeft geen e-mailadres op te geven.",topbarText:"Gratis: 5 AI-prompts in het Pools",topbarLink:"Gratis downloaden",heading:"Koop via Gumroad",prompts:"Koop: 50 kant-en-klare AI-prompts — €9.99",promptsDesc:"50 AI-prompts en 3 AI-systemen om te kopiëren.",planner:"Koop: Planner 2027 (PDF) — €1.99",plannerDesc:"Budget, taken en gewoonten voor 2027. Werkt offline.",leadTitle:"5 gratis prompts",leadDesc:"PDF in het Pools. Vul je e-mailadres in op Gumroad. Prijs €0 (betaal wat je wilt).",leadNow:"Download gratis"}
 };
 var lang="pl";
 function setSiteLang(next){
@@ -1557,8 +1634,9 @@ function setSiteLang(next){
  });
  document.querySelectorAll("[data-buy]").forEach(function(el){
   var k=el.getAttribute("data-buy"),t=BUY_I18N[lang];
-  el.textContent=k==="leadButton"?t.leadNow:t[k];
+  el.textContent=t[k];
  });
+ document.getElementById("starter-distinction").textContent=BUY_I18N[lang].starter;
  document.querySelectorAll("[data-starter]").forEach(function(el){
   var n=starterName();
   if(el.dataset.starter==="name")el.textContent=n;
@@ -1567,9 +1645,12 @@ function setSiteLang(next){
  });
  document.querySelectorAll('meta[name="description"],meta[property="og:description"],meta[name="twitter:description"]').forEach(function(el){
   var c=el.content;
-  ["9 promptów na start (bez maila)","9 starter prompts (no email)","9 startprompts (zonder e-mail)"].forEach(function(n){c=c.split(n).join(starterName());});
+  ["5 promptów za darmo","5 free prompts","5 gratis prompts"].forEach(function(n){c=c.split(n).join({pl:"5 promptów za darmo",en:"5 free prompts",nl:"5 gratis prompts"}[lang]);});
   el.content=c;
  });
+var COOKIE_I18N={"pl": {"intro": "Bez cookies śledzących.", "short": "Cookies ·", "privacy": "Prywatność", "accept": "Akceptuję wszystkie", "acceptShort": "Akceptuję", "essential": "Tylko niezbędne", "essentialShort": "Odrzuć", "customize": "Dostosuj ustawienia"}, "en": {"intro": "No tracking cookies.", "short": "Cookies ·", "privacy": "Privacy", "accept": "Accept all", "acceptShort": "Accept", "essential": "Necessary only", "essentialShort": "Decline", "customize": "Customize settings"}, "nl": {"intro": "Geen trackingcookies.", "short": "Cookies ·", "privacy": "Privacy", "accept": "Alles accepteren", "acceptShort": "Akkoord", "essential": "Alleen noodzakelijke", "essentialShort": "Afwijzen", "customize": "Instellingen aanpassen"}};
+document.querySelectorAll("[data-cookie]").forEach(function(el){el.textContent=COOKIE_I18N[lang][el.dataset.cookie];});
+document.querySelectorAll("[data-cookie-label]").forEach(function(el){el.setAttribute("aria-label",COOKIE_I18N[lang][el.dataset.cookieLabel]);});
  document.querySelectorAll("[data-buy-lang]").forEach(function(b){
   b.setAttribute("aria-pressed",String(b.getAttribute("data-buy-lang")===lang));
  });
@@ -1659,7 +1740,7 @@ op();window.addEventListener("hashchange",op);})();
   document.addEventListener("auxclick", track, true);
 
   var params = new URLSearchParams(location.search), campaign = new URLSearchParams();
-  ["utm_campaign","campaign","utm_source","ref","src","source"].forEach(function(k){
+  ["utm_campaign","campaign","utm_source","utm_medium","ref","src","source"].forEach(function(k){
     var v = params.get(k);
     if (v && /^[a-zA-Z0-9_.-]{1,80}$/.test(v)) campaign.set(k,v);
   });
@@ -1672,6 +1753,32 @@ op();window.addEventListener("hashchange",op);})();
     }
   } catch (err) {}
 
+  /* Przekaż wyłącznie dozwolone parametry kampanii, bez zapisywania ich w przeglądarce. */
+  function campaignLink(a){
+    if(!a || !safeQuery)return;
+    try{
+      var u=new URL(a.href,location.href),target=null,params=new URLSearchParams(campaign.toString());
+      if(u.protocol==="https:"&&hostIs(u.hostname.toLowerCase(),"gumroad.com")){
+        target=u;
+      }else if(u.origin===location.origin&&!a.getAttribute("href").startsWith("#")&&(u.pathname==="/"||u.pathname==="/index.html"||u.pathname==="/kalkulator-2027.html")){
+        target=u;
+      }
+      if(target){
+        params.forEach(function(v,k){if(!target.searchParams.has(k))target.searchParams.set(k,v);});
+        a.href=target.href;
+      }
+    }catch(err){/* Zachowaj oryginalny adres. */}
+  }
+  if(safeQuery){
+    document.querySelectorAll("a[href]").forEach(campaignLink);
+    ["click","auxclick","contextmenu"].forEach(function(type){
+      document.addEventListener(type,function(e){
+        var t=e.target;
+        if(t&&t.nodeType!==1)t=t.parentElement;
+        if(t&&t.closest)campaignLink(t.closest("a[href]"));
+      },true);
+    });
+  }
   var path = location.pathname || "/";
   if (path === "/index.html") path = "/";
   var gcBase = {path:path};

@@ -368,6 +368,17 @@ body:has(dialog[open]) .cookiebar{display:none}
 .back:hover{text-decoration:underline}
 @media(max-width:860px){.calc-grid{grid-template-columns:1fr}}
 @media(max-width:560px){.cta-planer{grid-template-columns:1fr}.cta-planer img{width:min(180px,60%);margin:0 auto}}
+
+.calc-offer{display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:100%;max-width:100%;min-height:48px;padding:10px 14px;border:1px solid;border-radius:8px;font-weight:700;line-height:1.25;text-align:center;text-decoration:none}
+.calc-offer-top{margin:0 0 20px;font-size:1rem}
+.calc-offer-paid{background:#ff9b4a;border-color:#ff9b4a;color:#190d02}
+.calc-offer-paid:hover{background:#ffb96f;border-color:#ffb96f;color:#190d02}
+.calc-offer-free{background:#2fd4e8;border-color:#2fd4e8;color:#061b21}
+.calc-offer-free:hover{background:#8ceaf5;border-color:#8ceaf5;color:#061b21}
+.calc-offer:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.calc-result-offers{display:flex;flex-direction:column;gap:10px;margin:6px 0;padding:14px;border:1px solid #315064;border-radius:8px;background:#0e1722}
+.calc-result-offers h2{font-size:1.4rem;margin:0;color:var(--ink)}
+.card .calc-result-offers p{font-size:.88rem;line-height:1.4;color:#c3d2df;flex:none;margin:0}
 </style>
 </head>
 <body>
@@ -400,6 +411,7 @@ body:has(dialog[open]) .cookiebar{display:none}
       </div>
       <h1 id="calc-h">Kalkulator Stałych Opłat 2027</h1>
       <p class="lead" id="intro">Wpisz swoje miesięczne stałe opłaty. Od razu zobaczysz sumę miesięczną, sumę roczną na 2027 i udział każdej kategorii.</p>
+      <a class="calc-offer calc-offer-top calc-offer-paid" id="kup-planer-kalkulator-gora" data-sales-event="kup-planer-kalkulator-gora" data-calc-offer="top" href="https://tomaszxxx.gumroad.com/l/cisccl" target="_blank" rel="noopener noreferrer">Kup Planer 2027 (PDF) — 1,99 €</a>
 
       <div class="calc-grid">
         <div class="card">
@@ -411,12 +423,18 @@ body:has(dialog[open]) .cookiebar{display:none}
           <p class="privacy" id="privacy">Kwoty zostają w Twojej przeglądarce — nie są wysyłane ani zapisywane.</p>
         </div>
 
-        <div class="card result" aria-live="polite">
-          <div>
+        <div class="card result">
+          <div aria-live="polite">
             <div class="big-lbl" id="lblYear">Suma roczna 2027 (× 12 miesięcy)</div>
             <div class="big" id="yearTotal">0,00 €</div>
           </div>
-          <p class="month"><span id="lblMonth">Suma miesięczna:</span> <b id="monthTotal">0,00 €</b></p>
+          <p class="month" aria-live="polite"><span id="lblMonth">Suma miesięczna:</span> <b id="monthTotal">0,00 €</b></p>
+          <aside class="calc-result-offers" aria-labelledby="calc-result-offers-h">
+            <h2 id="calc-result-offers-h" data-calc-offer="resultTitle">Co dalej z Twoim budżetem?</h2>
+            <a class="calc-offer calc-offer-free" id="leadmagnet-kalkulator-wynik" data-sales-event="leadmagnet-kalkulator-wynik" data-calc-offer="free" aria-describedby="calc-result-note" href="https://tomaszxxx.gumroad.com/l/osvnd" target="_blank" rel="noopener noreferrer">Pobierz za darmo 5 promptów</a>
+            <p id="calc-result-note" data-calc-offer="note">PDF po polsku. Podaj e-mail na Gumroad. Cena 0 € (możesz wpłacić dowolną kwotę).</p>
+            <a class="calc-offer calc-offer-paid" id="kup-planer-kalkulator-wynik" data-sales-event="kup-planer-kalkulator-wynik" data-calc-offer="planner" href="https://tomaszxxx.gumroad.com/l/cisccl" target="_blank" rel="noopener noreferrer">Kup Planer 2027 (PDF) — 1,99 €</a>
+          </aside>
           <div class="week-lbl" id="lblShare">Udział kategorii</div>
           <div class="bars" id="bars"></div>
           <div class="week-lbl" id="lblTip">Wskazówka oszczędnościowa</div>
@@ -503,6 +521,7 @@ function money(v){return new Intl.NumberFormat(locale(),{style:"currency",curren
 function pct(v){return new Intl.NumberFormat(locale(),{style:"percent",maximumFractionDigits:0}).format(v)}
 function val(c){var s=$("f-"+c).value.replace(/\s/g,"").replace(",",".");var n=parseFloat(s);return (isFinite(n)&&n>0)?n:0}
 function symbol(){return cur==="EUR"?"€":"zł"}
+var CALC_OFFERS={"pl": {"top": "Kup Planer 2027 (PDF) — 1,99 €", "resultTitle": "Co dalej z Twoim budżetem?", "free": "Pobierz za darmo 5 promptów", "note": "PDF po polsku. Podaj e-mail na Gumroad. Cena 0 € (możesz wpłacić dowolną kwotę).", "planner": "Kup Planer 2027 (PDF) — 1,99 €"}, "en": {"top": "Buy Planner 2027 (PDF) — €1.99", "resultTitle": "What next for your budget?", "free": "Download 5 free prompts", "note": "PDF in Polish. Enter your email on Gumroad. Price €0 (pay what you want).", "planner": "Buy Planner 2027 (PDF) — €1.99"}, "nl": {"top": "Koop Planner 2027 (PDF) — € 1,99", "resultTitle": "Wat is de volgende stap voor je budget?", "free": "Download 5 gratis prompts", "note": "PDF in het Pools. Vul je e-mailadres in op Gumroad. Prijs €0 (betaal wat je wilt).", "planner": "Koop Planner 2027 (PDF) — € 1,99"}};
 function render(){
   var t=T[lang];
   document.documentElement.lang=lang;document.title=t.docTitle;
@@ -510,6 +529,7 @@ function render(){
   $("calc-h").textContent=t.title;$("navBack").textContent=t.navBack;$("footBack").textContent=t.footBack;
   $("btnExample").textContent=t.example;$("btnClear").textContent=t.clear;
   $("ctaDigital").textContent=t.ctaD;$("ctaPrint").textContent=t.ctaP2;$("footNote").textContent=t.foot;$("analyticsNotice").textContent=t.analytics;$("footPrivacy").textContent=t.footPrivacy;$("footLeadmagnet").textContent=t.footLeadmagnet;
+  document.querySelectorAll("[data-calc-offer]").forEach(function(el){el.textContent=CALC_OFFERS[lang][el.dataset.calcOffer];});
   document.querySelectorAll("#langSeg button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.lang===lang)});
   document.querySelectorAll("#curSeg button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.cur===cur)});
   var vals={},total=0;
@@ -585,7 +605,7 @@ render();
   document.addEventListener("auxclick", track, true);
 
   var params = new URLSearchParams(location.search), campaign = new URLSearchParams();
-  ["utm_campaign","campaign","utm_source","ref","src","source"].forEach(function(k){
+  ["utm_campaign","campaign","utm_source","utm_medium","ref","src","source"].forEach(function(k){
     var v = params.get(k);
     if (v && /^[a-zA-Z0-9_.-]{1,80}$/.test(v)) campaign.set(k,v);
   });
@@ -598,6 +618,32 @@ render();
     }
   } catch (err) {}
 
+  /* Przekaż wyłącznie dozwolone parametry kampanii, bez zapisywania ich w przeglądarce. */
+  function campaignLink(a){
+    if(!a || !safeQuery)return;
+    try{
+      var u=new URL(a.href,location.href),target=null,params=new URLSearchParams(campaign.toString());
+      if(u.protocol==="https:"&&hostIs(u.hostname.toLowerCase(),"gumroad.com")){
+        target=u;
+      }else if(u.origin===location.origin&&!a.getAttribute("href").startsWith("#")&&(u.pathname==="/"||u.pathname==="/index.html"||u.pathname==="/kalkulator-2027.html")){
+        target=u;
+      }
+      if(target){
+        params.forEach(function(v,k){if(!target.searchParams.has(k))target.searchParams.set(k,v);});
+        a.href=target.href;
+      }
+    }catch(err){/* Zachowaj oryginalny adres. */}
+  }
+  if(safeQuery){
+    document.querySelectorAll("a[href]").forEach(campaignLink);
+    ["click","auxclick","contextmenu"].forEach(function(type){
+      document.addEventListener(type,function(e){
+        var t=e.target;
+        if(t&&t.nodeType!==1)t=t.parentElement;
+        if(t&&t.closest)campaignLink(t.closest("a[href]"));
+      },true);
+    });
+  }
   var path = location.pathname || "/";
   if (path === "/index.html") path = "/";
   var gcBase = {path:path};
