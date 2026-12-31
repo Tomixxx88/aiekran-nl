@@ -429,6 +429,7 @@ body:has(dialog[open]) .cookiebar{display:none}
       <a href="/">Strona główna</a>
       <a href="/kalkulator-2027.html">Kalkulator 2027</a>
       <a href="/polecane/" aria-current="page">Polecane</a>
+      <a href="/subskrypcje/">Subskrypcje</a>
       <a id="footLeadmagnet" data-sales-event="leadmagnet-polecane-stopka" href="https://tomaszxxx.gumroad.com/l/osvnd" target="_blank" rel="noopener noreferrer">5 promptów za darmo</a>
       <a id="footPrivacy" href="/#prywatnosc">Polityka prywatności</a>
       <button type="button" class="footlink" id="cookieReopen" style="background:none;border:0;color:var(--muted);font:inherit;cursor:pointer;padding:7px 0">Ustawienia cookies</button>
@@ -552,7 +553,7 @@ body:has(dialog[open]) .cookiebar{display:none}
       var u=new URL(a.href,location.href),target=null,params=new URLSearchParams(campaign.toString());
       if(u.protocol==="https:"&&hostIs(u.hostname.toLowerCase(),"gumroad.com")){
         target=u;
-      }else if(u.origin===location.origin&&!a.getAttribute("href").startsWith("#")&&(u.pathname==="/"||u.pathname==="/index.html"||u.pathname==="/kalkulator-2027.html"||u.pathname==="/polecane/"||u.pathname==="/polecane"||u.pathname==="/polecane/index.html")){
+      }else if(u.origin===location.origin&&!a.getAttribute("href").startsWith("#")&&(u.pathname==="/"||u.pathname==="/index.html"||u.pathname==="/kalkulator-2027.html"||u.pathname==="/polecane/"||u.pathname==="/polecane"||u.pathname==="/polecane/index.html"||u.pathname==="/subskrypcje/"||u.pathname==="/subskrypcje"||u.pathname==="/subskrypcje/index.html")){
         target=u;
       }
       if(target){

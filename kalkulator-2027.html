@@ -436,6 +436,7 @@ body:has(dialog[open]) .cookiebar{display:none}
             <h2 id="calc-result-offers-h" data-calc-offer="resultTitle">Co dalej z Twoim budżetem?</h2>
             <a class="calc-offer calc-offer-free" id="leadmagnet-kalkulator-wynik" data-sales-event="leadmagnet-kalkulator-wynik" data-calc-offer="free" aria-describedby="calc-result-note" href="https://tomaszxxx.gumroad.com/l/osvnd" target="_blank" rel="noopener noreferrer">Pobierz za darmo 5 promptów</a>
             <p id="calc-result-note" data-calc-offer="note">PDF po polsku. Podaj e-mail na Gumroad. Cena 0 € (możesz wpłacić dowolną kwotę).</p>
+            <p class="polecane-inline"><a href="/subskrypcje/">Darmowy poradnik: zapomniane subskrypcje</a></p>
             <p class="polecane-inline"><a id="polecane-kalkulator" href="/polecane/">Polecane narzędzia</a></p>
             <a class="calc-offer calc-offer-paid" id="kup-planer-kalkulator-wynik" data-sales-event="kup-planer-kalkulator-wynik" data-calc-offer="planner" href="https://tomaszxxx.gumroad.com/l/cisccl" target="_blank" rel="noopener noreferrer">Kup Planer 2027 (PDF) — 1,99 €</a>
           </aside>
@@ -630,7 +631,7 @@ render();
       var u=new URL(a.href,location.href),target=null,params=new URLSearchParams(campaign.toString());
       if(u.protocol==="https:"&&hostIs(u.hostname.toLowerCase(),"gumroad.com")){
         target=u;
-      }else if(u.origin===location.origin&&!a.getAttribute("href").startsWith("#")&&(u.pathname==="/"||u.pathname==="/index.html"||u.pathname==="/kalkulator-2027.html"||u.pathname==="/polecane/"||u.pathname==="/polecane"||u.pathname==="/polecane/index.html")){
+      }else if(u.origin===location.origin&&!a.getAttribute("href").startsWith("#")&&(u.pathname==="/"||u.pathname==="/index.html"||u.pathname==="/kalkulator-2027.html"||u.pathname==="/polecane/"||u.pathname==="/polecane"||u.pathname==="/polecane/index.html"||u.pathname==="/subskrypcje/"||u.pathname==="/subskrypcje"||u.pathname==="/subskrypcje/index.html")){
         target=u;
       }
       if(target){
