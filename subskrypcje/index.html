@@ -430,7 +430,7 @@ main section[id]{scroll-margin-top:120px}
       <h2 id="kroki-h">Trzy kroki</h2>
       <ol class="guide-steps">
         <li><h3>Zbierz powtarzające się płatności</h3><p>Samodzielnie przejrzyj historię płatności, wiadomości o odnowieniu usługi i listy subskrypcji w aplikacjach. Jeśli nie rozpoznajesz płatności, najpierw sprawdź, czego dotyczy.</p></li>
-        <li><h3>Przygotuj bezpieczną listę</h3><p>Nie wklejaj do AI numerów kont, nazwisk ani całego wyciągu. Podaj tylko nazwę subskrypcji i kwotę. Możesz też przejrzeć listę bez używania AI.</p></li>
+        <li><h3>Przygotuj bezpieczną listę</h3><p>Nie wklejaj do AI numerów kont, nazwisk ani całego wyciągu. Podaj tylko nazwę subskrypcji, kwotę i to, czy płacisz co miesiąc, czy co rok. Możesz też przejrzeć listę bez używania AI.</p></li>
         <li><h3>Zdecyduj, co zostaje</h3><p>Przy każdej usłudze zapisz, czy ją zachowujesz, czy chcesz z niej zrezygnować. Jeśli wybierasz rezygnację, sprawdź jej zasady w umowie lub ustawieniach konta. Po decyzji ustaw sobie przypomnienie o kolejnym przeglądzie.</p></li>
       </ol>
     </div>
@@ -440,23 +440,21 @@ main section[id]{scroll-margin-top:120px}
     <div class="guide-wrap">
       <h2 id="prompty-h">Prompty do skopiowania</h2>
       <p>Skopiuj wybrany prompt i przed wysłaniem zastąp fragmenty w nawiasach kwadratowych własnymi informacjami.</p>
-      <p class="guide-warning">Nie wklejaj do AI numerów kont, nazwisk ani całego wyciągu. Podaj tylko nazwę subskrypcji i kwotę.</p>
+      <p class="guide-warning">Nie wklejaj do AI numerów kont, nazwisk ani całego wyciągu. Podaj tylko nazwę subskrypcji, kwotę i to, czy płacisz co miesiąc, czy co rok.</p>
       <div class="guide-stack">
         <article class="card prompt-card">
           <h3 id="prompt-tytul-1">Uporządkuj listę subskrypcji</h3>
-          <p class="prompt-text" id="prompt-1">Nie wklejaj do AI numerów kont, nazwisk ani całego wyciągu. Podaj tylko nazwę subskrypcji i kwotę.
-Uporządkuj moją listę subskrypcji.
-[nazwa subskrypcji 1] — [kwota i waluta]
-[nazwa subskrypcji 2] — [kwota i waluta]
-[nazwa subskrypcji 3] — [kwota i waluta]
-Ułóż te pozycje od najwyższej do najniższej kwoty, osobno dla każdej waluty. Wypisz powtarzające się nazwy i przygotuj tabelę z pustą kolumną na moją decyzję. Nie dopisuj danych, których nie podałem, i sprawdź swoje obliczenia.</p>
+          <p class="prompt-text" id="prompt-1">Uporządkuj moją listę subskrypcji.
+[nazwa subskrypcji 1] — [kwota i waluta, co miesiąc / co rok]
+[nazwa subskrypcji 2] — [kwota i waluta, co miesiąc / co rok]
+[nazwa subskrypcji 3] — [kwota i waluta, co miesiąc / co rok]
+Przelicz każdą pozycję na koszt roczny i podaj sumę roczną osobno dla każdej waluty. Ułóż pozycje od najwyższego do najniższego kosztu rocznego. Wypisz powtarzające się nazwy i przygotuj tabelę z pustą kolumną na moją decyzję. Nie dopisuj danych, których nie podałem, i sprawdź swoje obliczenia.</p>
           <button class="btn dark copy-prompt" type="button" data-copy="prompt-1" aria-describedby="prompt-tytul-1">Kopiuj prompt</button>
           <p class="copy-status" role="status" aria-live="polite"></p>
         </article>
         <article class="card prompt-card">
           <h3 id="prompt-tytul-2">Wybierz usługi do ponownego sprawdzenia</h3>
-          <p class="prompt-text" id="prompt-2">Nie wklejaj do AI numerów kont, nazwisk ani całego wyciągu. Podaj tylko nazwę subskrypcji i kwotę.
-Pomóż mi przejrzeć subskrypcje, z których korzystam rzadko.
+          <p class="prompt-text" id="prompt-2">Pomóż mi przejrzeć subskrypcje, z których korzystam rzadko.
 Chcę lepiej kontrolować wydatki na: [rodzaj usług, np. filmy lub muzyka].
 Lista: [nazwa subskrypcji — kwota i waluta; kolejne pozycje w tym samym formacie].
 Dla każdej usługi zadaj mi jedno krótkie pytanie, które pomoże mi zdecydować, czy ją zachować. Nie zakładaj, że z jakiejś usługi nie korzystam, i nie podawaj zasad rezygnacji.</p>
@@ -465,8 +463,7 @@ Dla każdej usługi zadaj mi jedno krótkie pytanie, które pomoże mi zdecydowa
         </article>
         <article class="card prompt-card">
           <h3 id="prompt-tytul-3">Zaplanuj kolejny przegląd</h3>
-          <p class="prompt-text" id="prompt-3">Nie wklejaj do AI numerów kont, nazwisk ani całego wyciągu. Podaj tylko nazwę subskrypcji i kwotę.
-Przygotuj krótką listę czynności na kolejny przegląd moich subskrypcji.
+          <p class="prompt-text" id="prompt-3">Przygotuj krótką listę czynności na kolejny przegląd moich subskrypcji.
 Chcę zrobić ten przegląd: [dzień lub miesiąc].
 Moje subskrypcje: [nazwa subskrypcji — kwota i waluta; kolejne pozycje w tym samym formacie].
 Dodaj miejsce na zapisanie decyzji przy każdej usłudze. W punkcie o rezygnacji napisz wyłącznie: sprawdź w umowie lub ustawieniach konta. Nie podawaj porad prawnych.</p>
@@ -482,7 +479,7 @@ Dodaj miejsce na zapisanie decyzji przy każdej usłudze. W punkcie o rezygnacji
       <h2 id="faq-h">Częste pytania</h2>
       <details><summary>Gdzie sprawdzić zasady rezygnacji z subskrypcji?</summary><p>Sprawdź w umowie lub ustawieniach konta.</p></details>
       <details><summary>Czy muszę korzystać z AI?</summary><p>Nie. Wystarczy kartka lub notatka z nazwami usług, kwotami i Twoimi decyzjami.</p></details>
-      <details><summary>Co zrobić, gdy nie pamiętam, za co była płatność?</summary><p>Sprawdź samodzielnie informacje o tej płatności w banku lub w swojej skrzynce pocztowej. Nie przesyłaj do AI zrzutów ekranu ani dokumentów z tymi danymi.</p></details>
+      <details><summary>Co zrobić, gdy nie pamiętam, za co była płatność?</summary><p>Sprawdź samodzielnie informacje o tej płatności w banku lub w swojej skrzynce pocztowej. Jeśli nadal jej nie rozpoznajesz, skontaktuj się z bankiem przez jego aplikację lub oficjalny numer. Nie przesyłaj do AI zrzutów ekranu ani dokumentów z tymi danymi.</p></details>
       <details><summary>Czy mogę od razu zaufać odpowiedzi AI?</summary><p>Porównaj odpowiedź ze swoją listą i samodzielnie sprawdź obliczenia. AI może pominąć pozycję albo się pomylić.</p></details>
     </div>
   </section>
