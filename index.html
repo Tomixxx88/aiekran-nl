@@ -422,6 +422,8 @@ body:has(dialog[open]) .cookiebar{display:none}
 .books{padding-top:28px}
 .books h2 em{font-style:normal;color:var(--cyan)}
 .books-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:24px}
+@media (min-width:1000px){.books-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:761px) and (max-width:999px){#ksiazka-cicha-rata{grid-column:1/-1}}
 .books-grid>*{min-width:0}
 .book{border-top:3px solid var(--orange)}
 .book-meta{color:var(--faint);font-weight:600;font-size:.92rem;margin-top:-4px}
@@ -1098,8 +1100,20 @@ Jeśli czegoś nie da się ustalić z maili, wpisz „brak danych”.</pre>
     <div class="wrap">
       <span class="kicker">Książki · Books · Boeken</span>
       <h2 id="ksiazki-h">Książki na Amazon <em>/ Books on Amazon</em></h2>
-      <p class="lead">Wersje drukowane (paperback) są dostępne na Amazon.nl. Print editions are available on Amazon.nl · Gedrukte edities zijn verkrijgbaar op Amazon.nl.</p>
+      <p class="lead">Książki drukowane są dostępne na Amazon. Print editions are available on Amazon · Gedrukte edities zijn verkrijgbaar op Amazon.</p>
       <div class="books-grid">
+        <article class="card book" id="ksiazka-cicha-rata">
+          <span class="status soon">Nowość · druk dostępny</span>
+          <img class="book-cover" src="ksiazki/cicha-rata-okladka.webp" width="480" height="715" loading="lazy" decoding="async" alt="Okładka książki Cicha rata – ukryte koszty, subskrypcje i pułapki">
+          <h3>Cicha rata</h3>
+          <p class="book-meta">210 stron · język polski · twarda oprawa</p>
+          <p>Ukryte koszty, subskrypcje i pułapki, które po cichu opróżniają Twój portfel. Praktyczny przewodnik w 13 rozdziałach, z ćwiczeniami i 30-dniowym planem ochrony domowego budżetu.</p>
+          <p>Hidden costs and subscriptions, a practical guide in Polish · Verborgen kosten en abonnementen, een praktische gids in het Pools.</p>
+          <div class="book-cta">
+            <a class="btn primary" href="https://www.amazon.pl/dp/B0HYMCP1P8" target="_blank" rel="noopener noreferrer">Kup na Amazon.pl<small>Buy on Amazon.pl · Koop op Amazon.pl</small></a>
+            <a class="btn kdp" href="https://www.amazon.nl/dp/B0HYMCP1P8" target="_blank" rel="noopener noreferrer">Kup na Amazon.nl<small>Buy on Amazon.nl · Koop op Amazon.nl</small></a>
+          </div>
+        </article>
         <article class="card book" id="ksiazka-planer-2027">
           <span class="status soon">Druk i wersja cyfrowa dostępne</span>
           <img class="book-cover" src="ksiazki/planer-2027-okladka.webp" width="440" height="570" loading="lazy" decoding="async" alt="Okładka książki Planer 2027 – planer domowy, styczeń–grudzień">
@@ -1740,6 +1754,7 @@ op();window.addEventListener("hashchange",op);})();
         store = "amazon";
         if (a.closest("#ksiazka-planer-2027, #planer-cta") || a.id === "ctaPrint") product = "planer-2027";
         else if (a.closest("#ksiazka-kulinaria")) product = "kulinaria";
+        else if (a.closest("#ksiazka-cicha-rata")) product = "cicha-rata";
       }
       if (!store) return;
       var name = a.getAttribute("data-sales-event") || ("klik-" + page + "-" + store + "-" + product);
